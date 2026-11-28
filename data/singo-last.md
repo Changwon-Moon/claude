@@ -1,14 +1,14 @@
 # 오늘의 신고가 — 마지막 실행
 
-- 실행: 2026-11-28 (KST) · 방아쇠 `workflow_run` · **자동 재시도** 1/4칸 · 🔇 조용
+- 실행: 2026-11-29 (KST) · 방아쇠 `workflow_dispatch`
 - 기준: 1000세대 이상 명부 · 전용 59·84 타입 · 최근 2개월 신고분
 - 결과: **실패**
-- 커밋: `d0cd487c48c2f042665952ff2428d7370170df43`
+- 커밋: `dceea368381c0cd20c5b6ed657ce423baeb3b007`
 
 ```
 
 > @wirit/collectors@0.1.0 collect-singo /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitSingoCli.ts -- --today 2026-11-28 --months 2 --top 0 --sort price
+> tsx src/molitSingoCli.ts -- --today 2026-11-29 --months 2 --top 0 --sort price
 
    🔑 MOLIT_API_KEY: 166b… (64자) · 지문 4e34245e · 인코딩 안 됨
 명부 지번 조회판 1050칸 (지번 겹쳐 버린 것 9칸)
@@ -63,6 +63,6 @@
    첫 실패 사유: 종로구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: HTTP 403 · <?xml version="1.0" encoding="UTF-8"?> <OpenAPI_ServiceResponse> <cm
    ↳ 403/401 이면 공공데이터포털 마이페이지에서 **활용신청 상태와 만료일**을 확인하세요.
 /home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-singo: `tsx src/molitSingoCli.ts -- --today 2026-11-28 --months 2 --top 0 --sort price`
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-singo: `tsx src/molitSingoCli.ts -- --today 2026-11-29 --months 2 --top 0 --sort price`
 Exit status 1
 ```
