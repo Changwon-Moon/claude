@@ -25,11 +25,11 @@
     "fetchTried": 18,
     "fetchFailed": 18,
     "fetchFailNotes": [
-      "종로구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: fetch failed | getRTMSDataSvcAptTrade: fetch failed\n↳ 403이면: (a) 방금 신청한 키의 전파 지",
-      "종로구 202611: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: fetch failed | getRTMSDataSvcAptTrade: fetch failed\n↳ 403이면: (a) 방금 신청한 키의 전파 지",
-      "중구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: fetch failed | getRTMSDataSvcAptTrade: fetch failed\n↳ 403이면: (a) 방금 신청한 키의 전파 지",
-      "중구 202611: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: fetch failed | getRTMSDataSvcAptTrade: fetch failed\n↳ 403이면: (a) 방금 신청한 키의 전파 지",
-      "용산구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: fetch failed | getRTMSDataSvcAptTrade: fetch failed\n↳ 403이면: (a) 방금 신청한 키의 전파 지"
+      "종로구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: API본문오류: 04 HTTP 에러 | getRTMSDataSvcAptTrade: API본문오류: 04 HTTP 에러\n↳ 403이면: (a) ",
+      "종로구 202611: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: API본문오류: 04 HTTP 에러 | getRTMSDataSvcAptTrade: API본문오류: 04 HTTP 에러\n↳ 403이면: (a) ",
+      "중구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: API본문오류: 04 HTTP 에러 | getRTMSDataSvcAptTrade: API본문오류: 04 HTTP 에러\n↳ 403이면: (a) ",
+      "중구 202611: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: API본문오류: 04 HTTP 에러 | getRTMSDataSvcAptTrade: API본문오류: 04 HTTP 에러\n↳ 403이면: (a) ",
+      "용산구 202610: 모든 엔드포인트 실패 — getRTMSDataSvcAptTradeDev: API본문오류: 04 HTTP 에러 | getRTMSDataSvcAptTrade: API본문오류: 04 HTTP 에러\n↳ 403이면: (a) "
     ],
     "bailedOut": true,
     "doorWaits": 5,
