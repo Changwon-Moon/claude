@@ -62,7 +62,7 @@ function buildPeriod(start, openNow) {
   if (!s) throw new Error(`착공 표기가 YYYY.MM 이 아니다: ${start}`);
   const y = /(\d{4})\s*년/.exec(openNow || "");
   if (!y) return { value: "산정 불가", note: "개통 목표가 정해지지 않았다" };
-  const endM = /말/.test(openNow) ? 12 : /(\d{1,2})\s*월/.exec(openNow) ? +/(\d{1,2})\s*월/.exec(openNow)[1] : 12;
+  const endM = /말|하반기/.test(openNow) ? 12 : /상반기/.test(openNow) ? 6 : /(\d{1,2})\s*월/.exec(openNow) ? +/(\d{1,2})\s*월/.exec(openNow)[1] : 12;
   const months = (+y[1] - +s[1]) * 12 + (endM - +s[2]);
   if (months <= 0) throw new Error(`공사기간이 0 이하다: ${start} → ${openNow}`);
   const yy = Math.floor(months / 12), mm = months % 12;
@@ -237,7 +237,7 @@ for (const L of doc.lines) {
     subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${doc.meta.asOfLabel} 기준`,
     title: `<span class="ln wirit-linecolor">${L.name}</span> ${L.titleAsk || "언제 개통하지?"}`,
     badge: L.badge, tone: L.tone,
-    prog: { value: L.progressText, asOf: L.progressNote || `${doc.meta.asOfLabel} · 국가철도공단`,
+    prog: { value: L.progressText, asOf: L.progressNote || L.estimate || `${doc.meta.asOfLabel} · 국가철도공단`,
             width: `${L.progress}%`, zero: L.progress === 0 },
     eta: { was: L.openWas, now: L.openNow },
     etaBg: `linear-gradient(180deg,#ffffff 0%,${rgba(lc, 0.09)} 100%)`,
@@ -272,8 +272,8 @@ for (const L of doc.lines) {
     "📌 저장해두고 우리 집 지나는 노선 언제 열리는지 확인하기",
     "—",
     `📊 출처 : ${L.src}`,
-    `※ 공정률은 국가철도공단 「주요사업현황」 ${doc.meta.asOfLabel} 기준입니다.`,
-    "※ 개통 시점은 목표치이며 확정 고시가 아닙니다.", "",
+    L.estimate ? `※ 공정률·개통 시점은 위릿이 본 현실 추정치로, 공식 발표와 다를 수 있습니다.` : `※ 공정률은 국가철도공단 「주요사업현황」 ${doc.meta.asOfLabel} 기준입니다.`,
+    L.estimate ? null : "※ 개통 시점은 목표치이며 확정 고시가 아닙니다.", "",
     "#수도권철도 #교통호재 #부동산 #위릿노트 #부동산공부",
   ].filter((x) => x !== null).join("\n"));
   made++;

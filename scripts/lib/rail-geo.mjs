@@ -209,7 +209,7 @@ export function buildPeriod(start, openNow) {
   if (!s) throw new Error(`착공 표기가 YYYY.MM 이 아니다: ${start}`);
   const y = /(\d{4})\s*년/.exec(openNow || "");
   if (!y) return "산정 불가";
-  const endM = /말/.test(openNow) ? 12 : /(\d{1,2})\s*월/.exec(openNow) ? +/(\d{1,2})\s*월/.exec(openNow)[1] : 12;
+  const endM = /말|하반기/.test(openNow) ? 12 : /상반기/.test(openNow) ? 6 : /(\d{1,2})\s*월/.exec(openNow) ? +/(\d{1,2})\s*월/.exec(openNow)[1] : 12;
   const months = (+y[1] - +s[1]) * 12 + (endM - +s[2]);
   if (months <= 0) throw new Error(`공사기간이 0 이하다: ${start} → ${openNow}`);
   const yy = Math.floor(months / 12), mm = months % 12;

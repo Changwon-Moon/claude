@@ -1987,7 +1987,7 @@ function buildOne(L0, opt = {}) {
     subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${L.asOfLabel || rail.meta.asOfLabel} 기준`,
     title: `<span class="ln wirit-linecolor">${L.name}</span> ${L.titleAsk || "언제 개통하지?"}`,
     mapSvg,
-    prog: { value: L.progressText, asOf: L.progressNote || `${rail.meta.asOfLabel} · 국가철도공단`,
+    prog: { value: L.progressText, asOf: L.progressNote || L.estimate || `${rail.meta.asOfLabel} · 국가철도공단`,
             width: `${L.progress}%`, zero: L.progress === 0 },
     /* 🔴 역·구간별 일정은 **당초/변경 카드 안**에 넣는다(오너 2026-09-12
        "역별 개통정보 3개는 표에서 제거하고 공정률 하단에 있는 당초/변경 카드 안으로").
@@ -2178,9 +2178,9 @@ for (const L0 of rail.lines) {
     "📌 저장해두고 우리 집 지나는 노선 언제 열리는지 확인하기",
     "—",
     `📊 출처 : ${L.src} · 선형 OpenStreetMap`,
-    `※ 공정률은 국가철도공단 「주요사업현황」 ${rail.meta.asOfLabel} 기준입니다.`,
+    L.estimate ? `※ 공정률·개통 시점은 위릿이 본 현실 추정치로, 공식 발표와 다를 수 있습니다.` : `※ 공정률은 국가철도공단 「주요사업현황」 ${rail.meta.asOfLabel} 기준입니다.`,
     개략고지,
-    "※ 개통 시점은 목표치이며 확정 고시가 아닙니다.", "",
+    L.estimate ? null : "※ 개통 시점은 목표치이며 확정 고시가 아닙니다.", "",
     "#수도권철도 #교통호재 #부동산 #위릿노트 #부동산공부",
   ].filter((x) => x !== null).join("\n");
   if (!cap.includes(개략고지)) throw new Error(`${L.name}: 캡션에 개략 고지가 없다`); // ⑤
