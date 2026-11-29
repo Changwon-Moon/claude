@@ -1979,12 +1979,18 @@ function buildOne(L0, opt = {}) {
 
   const card = {
     template: "rail-geomap@1", date, lc, variant: VARIANT, splitInfo: SPLIT_INFO && !WIDE && !MERGE,
-    panelSide: panelDiag, wideCls: WIDE ? "is-wide" : "",
+    panelSide: panelDiag,
+    /* is-tight: 가로 판형에서 변경 값이 「…반기」처럼 길면 개통 상자가 넓어져 오른쪽 표가 카드 여백을
+       넘는다(월판·대장홍대 2026-11-29). 그때만 상자·간격을 줄인다 — GTX-B 픽셀은 그대로. */
+    wideCls: WIDE ? (/반기/.test(L.openNow || "") ? "is-wide is-tight" : "is-wide") : "",
     /* 🔴 부제의 기준일은 **노선이 덮어쓸 수 있다**(L.asOfLabel, 2026-09-15 GTX-C 착공).
        데이터셋 meta.asOfLabel 을 고치면 16장이 전부 바뀌므로 노선별로 받는다.
        ⚠️ 덮는 것은 **부제뿐**이다 — 아래 prog.asOf 와 캡션의 「※ 공정률은 …」은
           공단 기준일(meta.asOfLabel)에 그대로 묶여 있다. 공정률은 그 달의 값이기 때문이다. */
-    subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${L.asOfLabel || rail.meta.asOfLabel} 기준`,
+    /* 🟠 부제는 **카드 시점**(meta.cardAsOfLabel)을 먼저 쓴다(오너 2026-11-29 「날짜도 현재 시점으로」).
+       공정률이 공단 '26.9 값이어도 개통·공정률 추정은 지금 본 것이라 부제는 지금 달이다.
+       공단 값임을 밝히는 자리(공정률 기준 줄·칩·캡션 ※·출처)는 계속 meta.asOfLabel 을 쓴다. */
+    subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${rail.meta.cardAsOfLabel || L.asOfLabel || rail.meta.asOfLabel} 기준`,
     title: `<span class="ln wirit-linecolor">${L.name}</span> ${L.titleAsk || "언제 개통하지?"}`,
     mapSvg,
     prog: { value: L.progressText, asOf: L.progressNote || L.estimate || `${rail.meta.asOfLabel} · 국가철도공단`,

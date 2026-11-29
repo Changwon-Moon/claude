@@ -234,7 +234,7 @@ for (const L of doc.lines) {
 
   const card = {
     template: "rail-line@1", date, lc, n: NROW, rail,
-    subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${doc.meta.asOfLabel} 기준`,
+    subtitle: `서울 수도권 주요 노선 · 공사 현황 · ${doc.meta.cardAsOfLabel || doc.meta.asOfLabel} 기준`, // 카드 시점(오너 2026-11-29)
     title: `<span class="ln wirit-linecolor">${L.name}</span> ${L.titleAsk || "언제 개통하지?"}`,
     badge: L.badge, tone: L.tone,
     prog: { value: L.progressText, asOf: L.progressNote || L.estimate || `${doc.meta.asOfLabel} · 국가철도공단`,

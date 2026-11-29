@@ -244,6 +244,16 @@
       .rgm.is-wide .rgm-eta { margin: 0 0 4px; padding: 10px 15px; text-align: right; }
       .rgm.is-wide .rgm-eta .r { justify-content: flex-end; }
       .rgm.is-wide .rgm-facts { margin: 0; }
+      /* 가로 판형이 **꽉 찰 때**(빌더가 is-tight 를 붙인다). 「2030년 하반기」처럼 변경 값이 길어지면
+         개통 상자가 넓어져 오른쪽 표가 카드 오른쪽 여백을 넘어 「약 9년 8개월」「전 구간 지하」가
+         잘렸다(월판·대장홍대 2026-11-29 오너 지적). 상자와 간격을 줄여 제목과 같은 오른쪽 여백(72px) 안에 넣는다.
+         짧은 값의 GTX-B 는 클래스가 안 붙어 픽셀이 그대로다. */
+      .rgm.is-wide.is-tight .rgm-bar { column-gap: 20px; }
+      .rgm.is-wide.is-tight .rgm-eta { padding: 10px 12px; }
+      .rgm.is-wide.is-tight .rgm-eta .now .v { font-size: 26px; }
+      .rgm.is-wide.is-tight .rgm-facts { column-gap: 16px; }
+      .rgm.is-wide.is-tight .rgm-f { gap: 8px; }
+      .rgm.is-wide.is-tight .rgm-f dd { font-size: 19px; }
 
       /* 우하단 — **덜 눈에 띄게.** 테두리도 그림자도 없고, 바탕만 살짝 깔아 지도 위에서
          글자가 읽히게 한다. 값은 회색 계열로 내려 앉힌다(이건 강조가 아니라 참고다). */
