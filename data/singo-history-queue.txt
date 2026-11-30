@@ -70,7 +70,7 @@ lawd=41173 umd=호계동 type=84 apt="평촌센텀퍼스트"
 lawd=41450 umd=망월동 type=84 apt="미사강변푸르지오"
 lawd=11470 umd=목동 type=84 apt="롯데캐슬위너"
 lawd=11545 umd=독산동 type=59 apt="금천롯데캐슬골드파크3차"
-lawd=41173 umd=호계동 type=59 apt="평촌어바인퍼스트" force=1
+lawd=41173 umd=호계동 type=59 apt="평촌어바인퍼스트"
 lawd=11320 umd=창동 type=59 apt="쌍용" force=1
 lawd=41273 umd=고잔동 type=59 apt="안산레이크타운푸르지오"
 lawd=41210 umd=하안동 type=59 apt="주공5" force=1
