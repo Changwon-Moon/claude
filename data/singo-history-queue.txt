@@ -71,7 +71,7 @@ lawd=41430 umd=내손동 type=84 apt="의왕내손e편한세상"
 lawd=41463 umd=보정동 type=84 apt="죽현마을아이파크"
 lawd=11290 umd=길음동 type=59 apt="길음동동부센트레빌(1278-0)"
 lawd=41133 umd=은행동 type=84 apt="은행주공"
-lawd=11530 umd=개봉동 type=59 apt="한마을" force=1
+lawd=11530 umd=개봉동 type=59 apt="한마을"
 lawd=41595 umd=반정동 type=84 apt="반정아이파크캐슬5단지" force=1
 lawd=41597 umd=장지동 type=84 apt="동탄호수자이파밀리에"
 lawd=11290 umd=상월곡동 type=59 apt="동아에코빌" force=1
