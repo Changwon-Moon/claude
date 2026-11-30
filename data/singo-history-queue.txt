@@ -68,7 +68,7 @@
 # ⚡ 2026-12-01 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 lawd=41290 umd=별양동 type=84 apt="과천자이"
 lawd=41430 umd=내손동 type=84 apt="의왕내손e편한세상"
-lawd=41463 umd=보정동 type=84 apt="죽현마을아이파크" force=1
+lawd=41463 umd=보정동 type=84 apt="죽현마을아이파크"
 lawd=11290 umd=길음동 type=59 apt="길음동동부센트레빌(1278-0)"
 lawd=41133 umd=은행동 type=84 apt="은행주공"
 lawd=11530 umd=개봉동 type=59 apt="한마을" force=1
