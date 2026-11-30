@@ -64,6 +64,20 @@
 # ⚡ 2026-11-25 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-11-26 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-11-27 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+# ⚡ 2026-11-30 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+lawd=41135 umd=삼평동 type=84 apt="봇들마을1단지(판교신미주)"
+lawd=41173 umd=호계동 type=84 apt="평촌센텀퍼스트" force=1
+lawd=41450 umd=망월동 type=84 apt="미사강변푸르지오" force=1
+lawd=11470 umd=목동 type=84 apt="롯데캐슬위너" force=1
+lawd=11545 umd=독산동 type=59 apt="금천롯데캐슬골드파크3차" force=1
+lawd=41173 umd=호계동 type=59 apt="평촌어바인퍼스트" force=1
+lawd=11320 umd=창동 type=59 apt="쌍용" force=1
+lawd=41273 umd=고잔동 type=59 apt="안산레이크타운푸르지오"
+lawd=41210 umd=하안동 type=59 apt="주공5" force=1
+lawd=41173 umd=비산동 type=59 apt="더포레스트힐" force=1
+lawd=41113 umd=호매실동 type=84 apt="벨섬시티" force=1
+lawd=41117 umd=망포동 type=59 apt="늘푸른벽산" force=1
+
 lawd=41135 umd=서현동 type=84 apt="시범현대"
 lawd=11590 umd=사당동 type=84 apt="대림(169-8)"
 lawd=11500 umd=화곡동 type=84 apt="강서힐스테이트"
