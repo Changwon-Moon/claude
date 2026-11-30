@@ -5,13 +5,13 @@
     "aptNm": "쌍용",
     "type": "59",
     "from": "202001",
-    "to": "202610",
-    "monthsTried": 82,
+    "to": "202611",
+    "monthsTried": 83,
     "monthsFailed": 0,
-    "monthsTraded": 54,
+    "monthsTraded": 55,
     "peak": {
-      "manwon": 89500,
-      "date": "2026-10-09",
+      "manwon": 90000,
+      "date": "2026-11-12",
       "area": 59.88,
       "floor": 7
     },
@@ -751,10 +751,19 @@
     {
       "ym": "202610",
       "maxManwon": 89500,
-      "count": 1,
+      "count": 2,
       "area": 59.88,
       "floor": 7,
       "date": "2026-10-09",
+      "ok": true
+    },
+    {
+      "ym": "202611",
+      "maxManwon": 90000,
+      "count": 1,
+      "area": 59.88,
+      "floor": 7,
+      "date": "2026-11-12",
       "ok": true
     }
   ]
