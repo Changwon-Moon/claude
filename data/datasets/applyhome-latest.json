@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-11-29",
+    "collectedFor": "2026-11-30",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2965,
@@ -21,6 +21,33 @@
     }
   },
   "notices": [
+    {
+      "kind": "remndr",
+      "pblancNo": "2026930047",
+      "name": "청량리 롯데캐슬 하이루체",
+      "areaName": "서울",
+      "address": "서울특별시 동대문구 청량리동 199번지 일원",
+      "supply": 1,
+      "noticeDate": "2026-11-26",
+      "receiptFrom": "2026-12-02",
+      "receiptTo": "2026-12-02",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2026-12",
+      "announceDate": "2026-12-07",
+      "builder": "청량리제7구역주택재개발정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+      "score": 84,
+      "reasons": [
+        "서울",
+        "무순위",
+        "D-2",
+        "롯데캐슬"
+      ]
+    },
     {
       "kind": "remndr",
       "pblancNo": "2026910304",
@@ -45,35 +72,8 @@
         "수도권",
         "34가구",
         "무순위",
-        "D-1",
+        "오늘 마감",
         "더샵"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026930047",
-      "name": "청량리 롯데캐슬 하이루체",
-      "areaName": "서울",
-      "address": "서울특별시 동대문구 청량리동 199번지 일원",
-      "supply": 1,
-      "noticeDate": "2026-11-26",
-      "receiptFrom": "2026-12-02",
-      "receiptTo": "2026-12-02",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2026-12",
-      "announceDate": "2026-12-07",
-      "builder": "청량리제7구역주택재개발정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-      "score": 77,
-      "reasons": [
-        "서울",
-        "무순위",
-        "D-3",
-        "롯데캐슬"
       ]
     },
     {
@@ -99,7 +99,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-2",
+        "D-1",
         "포레나"
       ]
     },
@@ -126,7 +126,7 @@
       "reasons": [
         "395가구",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -152,7 +152,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -178,7 +178,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -204,7 +204,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -230,7 +230,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -256,7 +256,33 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-2"
+        "D-1"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000575",
+      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
+      "areaName": "경기",
+      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
+      "supply": 379,
+      "noticeDate": "2026-11-19",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2029-07",
+      "announceDate": "2026-12-08",
+      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://ws-thehue.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
+      "score": 57,
+      "reasons": [
+        "수도권",
+        "D-2",
+        "분양가상한제"
       ]
     },
     {
@@ -281,7 +307,7 @@
       "score": 56,
       "reasons": [
         "서울",
-        "D-1",
+        "오늘 마감",
         "투기과열지구"
       ]
     },
@@ -308,7 +334,33 @@
       "reasons": [
         "광역시",
         "무순위",
-        "D-1"
+        "오늘 마감"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000521",
+      "name": "더샵 천안라크원",
+      "areaName": "충남",
+      "address": "충청남도 천안시 서북구 부대동 354번지 일원",
+      "supply": 1032,
+      "noticeDate": "2026-11-19",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2030-02",
+      "announceDate": "2026-12-09",
+      "builder": "(주)포스코이앤씨",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://더샵천안라크원.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000521&pblancNo=2026000521",
+      "score": 54,
+      "reasons": [
+        "1,032가구 대단지",
+        "D-2",
+        "더샵"
       ]
     },
     {
@@ -339,27 +391,33 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000575",
-      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
-      "areaName": "경기",
-      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
-      "supply": 379,
-      "noticeDate": "2026-11-19",
+      "pblancNo": "2026000597",
+      "name": "고창 데시앙 (공공분양)",
+      "areaName": "전북",
+      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
+      "supply": 711,
+      "noticeDate": "2026-11-20",
       "receiptFrom": "2026-12-01",
       "receiptTo": "2026-12-02",
       "specialFrom": "2026-11-30",
       "rank1From": "2026-12-01",
-      "moveInYm": "2029-07",
+      "moveInYm": "2030-02",
       "announceDate": "2026-12-08",
-      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
+      "builder": "(주)태영건설",
       "priceCap": true,
       "speculative": false,
-      "homepage": "https://ws-thehue.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
-      "score": 50,
+      "homepage": "https://고창데시앙.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597",
+      "blocks": 2,
+      "blockNames": [
+        "고창 데시앙 2블록(공공분양)",
+        "고창 데시앙 3블록(공공분양)"
+      ],
+      "score": 49,
       "reasons": [
-        "수도권",
-        "D-3",
+        "711가구",
+        "D-2",
+        "2개 블록 합계",
         "분양가상한제"
       ]
     },
@@ -412,64 +470,6 @@
       "reasons": [
         "수도권",
         "726가구",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000521",
-      "name": "더샵 천안라크원",
-      "areaName": "충남",
-      "address": "충청남도 천안시 서북구 부대동 354번지 일원",
-      "supply": 1032,
-      "noticeDate": "2026-11-19",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2030-02",
-      "announceDate": "2026-12-09",
-      "builder": "(주)포스코이앤씨",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://더샵천안라크원.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000521&pblancNo=2026000521",
-      "score": 47,
-      "reasons": [
-        "1,032가구 대단지",
-        "D-3",
-        "더샵"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000597",
-      "name": "고창 데시앙 (공공분양)",
-      "areaName": "전북",
-      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-      "supply": 711,
-      "noticeDate": "2026-11-20",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2030-02",
-      "announceDate": "2026-12-08",
-      "builder": "(주)태영건설",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://고창데시앙.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597",
-      "blocks": 2,
-      "blockNames": [
-        "고창 데시앙 2블록(공공분양)",
-        "고창 데시앙 3블록(공공분양)"
-      ],
-      "score": 42,
-      "reasons": [
-        "711가구",
-        "D-3",
-        "2개 블록 합계",
         "분양가상한제"
       ]
     },
@@ -553,6 +553,56 @@
     },
     {
       "kind": "apt",
+      "pblancNo": "2026000585",
+      "name": "고양 한신더휴 퍼스트원",
+      "areaName": "경기",
+      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "supply": 102,
+      "noticeDate": "2026-11-19",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2029-05",
+      "announceDate": "2026-12-09",
+      "builder": "한신공영 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://gy-thehue.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
+      "score": 39,
+      "reasons": [
+        "수도권",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000596",
+      "name": "고창 데시앙 2블록(민영)",
+      "areaName": "전북",
+      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
+      "supply": 177,
+      "noticeDate": "2026-11-20",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2030-02",
+      "announceDate": "2026-12-08",
+      "builder": "(주)태영건설",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://고창데시앙.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596",
+      "score": 37,
+      "reasons": [
+        "D-2",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
       "pblancNo": "2026000574",
       "name": "송도 대광로제비앙 모아엘가",
       "areaName": "인천",
@@ -574,6 +624,56 @@
       "reasons": [
         "수도권",
         "592가구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000591",
+      "name": "소사 휴먼빌",
+      "areaName": "경기",
+      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "supply": 45,
+      "noticeDate": "2026-11-20",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2028-05",
+      "announceDate": "2026-12-08",
+      "builder": "일신건영(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.소사휴먼빌.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
+      "score": 35,
+      "reasons": [
+        "수도권",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000590",
+      "name": "두산위브 시그니처 광양",
+      "areaName": "전남",
+      "address": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
+      "supply": 120,
+      "noticeDate": "2026-11-20",
+      "receiptFrom": "2026-12-01",
+      "receiptTo": "2026-12-02",
+      "specialFrom": "2026-11-30",
+      "rank1From": "2026-12-01",
+      "moveInYm": "2028-08",
+      "announceDate": "2026-12-08",
+      "builder": "두산건설 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.두산위브시그니처광양.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590",
+      "score": 35,
+      "reasons": [
+        "D-2",
+        "위브"
       ]
     },
     {
@@ -628,52 +728,27 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000585",
-      "name": "고양 한신더휴 퍼스트원",
-      "areaName": "경기",
-      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-      "supply": 102,
-      "noticeDate": "2026-11-19",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2029-05",
-      "announceDate": "2026-12-09",
-      "builder": "한신공영 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://gy-thehue.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
-      "score": 32,
-      "reasons": [
-        "수도권",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000596",
-      "name": "고창 데시앙 2블록(민영)",
-      "areaName": "전북",
-      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "supply": 177,
+      "pblancNo": "2026000510",
+      "name": "연산역 수자인 센트리오",
+      "areaName": "부산",
+      "address": "부산광역시 연제구 연산동 580-4번지 일원",
+      "supply": 139,
       "noticeDate": "2026-11-20",
       "receiptFrom": "2026-12-01",
       "receiptTo": "2026-12-02",
       "specialFrom": "2026-11-30",
       "rank1From": "2026-12-01",
-      "moveInYm": "2030-02",
+      "moveInYm": "2029-12",
       "announceDate": "2026-12-08",
-      "builder": "(주)태영건설",
-      "priceCap": true,
+      "builder": "주식회사 비에스한양",
+      "priceCap": false,
       "speculative": false,
-      "homepage": "https://고창데시앙.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596",
-      "score": 30,
+      "homepage": "https://www.sujain-ys.com/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
+      "score": 31,
       "reasons": [
-        "D-3",
-        "분양가상한제"
+        "광역시",
+        "D-2"
       ]
     },
     {
@@ -698,57 +773,7 @@
       "score": 30,
       "reasons": [
         "765가구",
-        "D-5"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000591",
-      "name": "소사 휴먼빌",
-      "areaName": "경기",
-      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-      "supply": 45,
-      "noticeDate": "2026-11-20",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2028-05",
-      "announceDate": "2026-12-08",
-      "builder": "일신건영(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.소사휴먼빌.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
-      "score": 28,
-      "reasons": [
-        "수도권",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000590",
-      "name": "두산위브 시그니처 광양",
-      "areaName": "전남",
-      "address": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
-      "supply": 120,
-      "noticeDate": "2026-11-20",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2028-08",
-      "announceDate": "2026-12-08",
-      "builder": "두산건설 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.두산위브시그니처광양.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590",
-      "score": 28,
-      "reasons": [
-        "D-3",
-        "위브"
+        "D-4"
       ]
     },
     {
@@ -774,31 +799,6 @@
       "reasons": [
         "광역시",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000510",
-      "name": "연산역 수자인 센트리오",
-      "areaName": "부산",
-      "address": "부산광역시 연제구 연산동 580-4번지 일원",
-      "supply": 139,
-      "noticeDate": "2026-11-20",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-02",
-      "specialFrom": "2026-11-30",
-      "rank1From": "2026-12-01",
-      "moveInYm": "2029-12",
-      "announceDate": "2026-12-08",
-      "builder": "주식회사 비에스한양",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.sujain-ys.com/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
-      "score": 24,
-      "reasons": [
-        "광역시",
-        "D-3"
       ]
     }
   ]
