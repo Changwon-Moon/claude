@@ -1,21 +1,19 @@
 # 실거래 문 — 마지막 두드림
 
-- 시각(UTC): 2026-11-29T21:37:45Z
-- 실행: `46313175429`
+- 시각(UTC): 2026-11-30T00:31:24Z
+- 실행: `46329363179`
 
 ```
-🚪 실거래 API — ⚠️ 응답은 왔는데 **LAWD 11470 는 전 기간 0건**입니다
+🚪 실거래 API — ✅ **열려 있습니다** (LAWD 11470)
 🔑 MOLIT_API_KEY 모양: 64자 · 지문 4e34245e · 인코딩 안 됨
-· 11470 202607 [정규화·날것 모두 0(날것 HTTP 200)] — HTTP 200 · resultCode ?  · totalCount ? · item 0건
-    본문: <?xml version=1.0 encoding=UTF-8?><OpenAPI_ServiceResponse><cmmMsgHeader>  <errMsg>HTTP_ERROR</errMsg>  <returnAuthMsg>HTTP 에러</returnAuthMsg>  <returnReasonCode>04</returnReasonCode></cmmMsgH
-· 11470 202608 [정규화·날것 모두 0(날것 HTTP 200)] — HTTP 200 · resultCode ?  · totalCount ? · item 0건
-    본문: <?xml version=1.0 encoding=UTF-8?><OpenAPI_ServiceResponse><cmmMsgHeader>  <errMsg>HTTP_ERROR</errMsg>  <returnAuthMsg>HTTP 에러</returnAuthMsg>  <returnReasonCode>04</returnReasonCode></cmmMsgH
+· 11470 202607 [정규화] — HTTP 200 · resultCode 000 OK · totalCount 233 · item 1건
+· 11470 202608 [정규화] — HTTP 200 · resultCode 000 OK · totalCount 129 · item 1건
 
-resultCode 가 00 인데 0건이면 그 구역·기간에 신고된 거래가 없다는 뜻입니다.
+지금 수집을 돌리면 됩니다.
 
 🔀 같은 키로 다른 서비스:
-· 실거래 상세(지금 막힌 곳) — HTTP 200 · resultCode ? · item 0건 HTTP_ERROR HTTP 에러 
-· 실거래 기본(비상세) — HTTP 200 · resultCode ? · item 0건 HTTP_ERROR HTTP 에러 
-· 전월세 실거래 — HTTP 200 · resultCode ? · item 0건 HTTP_ERROR HTTP 에러 
+· 실거래 상세(지금 막힌 곳) — HTTP 200 · resultCode 000 · item 1건 OK 
+· 실거래 기본(비상세) — HTTP 200 · resultCode 000 · item 1건 OK 
+· 전월세 실거래 — HTTP 200 · resultCode 000 · item 1건 OK 
 · 건축물대장 — HTTP 200 · resultCode 00 · item 1건 NORMAL SERVICE 
 ```
