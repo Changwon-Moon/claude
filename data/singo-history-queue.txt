@@ -74,7 +74,7 @@ lawd=41173 umd=호계동 type=59 apt="평촌어바인퍼스트"
 lawd=11320 umd=창동 type=59 apt="쌍용"
 lawd=41273 umd=고잔동 type=59 apt="안산레이크타운푸르지오"
 lawd=41210 umd=하안동 type=59 apt="주공5"
-lawd=41173 umd=비산동 type=59 apt="더포레스트힐" force=1
+lawd=41173 umd=비산동 type=59 apt="더포레스트힐"
 lawd=41113 umd=호매실동 type=84 apt="벨섬시티" force=1
 lawd=41117 umd=망포동 type=59 apt="늘푸른벽산" force=1
 
