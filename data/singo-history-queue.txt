@@ -80,7 +80,7 @@ lawd=41115 umd=인계동 type=59 apt="수원센트럴아이파크자이"
 lawd=41173 umd=호계동 type=84 apt="호계2차현대홈타운"
 lawd=41610 umd=고산동 type=84 apt="더샵오포센트리체"
 lawd=41171 umd=석수동 type=59 apt="현대아파트"
-lawd=41192 umd=중동 type=59 apt="보람마을(아주)" force=1
+lawd=41192 umd=중동 type=59 apt="보람마을(아주)"
 lawd=41113 umd=호매실동 type=59 apt="호매실한신"
 
 lawd=41135 umd=삼평동 type=84 apt="봇들마을1단지(판교신미주)"
