@@ -75,7 +75,7 @@ lawd=41465 umd=동천동 type=84 apt="동천디이스트"
 lawd=41133 umd=여수동 type=59 apt="산들마을2단지"
 lawd=11545 umd=독산동 type=59 apt="금천롯데캐슬골드파크3차"
 lawd=11230 umd=제기동 type=59 apt="한신아파트"
-lawd=41173 umd=평촌동 type=59 apt="초원마을대림" force=1
+lawd=41173 umd=평촌동 type=59 apt="초원마을대림"
 lawd=11350 umd=공릉동 type=59 apt="태강아파트(아이파크)"
 lawd=41310 umd=인창동 type=59 apt="주공6" force=1
 lawd=41117 umd=매탄동 type=84 apt="현대힐스테이트"
