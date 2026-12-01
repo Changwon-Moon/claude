@@ -82,7 +82,7 @@ lawd=41117 umd=매탄동 type=84 apt="현대힐스테이트"
 lawd=11530 umd=개봉동 type=59 apt="한진"
 lawd=41597 umd=능동 type=84 apt="포스코더샵2차"
 lawd=41117 umd=망포동 type=84 apt="늘푸른벽산"
-lawd=41113 umd=권선동 type=59 apt="수원시청역SKVIEW" force=1
+lawd=41113 umd=권선동 type=59 apt="수원시청역SKVIEW"
 lawd=41117 umd=영통동 type=59 apt="신나무실신성" force=1
 
 lawd=41290 umd=별양동 type=84 apt="과천자이"
