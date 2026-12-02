@@ -8,83 +8,51 @@
 ── 시범한양 전용 59타입 (41135)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41135 --apt '시범한양' --umd '서현동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41135 --apt '시범한양' --umd '서현동' --type 59 --from 202001
 
-시범한양 · 전용 59타입 · 41135 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41135-시범한양-59.json
-거래 있던 달 44/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 18.95억 (2026-11-25 · 전용 59.13㎡ 7층)
-🧹 force=1 을 지웠습니다 — lawd=41135 umd=서현동 type=59 apt="시범한양"
+⏭ 이미 있음 — 41135-시범한양-59.json (다시 받으려면 force=1)
 
 ── 마곡엠밸리6단지 전용 84타입 (11500)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11500 --apt '마곡엠밸리6단지' --umd '마곡동' --type 84 --from 202001
 
-마곡엠밸리6단지 · 전용 84타입 · 11500 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11500-마곡엠밸리6단지-84.json
-거래 있던 달 42/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 18.1억 (2026-11-10 · 전용 84.99㎡ 9층)
+⏭ 이미 있음 — 11500-마곡엠밸리6단지-84.json (다시 받으려면 force=1)
 
 ── DMC래미안e편한세상 전용 84타입 (11410)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11410 --apt 'DMC래미안e편한세상' --umd '북가좌동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11410 --apt 'DMC래미안e편한세상' --umd '북가좌동' --type 84 --from 202001
 
-DMC래미안e편한세상 · 전용 84타입 · 11410 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11410-DMC래미안e편한세상-84.json
-거래 있던 달 69/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 16.95억 (2026-11-14 · 전용 84.92㎡ 17층)
-🧹 force=1 을 지웠습니다 — lawd=11410 umd=북가좌동 type=84 apt="DMC래미안e편한세상"
-   ⏸ 푸시 충돌 — 다시 시도 (1/3)
+⏭ 이미 있음 — 11410-DMC래미안e편한세상-84.json (다시 받으려면 force=1)
 
 ── 대림2 전용 84타입 (11530)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11530 --apt '대림2' --umd '신도림동' --type 84 --from 202001
 
-대림2 · 전용 84타입 · 11530 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11530-대림2-84.json
-거래 있던 달 55/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 15.5억 (2026-11-14 · 전용 84.95㎡ 23층)
+⏭ 이미 있음 — 11530-대림2-84.json (다시 받으려면 force=1)
 
 ── DMC래미안e편한세상 전용 59타입 (11410)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11410 --apt 'DMC래미안e편한세상' --umd '북가좌동' --type 59 --from 202001
 
-DMC래미안e편한세상 · 전용 59타입 · 11410 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11410-DMC래미안e편한세상-59.json
-거래 있던 달 59/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 14.9억 (2026-11-26 · 전용 59.97㎡ 14층)
+⏭ 이미 있음 — 11410-DMC래미안e편한세상-59.json (다시 받으려면 force=1)
 
 ── 관악드림(동아) 전용 84타입 (11620)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11620 --apt '관악드림(동아)' --umd '봉천동' --type 84 --from 202001
 
-관악드림(동아) · 전용 84타입 · 11620 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11620-관악드림동아-84.json
-거래 있던 달 58/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 13.4억 (2026-11-04 · 전용 84.96㎡ 3층)
+⏭ 이미 있음 — 11620-관악드림동아-84.json (다시 받으려면 force=1)
 
 ── 광명역센트럴자이 전용 59타입 (41210)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '광명역센트럴자이' --umd '일직동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '광명역센트럴자이' --umd '일직동' --type 59 --from 202001
 
-광명역센트럴자이 · 전용 59타입 · 41210 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41210-광명역센트럴자이-59.json
-거래 있던 달 52/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 13.4억 (2026-11-21 · 전용 59.9968㎡ 22층)
-🧹 force=1 을 지웠습니다 — lawd=41210 umd=일직동 type=59 apt="광명역센트럴자이"
+⏭ 이미 있음 — 41210-광명역센트럴자이-59.json (다시 받으려면 force=1)
 
 ── 시범우성 전용 84타입 (41135)
 
