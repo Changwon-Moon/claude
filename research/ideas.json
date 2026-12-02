@@ -2136,20 +2136,6 @@
       "at": "2026-12-03"
     },
     {
-      "id": "ah-remndr-2026930047",
-      "cat": "hot",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[줍줍] 청량리 롯데캐슬 하이루체",
-      "why": "서울 · 1세대 · 접수 ~2026-12-02 · 69점(서울·무순위·롯데캐슬)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-02",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-      "at": "2026-12-03"
-    },
-    {
       "id": "ah-remndr-2026930049",
       "cat": "todo",
       "topic": "부동산",
@@ -2203,6 +2189,20 @@
       "status": "",
       "deadline": "2026-12-09",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
+      "at": "2026-12-03"
+    },
+    {
+      "id": "ah-remndr-2026930047",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 청량리 롯데캐슬 하이루체",
+      "why": "서울 · 1세대 · 접수 ~2026-12-02 · 69점(서울·무순위·롯데캐슬)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-02",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
       "at": "2026-12-03"
     },
     {
