@@ -72,7 +72,7 @@
 lawd=11440 umd=아현동 type=84 apt="마포래미안푸르지오3단지"
 lawd=41117 umd=이의동 type=84 apt="자연앤힐스테이트"
 lawd=41450 umd=망월동 type=84 apt="미사강변푸르지오"
-lawd=11410 umd=남가좌동 type=59 apt="DMC센트럴아이파크" force=1
+lawd=11410 umd=남가좌동 type=59 apt="DMC센트럴아이파크"
 lawd=41450 umd=망월동 type=59 apt="미사강변루나리움" force=1
 lawd=11620 umd=신림동 type=59 apt="신림푸르지오"
 lawd=41115 umd=인계동 type=59 apt="수원센트럴아이파크자이" force=1
