@@ -1,0 +1,69 @@
+{
+  "kaptCode": "A14319012",
+  "kaptName": "자양더샵스타시티",
+  "jibun": "227-7",
+  "platGbCd": "0",
+  "totalUnits": 190,
+  "has5984": false,
+  "main": {
+    "exclusive": 163.53,
+    "units": 43,
+    "type": "164"
+  },
+  "groups": [
+    {
+      "exclusive": 163.53,
+      "units": 43
+    },
+    {
+      "exclusive": 139.6,
+      "units": 38
+    },
+    {
+      "exclusive": 119.41,
+      "units": 32
+    },
+    {
+      "exclusive": 100.32,
+      "units": 27
+    },
+    {
+      "exclusive": 127.95,
+      "units": 16
+    },
+    {
+      "exclusive": 96.98,
+      "units": 14
+    },
+    {
+      "exclusive": 177.97,
+      "units": 8
+    },
+    {
+      "exclusive": 110.92,
+      "units": 4
+    },
+    {
+      "exclusive": 135.61,
+      "units": 3
+    },
+    {
+      "exclusive": 193.58,
+      "units": 2
+    },
+    {
+      "exclusive": 131.37,
+      "units": 1
+    },
+    {
+      "exclusive": 187.11,
+      "units": 1
+    },
+    {
+      "exclusive": 243.94,
+      "units": 1
+    }
+  ],
+  "source": "국토교통부 건축물대장 전유공용면적(getBrExposPubuseAreaInfo) — 호마다 전유(아파트) 면적을 세었다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩 최종 리포트에 넣는다」. has5984=true 면 그 단지는 59·84 가 있다는 뜻이라 주력 타입 대상에서 뺀다."
+}

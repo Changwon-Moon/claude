@@ -1,0 +1,40 @@
+{
+  "kaptCode": "A44575307",
+  "kaptName": "동탄메타폴리스아파트",
+  "type": "128",
+  "jibun": "96",
+  "exclusive": 128.44,
+  "commonResidential": 53.652,
+  "supply": 182.09,
+  "pyeong": 55.08,
+  "pyeongLabel": "55평",
+  "sampleDong": "B동",
+  "sampleHo": "3204호",
+  "sampleCount": 4,
+  "ratio": 0.7054,
+  "parts": [
+    {
+      "purpose": "아파트 / 계단실,EV실,홀",
+      "floor": "지상 각층",
+      "area": 44.3694
+    },
+    {
+      "purpose": "아파트 / 벽체공유",
+      "floor": "지상 각층",
+      "area": 6.263
+    },
+    {
+      "purpose": "아파트 / 관리사무실,경로당,문고,주민공동시설,주민운동시설",
+      "floor": "지상 5층",
+      "area": 2.6524
+    },
+    {
+      "purpose": "아파트 / 로비",
+      "floor": "지상 5층",
+      "area": 0.3674
+    }
+  ],
+  "source": "국토교통부 건축물대장 전유공용면적(getBrExposPubuseAreaInfo)",
+  "platGbCd": "0",
+  "note": "공급면적 = 전유 + 「주건축물」 공용. 부속건축물 공용(지하주차장·관리·경비·기계전기)은 기타공용이라 뺀다. 용도 이름으로 거르지 않는 이유는 「승강기계단」이 '기계'에 걸리는 오탐 때문이다 — mainAtchGbCd 는 대장이 나눠 둔 칸이라 흔들리지 않는다."
+}
