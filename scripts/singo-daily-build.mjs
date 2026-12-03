@@ -141,7 +141,8 @@ hits.sort((a, b) => b.priceManwon - a.priceManwon);
 console.log(`📋 ${DATE} 신고가 ${hits.length}건\n`);
 
 /* ── ② 재료가 다 있나 — 없으면 대기열에 줄을 쓴다 ──────────────────────────── */
-const areaType = (a) => (a >= 82 ? "84" : a >= 56 ? "59" : String(Math.round(a)));
+/* 띠로 정한다(2026-12-03) — 59·84 밖은 반올림한 전용면적(주력 타입, 예: "95") */
+const areaType = (a) => (a >= 56 && a <= 62 ? "59" : a >= 82 && a <= 85.5 ? "84" : String(Math.round(a)));
 const need = { supply: [], hist: [], station: [], detail: [] };
 const noKey = [];
 const targets = [];

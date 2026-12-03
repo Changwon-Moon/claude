@@ -22,7 +22,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { fetchAptTradesMonth } from "./sources/molit.js";
 import { validTrades } from "./parse/molit.js";
-import { foldPeaks, PEAK_SCHEMA, BASELINE_FROM, baselineLabel, type PeakIndex } from "./parse/singo.js";
+import { foldPeaks, PEAK_SCHEMA, BASELINE_FROM, baselineLabel, setExtraTypes, extraTypesOf, type PeakIndex } from "./parse/singo.js";
+import { loadExtraTypes, extraSignature } from "./sources/extraTypes.js";
 import { singoRegions, monthRange } from "./sources/singoRegions.js";
 
 const CWD = process.env.INIT_CWD || process.cwd();
@@ -57,6 +58,10 @@ async function main() {
 
   const regions = singoRegions();
   const months = monthRange(from, to);
+  /* 🧩 주력 타입(2026-12-03) — 59·84 없는 단지의 세대수 최다 타입도 같은 인덱스에 접는다.
+   *    그 구에 등록된 묶음(서명)이 바뀌면 그 구만 **주력 타입 몫으로** 기준선부터 다시 받는다.
+   *    59·84 칸은 다시 접어도 값이 안 바뀐다(같은 거래의 최댓값) — 그래서 따로 가르지 않는다. */
+  setExtraTypes(loadExtraTypes(CWD));
   console.log(`최고가 인덱스(${baselineLabel(from)}) — 지역 ${regions.length}곳 × ${months.length}개월, 이번 실행 예산 ${budget}회`);
 
   // 속도 제한 대응 — 값은 실측으로 조정한다(2026-08-12: 296회쯤에서 처음 막혔다)
@@ -94,7 +99,16 @@ async function main() {
       idx = fresh();
     }
     const done = new Set(idx.meta.doneMonths);
-    const todo = months.filter((m) => !done.has(m));
+    const xHere = extraTypesOf(lawdCd);
+    const xm = idx.meta as typeof idx.meta & { extraSig?: string; extraDoneMonths?: string[] };
+    const sig = extraSignature(xHere);
+    if (xHere.length && xm.extraSig !== sig) {
+      console.log(`· ${gu} 주력 타입 묶음이 바뀌었습니다(${xHere.length}곳) — 주력 타입 몫을 기준선부터 다시 받습니다`);
+      xm.extraSig = sig;
+      xm.extraDoneMonths = [];
+    }
+    const xDone = new Set(xHere.length ? xm.extraDoneMonths ?? [] : months);
+    const todo = months.filter((m) => !done.has(m) || !xDone.has(m));
     if (!todo.length) continue;
 
     let touched = false;
@@ -105,7 +119,8 @@ async function main() {
         used++;
         const tx = validTrades(raw);
         foldedTotal += foldPeaks(idx.peaks, lawdCd, tx);
-        idx.meta.doneMonths.push(ym);
+        if (!done.has(ym)) idx.meta.doneMonths.push(ym);
+        if (xHere.length && !xDone.has(ym)) { (xm.extraDoneMonths ??= []).push(ym); xDone.add(ym); }
         touched = true;
       } catch (e) {
         used++;
@@ -131,6 +146,7 @@ async function main() {
     }
     if (touched) {
       idx.meta.doneMonths.sort();
+      xm.extraDoneMonths?.sort();
       idx.meta.gu = gu;
       idx.meta.updatedAt = new Date().toISOString().slice(0, 10);
       writeFileSync(path, JSON.stringify(idx, null, 0) + "\n");

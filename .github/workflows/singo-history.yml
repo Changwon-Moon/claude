@@ -151,7 +151,7 @@ jobs:
           while IFS= read -r LINE; do
             [ -z "$LINE" ] && continue
             LAWD=$(printf '%s' "$LINE" | sed -n 's/.*lawd=\([0-9]\{5\}\).*/\1/p')
-            TYPE=$(printf '%s' "$LINE" | sed -n 's/.*type=\([0-9]\{2\}\).*/\1/p')
+            TYPE=$(printf '%s' "$LINE" | sed -n 's/.*type=\([0-9]\{2,3\}\).*/\1/p')
             FROM=$(printf '%s' "$LINE" | sed -n 's/.*from=\([0-9]\{6\}\).*/\1/p')
             UMD=$(printf '%s' "$LINE" | sed -n 's/.*umd=\([^ ]*\).*/\1/p')
             APT=$(printf '%s' "$LINE" | sed -n 's/.*apt="\([^"]*\)".*/\1/p')

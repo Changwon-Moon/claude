@@ -21,7 +21,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { fetchAptTradesMonth } from "./sources/molit.js";
 import { validTrades, explainApiError } from "./parse/molit.js";
-import { areaType, sameApt, fullAptName, BASELINE_FROM, manwonToEok } from "./parse/singo.js";
+import { tradeType, setExtraTypes, sameApt, fullAptName, BASELINE_FROM, manwonToEok } from "./parse/singo.js";
+import { loadExtraTypes } from "./sources/extraTypes.js";
 import { pickRow, foldMonth } from "./parse/monthCache.js";
 import { readMonth, writeMonth, readMonthFallback } from "./monthCacheIo.js";
 import { buildUniverseLookup } from "./universeIndex.js";
@@ -56,7 +57,12 @@ async function main() {
   const lawdCd = arg("lawd");
   const aptNm = arg("apt");
   const umdNm = arg("umd");
-  const type = arg("type") as "59" | "84" | undefined;
+  const type = arg("type") as string | undefined;
+  /* 🧩 주력 타입(59·84 밖, 2026-12-03) — 등록부로 어느 단지의 몇 ㎡ 인지 가린다.
+     월 캐시(molit-monthly)에는 59·84 만 접혀 있으므로 **주력 타입은 캐시를 안 읽고 API 로 받는다** —
+     캐시에 그 달이 있다고 해서 주력 타입이 「거래 없음」인 것은 아니다(빈 곡선은 틀린 곡선이다). */
+  const isExtra = !!type && type !== "59" && type !== "84";
+  if (isExtra) setExtraTypes(loadExtraTypes(CWD));
   if (!lawdCd || !aptNm || !type) {
     console.error('사용법: --lawd 41135 --apt "상록마을(라이프2차)" [--umd 정자동] --type 84');
     process.exit(1);
@@ -109,7 +115,7 @@ async function main() {
      * 아침 알림이 매일 그 응답을 이미 받아 **월별로 접어 두므로**(molitSingoCli),
      * 여기서는 그것을 읽기만 하면 된다. 과거 달의 값은 변하지 않는다.
      * 캐시에 없는 달만 물어본다 — 캐시가 다 차면 **호출 0회**가 된다. */
-    const cached = readMonth(lawdCd, ym);
+    const cached = isExtra ? null : readMonth(lawdCd, ym);
     if (cached) {
       const r = pickRow(cached, aptNm, type, umdNm, sameApt);
       points.push({
@@ -132,7 +138,7 @@ async function main() {
         failStreak = 0;
         const tx = validTrades(raw).filter(
           (t) =>
-            areaType(t.area) === type &&
+            tradeType(t.area, lawdCd, t) === type &&
             (!umdNm || t.umdNm === umdNm) &&
             sameApt(t.aptNm, aptNm) &&
             t.dealingGbn !== "직거래",

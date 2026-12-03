@@ -304,7 +304,7 @@ catch { stOk = false; }
     const k = /kapt=(A\d+)/.exec(l)?.[1];
     const a = Number(/area=([\d.]+)/.exec(l)?.[1]);
     if (!k || !Number.isFinite(a)) return null;
-    const t = a >= 82 ? "84" : a >= 56 ? "59" : String(Math.round(a));
+    const t = (a >= 56 && a <= 62 ? "59" : a >= 82 && a <= 85.5 ? "84" : String(Math.round(a)));
     return `data/datasets/apt-supply/${k}-${t}.json`;
   });
   scan("data/singo-history-queue.txt", (l) => {

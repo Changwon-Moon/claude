@@ -1438,7 +1438,8 @@ if (KAPT && kapt?.hhld > 0) {
       대기열에 쓸 한 줄을 찍어 주니 사람은 그걸 밀기만 하면 된다. */
 let supply = null;
 if (KAPT) {
-  const type = hit.area >= 82 ? "84" : hit.area >= 56 ? "59" : String(Math.round(hit.area));
+  const a = hit.area; // 띠로 정한다(2026-12-03) — 59·84 밖은 주력 타입(반올림 전용면적)
+  const type = (a >= 56 && a <= 62 ? "59" : a >= 82 && a <= 85.5 ? "84" : String(Math.round(a)));
   const sp = P(`data/datasets/apt-supply/${KAPT}-${type}.json`);
   if (existsSync(sp)) {
     supply = JSON.parse(readFileSync(sp, "utf8"));

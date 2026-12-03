@@ -101,6 +101,8 @@ import {
 import { buildUrl as ahUrl, encKey as ahEncKey } from "./sources/applyhome.js";
 import {
   areaType as singoAreaType,
+  tradeType as singoTradeType,
+  setExtraTypes as singoSetExtra,
   pyeongLabel as singoPyeong,
   aptKey as singoAptKey,
   foldPeaks as singoFoldPeaks,
@@ -1118,6 +1120,16 @@ console.log("\n[청약홈 분양정보 파서]");
   check("전용 83.53 → 84타입(B타입)", singoAreaType(83.53) === "84", String(singoAreaType(83.53)));
   check("전용 74.9 는 대상 아님", singoAreaType(74.9) === null, String(singoAreaType(74.9)));
   check("전용 114.9 는 대상 아님(48평 신고가는 안 잡힌다)", singoAreaType(114.9) === null, String(singoAreaType(114.9)));
+  // 🧩 주력 타입(2026-12-03) — 등록된 단지의 그 한 타입만, 지번까지 맞아야 잡힌다
+  singoSetExtra([{ lawdCd: "11470", umd: "신정동", jibun: "319", exclusive: 95.04, type: "95", kaptCode: "A1" }]);
+  const tt = (a: number, umd: string, j: string, allow = true) => singoTradeType(a, "11470", { umdNm: umd, jibun: j }, allow);
+  check("주력 타입: 등록 단지 95.04 → 「95」", tt(95.04, "신정동", "319") === "95", String(tt(95.04, "신정동", "319")));
+  check("주력 타입: ±0.6 안(95.5) → 「95」", tt(95.5, "신정동", "319") === "95", String(tt(95.5, "신정동", "319")));
+  check("주력 타입: 같은 단지 다른 면적(65) 은 대상 아님", tt(65, "신정동", "319") === null, String(tt(65, "신정동", "319")));
+  check("주력 타입: 다른 지번의 95㎡ 는 대상 아님", tt(95.04, "신정동", "320") === null, String(tt(95.04, "신정동", "320")));
+  check("주력 타입: 판정 허락 전(allowExtra=false)엔 안 잡는다", tt(95.04, "신정동", "319", false) === null, String(tt(95.04, "신정동", "319", false)));
+  check("주력 타입: 59·84 는 등록부와 무관하게 그대로", tt(84.5, "신정동", "999") === "84", String(tt(84.5, "신정동", "999")));
+  singoSetExtra([]);
   check("전용 39.6 은 대상 아님", singoAreaType(39.6) === null, String(singoAreaType(39.6)));
   check("면적 0 은 대상 아님", singoAreaType(0) === null, String(singoAreaType(0)));
 

@@ -32,9 +32,13 @@ import {
   PEAK_SCHEMA,
   BASELINE_FROM,
   baselineLabel,
+  setExtraTypes,
+  extraTypesOf,
+  tradeType,
   type PeakIndex,
   type SingoHit,
 } from "./parse/singo.js";
+import { loadExtraTypes, extraSignature } from "./sources/extraTypes.js";
 import { jibunFromAddr, normJibun } from "./parse/aptInfo.js";
 import { foldMonth, needsRefresh } from "./parse/monthCache.js";
 import { hasMonth, writeMonth } from "./monthCacheIo.js";
@@ -166,6 +170,10 @@ async function main() {
   }
 
   const regions = singoRegions();
+  /* 🧩 주력 타입 등록부 — 비어 있으면 예전과 똑같이 59·84 만 본다 */
+  const extraAll = loadExtraTypes(CWD);
+  setExtraTypes(extraAll);
+  if (extraAll.length) console.log(`🧩 주력 타입 등록부 ${extraAll.length}곳 (59·84 없는 단지의 세대수 최다 타입)`);
   const months = recentMonths(today, nMonths);
   const hits: (SingoHit & { hhld: number; kaptCode: string | null })[] = [];
   const skipped: string[] = [];
@@ -206,6 +214,14 @@ async function main() {
     const need = monthRange(BASELINE_FROM, months[months.length - 2] ?? months[0]);
     const missing = need.filter((m) => !done.has(m));
     const judgeable = missing.length === 0 && uniReady;
+    /* 🧩 주력 타입(59·84 없는 단지의 세대수 최다 타입, 2026-12-03)은 **그 구의 주력 타입 역대 기록이
+     *    기준선부터 다 채워졌을 때만** 판정한다. 채워지기 전에 판정하면 최근 두 달만 본 「최고가」가
+     *    신고가로 나간다 — 그게 곧 오보다. 기록 채우기는 molit-peak-backfill 이 한다. */
+    const extraHere = extraTypesOf(lawdCd);
+    const xm = (idx.meta as { extraSig?: string; extraDoneMonths?: string[] });
+    const extraReady = extraHere.length > 0 && xm.extraSig === extraSignature(extraHere)
+      && need.every((m) => (xm.extraDoneMonths ?? []).includes(m));
+    if (extraHere.length && !extraReady) skipped.push(`${gu} (주력 타입 ${extraHere.length}곳 역대 기록 채우는 중)`);
     if (missing.length) skipped.push(`${gu} (초기 수집 ${missing.length}개월 남음)`);
     else if (!uniReady) skipped.push(`${gu} (명부 없음)`);
     else judged++;
@@ -257,13 +273,13 @@ async function main() {
 
     if (judgeable) {
       // 전용 59·84 · 중개거래 · 명부에 있는 단지 — 세 조건을 다 만족하는 것만 판정 대상
-      const target = tx.filter((t) => areaType(t.area) && t.dealingGbn !== "직거래");
+      const target = tx.filter((t) => tradeType(t.area, lawdCd, t, extraReady) && t.dealingGbn !== "직거래");
       const inUni: { t: AptTrade; u: UniverseItem }[] = [];
       for (const t of target) {
         const u = inUniverse(lawdCd, t.umdNm, t.aptNm, t.jibun);
         if (u) inUni.push({ t, u });
       }
-      const found = findSingo(idx.peaks, lawdCd, gu, inUni.map((x) => x.t));
+      const found = findSingo(idx.peaks, lawdCd, gu, inUni.map((x) => x.t), extraReady);
       for (const h of found) {
         const u = inUniverse(lawdCd, h.umdNm, h.aptNm, h.jibun);
         /* ── ⚠️ **명부 열쇠(kaptCode)를 버리지 않는다** (2026-09-03 오너 지시)

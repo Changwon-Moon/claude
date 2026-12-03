@@ -70,6 +70,48 @@ export function baselineLabel(from: string = BASELINE_FROM): string {
  *    `node scripts/singo-why.mjs <단지명> --type 59 --price <만원>` 을 돌린다 —
  *    명부·문턱·서브면적별 최고가·알림 이력을 그 자리에서 보여 준다. 파일을 손으로 뒤지지 않는다.
  */
+/* ── 🧩 주력 타입 (2026-12-03 오너: 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩 최종 리포트에 넣는다」)
+ *
+ * 59·84 띠 밖의 타입은 **명부에 등록된 단지의 그 한 타입만** 판정 대상이다.
+ * 그래서 면적만으로는 정할 수 없고 **어느 단지의 거래인지(구·법정동·지번)** 를 함께 봐야 한다.
+ * 등록부는 `data/datasets/apt-main-type/{kapt}.json` 에서 수집기가 읽어 `setExtraTypes` 로 넣는다.
+ * 등록부가 비어 있으면 모든 함수가 예전과 똑같이(59·84 만) 동작한다.
+ *
+ * ⚠️ 타입 이름은 반올림한 전용면적("95", "131")이다. 59·84 띠와 겹치지 않는다(겹치는 단지는 등록부가 뺀다). */
+export interface ExtraType { lawdCd: string; umd: string; jibun: string; exclusive: number; type: string; kaptCode: string }
+const EXTRA = new Map<string, ExtraType[]>();
+const jibunKey = (j?: string) => String(j ?? "").trim().replace(/^0+/, "").replace(/-0+$/, "").replace(/-0*(\d)/, "-$1");
+export function setExtraTypes(list: ExtraType[]): void {
+  EXTRA.clear();
+  for (const x of list) {
+    const k = `${x.lawdCd}|${x.umd.trim()}|${jibunKey(x.jibun)}`;
+    if (!EXTRA.has(k)) EXTRA.set(k, []);
+    EXTRA.get(k)!.push(x);
+  }
+}
+export function extraTypesOf(lawdCd: string): ExtraType[] {
+  return [...EXTRA.values()].flat().filter((x) => x.lawdCd === lawdCd);
+}
+/** 주력 타입이면 그 타입 이름, 아니면 null — 59·84 는 여기서 답하지 않는다 */
+export function extraTypeOf(area: number, lawdCd: string, umdNm: string, jibun?: string): string | null {
+  if (!EXTRA.size || !jibun) return null;
+  const xs = EXTRA.get(`${lawdCd}|${String(umdNm ?? "").trim()}|${jibunKey(jibun)}`);
+  if (!xs) return null;
+  for (const x of xs) if (Math.abs(area - x.exclusive) <= 0.6) return x.type;
+  return null;
+}
+/** 거래 → 타입. 59·84 띠가 먼저고, 아니면 (allowExtra 일 때만) 등록된 주력 타입 */
+export function tradeType(
+  area: number,
+  lawdCd: string,
+  t: { umdNm: string; jibun?: string },
+  allowExtra = true,
+): string | null {
+  const b = areaType(area);
+  if (b) return b;
+  return allowExtra ? extraTypeOf(area, lawdCd, t.umdNm, t.jibun) : null;
+}
+
 export function areaType(area: number): "59" | "84" | null {
   if (!Number.isFinite(area) || area <= 0) return null;
   if (area >= 56 && area <= 62) return "59";
@@ -173,7 +215,7 @@ export function peakKey(sggCd: string, umdNm: string, aptNm: string, area: numbe
 export interface PeakEntry {
   aptNm: string;
   umdNm: string;
-  type: "59" | "84";
+  type: string; // "59" · "84" · 주력 타입("95" 등)
   priceManwon: number;
   area: number;
   floor: number;
@@ -212,7 +254,7 @@ export interface TradeLike {
 export function foldPeaks(peaks: Record<string, PeakEntry>, lawdCd: string, trades: TradeLike[]): number {
   let updated = 0;
   for (const t of trades) {
-    const type = areaType(t.area);
+    const type = tradeType(t.area, lawdCd, t);
     if (!type) continue;
     const k = `${aptKey(lawdCd, t.umdNm, t.aptNm)}|${type}`;
     const cur = peaks[k];
@@ -250,7 +292,7 @@ export function milestoneCrossed(prevManwon: number, nowManwon: number): number 
 }
 
 export interface SingoHit extends TradeLike {
-  type: "59" | "84";
+  type: string; // "59" · "84" · 주력 타입
   pyeong: string; // "25평" · "34평"
   lawdCd: string;
   gu: string;
@@ -275,6 +317,8 @@ export function findSingo(
   lawdCd: string,
   gu: string,
   trades: TradeLike[],
+  /** 주력 타입을 판정할지 — 그 구의 주력 타입 역대 기록이 다 채워졌을 때만 true (빈 기록 위의 「신고가」는 오보다) */
+  allowExtra = false,
 ): SingoHit[] {
   const sorted = [...trades].sort((a, b) =>
     a.date === b.date ? a.priceManwon - b.priceManwon : a.date < b.date ? -1 : 1,
@@ -283,10 +327,10 @@ export function findSingo(
   // 같은 칸에서 여러 건이 연달아 경신될 수 있다. 그때 **직전 최고가는 이번 묶음이 들어오기 전의
   // 기록**이어야 한다 — 중간값을 기준으로 잡으면 사실과 다른 상승률이 나온다.
   const before = new Map<string, PeakEntry>();
-  const best = new Map<string, { t: TradeLike; type: "59" | "84" }>();
+  const best = new Map<string, { t: TradeLike; type: string }>();
 
   for (const t of sorted) {
-    const type = areaType(t.area);
+    const type = tradeType(t.area, lawdCd, t, allowExtra);
     if (!type) continue;
     const k = `${aptKey(lawdCd, t.umdNm, t.aptNm)}|${type}`;
     const cur = peaks[k];
@@ -309,7 +353,7 @@ export function findSingo(
     hits.push({
       ...t,
       type,
-      pyeong: PYEONG_LABEL[type],
+      pyeong: type === "59" || type === "84" ? PYEONG_LABEL[type] : "",
       lawdCd,
       gu,
       prevPeakManwon: base.priceManwon,
