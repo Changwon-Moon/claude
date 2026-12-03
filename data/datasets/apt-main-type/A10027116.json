@@ -1,0 +1,42 @@
+{
+  "kaptCode": "A10027116",
+  "kaptName": "미사강변센트럴자이",
+  "gu": "하남시",
+  "umd": "풍산동",
+  "hhld": 1222,
+  "basis": "trades",
+  "jibun": "480",
+  "has5984": false,
+  "main": {
+    "exclusive": 96.99,
+    "trades": 261,
+    "type": "97"
+  },
+  "groups": [
+    {
+      "exclusive": 96.99,
+      "trades": 261
+    },
+    {
+      "exclusive": 91.45,
+      "trades": 96
+    },
+    {
+      "exclusive": 101.79,
+      "trades": 32
+    },
+    {
+      "exclusive": 132.27,
+      "trades": 1
+    },
+    {
+      "exclusive": 132.94,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 391,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-07",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

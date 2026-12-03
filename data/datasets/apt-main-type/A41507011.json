@@ -1,0 +1,50 @@
+{
+  "kaptCode": "A41507011",
+  "kaptName": "당곡월드메르디앙",
+  "gu": "김포시",
+  "umd": "풍무동",
+  "hhld": 1846,
+  "basis": "trades",
+  "jibun": "748",
+  "has5984": false,
+  "main": {
+    "exclusive": 80,
+    "trades": 257,
+    "type": "80"
+  },
+  "groups": [
+    {
+      "exclusive": 80,
+      "trades": 257
+    },
+    {
+      "exclusive": 67.82,
+      "trades": 128
+    },
+    {
+      "exclusive": 55.74,
+      "trades": 123
+    },
+    {
+      "exclusive": 94.46,
+      "trades": 81
+    },
+    {
+      "exclusive": 128.69,
+      "trades": 22
+    },
+    {
+      "exclusive": 142.85,
+      "trades": 20
+    },
+    {
+      "exclusive": 116.58,
+      "trades": 17
+    }
+  ],
+  "totalTrades": 648,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-17",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

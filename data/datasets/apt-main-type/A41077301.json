@@ -1,0 +1,54 @@
+{
+  "kaptCode": "A41077301",
+  "kaptName": "위시티일산자이4단지",
+  "gu": "고양시일산동구",
+  "umd": "식사동",
+  "hhld": 1288,
+  "basis": "trades",
+  "jibun": "1504",
+  "has5984": false,
+  "main": {
+    "exclusive": 134.89,
+    "trades": 115,
+    "type": "135"
+  },
+  "groups": [
+    {
+      "exclusive": 134.89,
+      "trades": 115
+    },
+    {
+      "exclusive": 162.71,
+      "trades": 108
+    },
+    {
+      "exclusive": 133.61,
+      "trades": 34
+    },
+    {
+      "exclusive": 108.24,
+      "trades": 29
+    },
+    {
+      "exclusive": 176.71,
+      "trades": 20
+    },
+    {
+      "exclusive": 210.3,
+      "trades": 19
+    },
+    {
+      "exclusive": 240.18,
+      "trades": 11
+    },
+    {
+      "exclusive": 137.14,
+      "trades": 6
+    }
+  ],
+  "totalTrades": 342,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-18",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

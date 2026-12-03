@@ -1,0 +1,38 @@
+{
+  "kaptCode": "A13820007",
+  "kaptName": "문정시영",
+  "gu": "송파구",
+  "umd": "문정동",
+  "hhld": 1316,
+  "basis": "trades",
+  "jibun": "145",
+  "has5984": false,
+  "main": {
+    "exclusive": 39.69,
+    "trades": 269,
+    "type": "40"
+  },
+  "groups": [
+    {
+      "exclusive": 39.69,
+      "trades": 269
+    },
+    {
+      "exclusive": 35.46,
+      "trades": 112
+    },
+    {
+      "exclusive": 25.65,
+      "trades": 90
+    },
+    {
+      "exclusive": 46.26,
+      "trades": 76
+    }
+  ],
+  "totalTrades": 547,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-30",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

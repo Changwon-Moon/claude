@@ -1,0 +1,70 @@
+{
+  "kaptCode": "A43571004",
+  "kaptName": "광정목련한양",
+  "gu": "군포시",
+  "umd": "산본동",
+  "hhld": 1040,
+  "basis": "trades",
+  "jibun": "1088",
+  "has5984": true,
+  "main": {
+    "exclusive": 96.36,
+    "trades": 132,
+    "type": "96"
+  },
+  "groups": [
+    {
+      "exclusive": 96.36,
+      "trades": 132
+    },
+    {
+      "exclusive": 128.11,
+      "trades": 53
+    },
+    {
+      "exclusive": 151.4,
+      "trades": 44
+    },
+    {
+      "exclusive": 126.83,
+      "trades": 31
+    },
+    {
+      "exclusive": 149.76,
+      "trades": 15
+    },
+    {
+      "exclusive": 183.79,
+      "trades": 11
+    },
+    {
+      "exclusive": 87.45,
+      "trades": 2
+    },
+    {
+      "exclusive": 130.32,
+      "trades": 2
+    },
+    {
+      "exclusive": 81.06,
+      "trades": 1
+    },
+    {
+      "exclusive": 84.21,
+      "trades": 1
+    },
+    {
+      "exclusive": 108.31,
+      "trades": 1
+    },
+    {
+      "exclusive": 164.77,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 294,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-27",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

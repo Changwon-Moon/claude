@@ -1,0 +1,50 @@
+{
+  "kaptCode": "A41077306",
+  "kaptName": "위시티블루밍3단지",
+  "gu": "고양시일산동구",
+  "umd": "식사동",
+  "hhld": 1435,
+  "basis": "trades",
+  "jibun": "1510",
+  "has5984": false,
+  "main": {
+    "exclusive": 123.08,
+    "trades": 167,
+    "type": "123"
+  },
+  "groups": [
+    {
+      "exclusive": 123.08,
+      "trades": 167
+    },
+    {
+      "exclusive": 101.9,
+      "trades": 120
+    },
+    {
+      "exclusive": 145.34,
+      "trades": 85
+    },
+    {
+      "exclusive": 174.27,
+      "trades": 8
+    },
+    {
+      "exclusive": 174.88,
+      "trades": 5
+    },
+    {
+      "exclusive": 241.52,
+      "trades": 4
+    },
+    {
+      "exclusive": 218.66,
+      "trades": 3
+    }
+  ],
+  "totalTrades": 392,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-29",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

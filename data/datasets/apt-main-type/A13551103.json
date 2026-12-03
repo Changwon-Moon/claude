@@ -1,0 +1,50 @@
+{
+  "kaptCode": "A13551103",
+  "kaptName": "압구정한양아파트제1단지",
+  "gu": "강남구",
+  "umd": "압구정동",
+  "hhld": 1232,
+  "basis": "trades",
+  "jibun": "490",
+  "has5984": true,
+  "main": {
+    "exclusive": 63.87,
+    "trades": 48,
+    "type": "64"
+  },
+  "groups": [
+    {
+      "exclusive": 63.87,
+      "trades": 48
+    },
+    {
+      "exclusive": 49.98,
+      "trades": 38
+    },
+    {
+      "exclusive": 78.05,
+      "trades": 25
+    },
+    {
+      "exclusive": 91.21,
+      "trades": 21
+    },
+    {
+      "exclusive": 65.12,
+      "trades": 2
+    },
+    {
+      "exclusive": 83.04,
+      "trades": 2
+    },
+    {
+      "exclusive": 121.32,
+      "trades": 2
+    }
+  ],
+  "totalTrades": 138,
+  "period": "202001~202611",
+  "lastTrade": "2026-08-21",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

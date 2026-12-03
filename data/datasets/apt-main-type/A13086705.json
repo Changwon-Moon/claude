@@ -1,0 +1,74 @@
+{
+  "kaptCode": "A13086705",
+  "kaptName": "청량리미주",
+  "gu": "동대문구",
+  "umd": "청량리동",
+  "hhld": 1089,
+  "basis": "trades",
+  "jibun": "235-1",
+  "has5984": false,
+  "main": {
+    "exclusive": 101.65,
+    "trades": 64,
+    "type": "102"
+  },
+  "groups": [
+    {
+      "exclusive": 101.65,
+      "trades": 64
+    },
+    {
+      "exclusive": 86.78,
+      "trades": 30
+    },
+    {
+      "exclusive": 137.42,
+      "trades": 21
+    },
+    {
+      "exclusive": 124.76,
+      "trades": 19
+    },
+    {
+      "exclusive": 152.17,
+      "trades": 18
+    },
+    {
+      "exclusive": 127.11,
+      "trades": 9
+    },
+    {
+      "exclusive": 170.31,
+      "trades": 9
+    },
+    {
+      "exclusive": 104,
+      "trades": 4
+    },
+    {
+      "exclusive": 143.24,
+      "trades": 2
+    },
+    {
+      "exclusive": 88.2,
+      "trades": 1
+    },
+    {
+      "exclusive": 130.18,
+      "trades": 1
+    },
+    {
+      "exclusive": 159.5,
+      "trades": 1
+    },
+    {
+      "exclusive": 177.65,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 180,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-07",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

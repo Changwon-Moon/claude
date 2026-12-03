@@ -1,0 +1,62 @@
+{
+  "kaptCode": "A15873701",
+  "kaptName": "목동10단지",
+  "gu": "양천구",
+  "umd": "신정동",
+  "hhld": 2160,
+  "basis": "trades",
+  "jibun": "311",
+  "has5984": true,
+  "main": {
+    "exclusive": 53.82,
+    "trades": 83,
+    "type": "54"
+  },
+  "groups": [
+    {
+      "exclusive": 53.82,
+      "trades": 83
+    },
+    {
+      "exclusive": 70.2,
+      "trades": 61
+    },
+    {
+      "exclusive": 105.58,
+      "trades": 45
+    },
+    {
+      "exclusive": 127.21,
+      "trades": 24
+    },
+    {
+      "exclusive": 124.51,
+      "trades": 5
+    },
+    {
+      "exclusive": 79.55,
+      "trades": 4
+    },
+    {
+      "exclusive": 156.24,
+      "trades": 4
+    },
+    {
+      "exclusive": 156.87,
+      "trades": 3
+    },
+    {
+      "exclusive": 61.26,
+      "trades": 1
+    },
+    {
+      "exclusive": 85,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 231,
+  "period": "202001~202611",
+  "lastTrade": "2026-10-07",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

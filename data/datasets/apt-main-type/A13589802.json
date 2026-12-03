@@ -1,0 +1,54 @@
+{
+  "kaptCode": "A13589802",
+  "kaptName": "압구정현대아파트",
+  "gu": "강남구",
+  "umd": "압구정동",
+  "hhld": 3130,
+  "basis": "trades",
+  "jibun": "369-1",
+  "has5984": false,
+  "main": {
+    "exclusive": 160.28,
+    "trades": 36,
+    "type": "160"
+  },
+  "groups": [
+    {
+      "exclusive": 160.28,
+      "trades": 36
+    },
+    {
+      "exclusive": 131.48,
+      "trades": 28
+    },
+    {
+      "exclusive": 196.21,
+      "trades": 25
+    },
+    {
+      "exclusive": 161.19,
+      "trades": 18
+    },
+    {
+      "exclusive": 198.41,
+      "trades": 15
+    },
+    {
+      "exclusive": 196.84,
+      "trades": 14
+    },
+    {
+      "exclusive": 162.94,
+      "trades": 2
+    },
+    {
+      "exclusive": 162.27,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 139,
+  "period": "202001~202611",
+  "lastTrade": "2026-11-11",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

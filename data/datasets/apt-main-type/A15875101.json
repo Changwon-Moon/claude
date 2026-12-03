@@ -1,0 +1,82 @@
+{
+  "kaptCode": "A15875101",
+  "kaptName": "목동1단지",
+  "gu": "양천구",
+  "umd": "목동",
+  "hhld": 1882,
+  "basis": "trades",
+  "jibun": "901",
+  "has5984": true,
+  "main": {
+    "exclusive": 65.34,
+    "trades": 58,
+    "type": "65"
+  },
+  "groups": [
+    {
+      "exclusive": 65.34,
+      "trades": 58
+    },
+    {
+      "exclusive": 66,
+      "trades": 31
+    },
+    {
+      "exclusive": 47.52,
+      "trades": 25
+    },
+    {
+      "exclusive": 99.15,
+      "trades": 25
+    },
+    {
+      "exclusive": 51.48,
+      "trades": 24
+    },
+    {
+      "exclusive": 98.08,
+      "trades": 20
+    },
+    {
+      "exclusive": 154.44,
+      "trades": 13
+    },
+    {
+      "exclusive": 91.26,
+      "trades": 10
+    },
+    {
+      "exclusive": 88.5,
+      "trades": 9
+    },
+    {
+      "exclusive": 83.23,
+      "trades": 8
+    },
+    {
+      "exclusive": 90.06,
+      "trades": 8
+    },
+    {
+      "exclusive": 125.44,
+      "trades": 8
+    },
+    {
+      "exclusive": 116.29,
+      "trades": 6
+    },
+    {
+      "exclusive": 123.19,
+      "trades": 6
+    },
+    {
+      "exclusive": 96.9,
+      "trades": 4
+    }
+  ],
+  "totalTrades": 255,
+  "period": "202001~202611",
+  "lastTrade": "2026-10-22",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}

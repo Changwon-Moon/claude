@@ -1,0 +1,70 @@
+{
+  "kaptCode": "A14319012",
+  "kaptName": "자양더샵스타시티",
+  "gu": "광진구",
+  "umd": "자양동",
+  "hhld": 1177,
+  "basis": "trades",
+  "jibun": "227-7",
+  "has5984": false,
+  "main": {
+    "exclusive": 139.6,
+    "trades": 72,
+    "type": "140"
+  },
+  "groups": [
+    {
+      "exclusive": 139.6,
+      "trades": 72
+    },
+    {
+      "exclusive": 163.53,
+      "trades": 60
+    },
+    {
+      "exclusive": 100.32,
+      "trades": 45
+    },
+    {
+      "exclusive": 119.41,
+      "trades": 38
+    },
+    {
+      "exclusive": 96.98,
+      "trades": 22
+    },
+    {
+      "exclusive": 127.95,
+      "trades": 22
+    },
+    {
+      "exclusive": 135.61,
+      "trades": 7
+    },
+    {
+      "exclusive": 177.97,
+      "trades": 7
+    },
+    {
+      "exclusive": 110.92,
+      "trades": 3
+    },
+    {
+      "exclusive": 131.37,
+      "trades": 3
+    },
+    {
+      "exclusive": 193.58,
+      "trades": 1
+    },
+    {
+      "exclusive": 243.94,
+      "trades": 1
+    }
+  ],
+  "totalTrades": 281,
+  "period": "202001~202611",
+  "lastTrade": "2026-08-14",
+  "source": "국토교통부 아파트 매매 실거래가 — 명부 매칭(이름·지번 상호검사)된 중개거래를 전용면적별로 셌다",
+  "note": "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」 → 대장이 필지별이라 「거래량 최다 타입」으로(오너 선택). has5984=true 면 59·84 로 이미 판정되는 단지라 등록부에서 뺀다."
+}
