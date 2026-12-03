@@ -23,6 +23,7 @@ export function loadExtraTypes(root: string): ExtraType[] {
     try {
       const d = JSON.parse(readFileSync(join(dir, f), "utf8"));
       if (d.has5984) continue;
+      if (d.basis !== "trades") continue; // 거래량으로 정한 것만(오너 2026-12-03 선택) — 대장 한 필지 표본은 단지 전체가 아니다
       const u = byKapt.get(d.kaptCode);
       if (!u || !d.main?.exclusive || !d.jibun) continue;
       out.push({ lawdCd: u.lawdCd, umd: u.umd, jibun: String(d.jibun), exclusive: Number(d.main.exclusive), type: String(d.main.type), kaptCode: d.kaptCode });

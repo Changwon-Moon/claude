@@ -31,7 +31,8 @@
     "collect-month-backfill": "tsx src/monthBackfillCli.ts",
     "fold-month-cache": "tsx src/monthFoldCli.ts",
     "collect-foreign-house": "tsx src/foreignHouseCli.ts",
-    "collect-wage-bracket": "tsx src/wageBracketCli.ts"
+    "collect-wage-bracket": "tsx src/wageBracketCli.ts",
+    "collect-main-type": "tsx src/mainTypeCensusCli.ts"
   },
   "dependencies": {},
   "devDependencies": {
