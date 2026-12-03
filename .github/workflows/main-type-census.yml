@@ -49,4 +49,5 @@ jobs:
           [ -e data/datasets/apt-main-type ] && git add data/datasets/apt-main-type || true
           git diff --cached --quiet && { echo "바뀐 것 없음"; exit 0; }
           git commit -m "주력 타입 정하기 — 59·84 없는 단지의 거래량 최다 타입"
-          for i in 1 2 3; do git pull --rebase --autostash origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 10; done
+          for i in 1 2 3; do git pull --rebase -X theirs --autostash origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 10; done
+          git log origin/${{ github.ref_name }} -1 --format=%s | grep -q "주력 타입 정하기" || { echo "::error::커밋을 원격에 못 올렸습니다"; exit 1; }
