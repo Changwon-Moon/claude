@@ -79,7 +79,7 @@ lawd=41115 umd=인계동 type=59 apt="수원센트럴아이파크자이"
 lawd=41133 umd=금광동 type=59 apt="래미안금광"
 lawd=41360 umd=다산동 type=84 apt="플루리움4,5단지"
 lawd=41370 umd=내삼미동 type=84 apt="오산대역세교자이"
-lawd=41117 umd=영통동 type=59 apt="벽적골롯데" force=1
+lawd=41117 umd=영통동 type=59 apt="벽적골롯데"
 lawd=41117 umd=매탄동 type=84 apt="임광"
 lawd=41117 umd=영통동 type=59 apt="신나무실신성" force=1
 
