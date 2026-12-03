@@ -115,6 +115,10 @@ jobs:
         id: gate
         run: |
           DONE=$(node -e "try{const p=require('./data/datasets/molit-peak/_progress.json');console.log(p.complete?'yes':'no')}catch{console.log('no')}")
+          # 🧩 59·84 가 다 찼어도 주력 타입(2026-12-03) 몫이 남았으면 돈다
+          if [ "$DONE" = "yes" ] && [ "$(node scripts/peak-extra-pending.mjs)" = "yes" ]; then
+            echo "🧩 주력 타입 몫이 남았습니다 — 채웁니다"; DONE=no
+          fi
           echo "complete=$DONE" >> "$GITHUB_OUTPUT"
           [ "$DONE" = "yes" ] && echo "✅ 역대 인덱스가 이미 완성돼 있습니다 — 이번 실행은 할 일이 없습니다"
           exit 0
