@@ -29,7 +29,12 @@ const arg = (n: string) => {
 
 const KEY = process.env.DATA_GO_KR_API_KEY || process.env.MOLIT_API_KEY || "";
 const KAPT = arg("kapt");
-const AREA = Number(arg("area"));
+let AREA = Number(arg("area"));
+/* ── `--count-units` (2026-12-03 오너: 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩」)
+ *    전용면적을 미리 주지 않는다. 대장의 **호마다 전유면적**을 세어 가장 많은 타입을 고르고,
+ *    그 타입의 공급면적 파일까지 같은 응답으로 만든다(호출 추가 0회).
+ *    분포는 `data/datasets/apt-main-type/{kapt}.json` 에 그대로 남긴다 — 고른 근거다. */
+const COUNT = process.argv.includes("--count-units");
 const OUT = arg("out") || "data/datasets/apt-supply";
 
 /* ⚠️ `process.cwd()` 를 쓰지 않는다 — 이 저장소의 알려진 함정이다.
@@ -40,7 +45,7 @@ const OUT = arg("out") || "data/datasets/apt-supply";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 
 if (!KEY) { console.error("::error::DATA_GO_KR_API_KEY 가 없습니다 (건축물대장은 이 키로 열립니다)"); process.exit(1); }
-if (!/^A\d+$/.test(KAPT) || !Number.isFinite(AREA)) {
+if (!/^A\d+$/.test(KAPT) || (!COUNT && !Number.isFinite(AREA))) {
   console.error("::error::사용법: --kapt A44340013 --area 84.92");
   process.exit(1);
 }
@@ -247,6 +252,51 @@ async function main() {
     process.exit(1);
   }
 
+  if (COUNT) {
+    /* 호(동|호)마다 전유(아파트) 면적을 더해 하나의 전용면적으로 본다 — supplyAreaOf 와 같은 규칙 */
+    const byHo = new Map<string, number>();
+    for (const r of all) {
+      if (!String(r.exposPubuseGbCdNm ?? "").includes("전유")) continue;
+      if (!/아파트|공동주택/.test(String(r.mainPurpsCdNm ?? ""))) continue;
+      const k = `${String(r.dongNm ?? "").trim()}|${String(r.hoNm ?? "").trim()}`;
+      byHo.set(k, (byHo.get(k) ?? 0) + Number(r.area || 0));
+    }
+    const dist = new Map<string, number>();
+    for (const ex of byHo.values()) {
+      if (!(ex > 0)) continue;
+      const k = ex.toFixed(2);
+      dist.set(k, (dist.get(k) ?? 0) + 1);
+    }
+    const rows = [...dist.entries()].map(([ex, n]) => ({ exclusive: Number(ex), units: n }))
+      .sort((a, b) => b.units - a.units || a.exclusive - b.exclusive);
+    if (!rows.length) { console.error(`::error::전유(아파트) 호를 하나도 못 찾았습니다(지번 ${usedJibun})`); process.exit(1); }
+    /* 같은 타입이 소수점 둘째 자리만 다르게 적힌 경우(84.43 / 84.42)를 묶는다 — ±0.6㎡ 이웃을 합친다 */
+    const groups: { exclusive: number; units: number; members: number[] }[] = [];
+    for (const r of rows) {
+      const g = groups.find((x) => Math.abs(x.exclusive - r.exclusive) <= 0.6);
+      if (g) { g.units += r.units; g.members.push(r.exclusive); } else groups.push({ ...r, members: [r.exclusive] });
+    }
+    groups.sort((a, b) => b.units - a.units || a.exclusive - b.exclusive);
+    const main = groups[0];
+    const band = (a: number) => (a >= 56 && a <= 62) || (a >= 82 && a <= 85.5);
+    const has5984 = groups.some((g) => band(g.exclusive));
+    const totalUnits = groups.reduce((a, g) => a + g.units, 0);
+    const mtDir = join(ROOT, "data/datasets/apt-main-type");
+    mkdirSync(mtDir, { recursive: true });
+    writeFileSync(join(mtDir, `${KAPT}.json`), JSON.stringify({
+      kaptCode: KAPT, kaptName: info.name, jibun: usedJibun, platGbCd: usedPlat,
+      totalUnits, has5984,
+      main: { exclusive: main.exclusive, units: main.units, type: String(Math.round(main.exclusive)) },
+      groups: groups.map((g) => ({ exclusive: g.exclusive, units: g.units })),
+      source: "국토교통부 건축물대장 전유공용면적(getBrExposPubuseAreaInfo) — 호마다 전유(아파트) 면적을 세었다",
+      note: "오너 2026-12-03 「59·84 없는 대상 단지는 세대수가 가장 많은 타입 1개씩 최종 리포트에 넣는다」. "
+          + "has5984=true 면 그 단지는 59·84 가 있다는 뜻이라 주력 타입 대상에서 뺀다.",
+    }, null, 2) + "\n", "utf8");
+    console.log(`📐 ${info.name} — 호 ${totalUnits}개 · 주력 전용 ${main.exclusive}㎡ (${main.units}호)${has5984 ? " · ⚠️ 59·84 타입도 있음" : ""}`);
+    for (const g of groups.slice(0, 6)) console.log(`     · 전용 ${g.exclusive}㎡ — ${g.units}호`);
+    AREA = main.exclusive;
+  }
+
   const sa = supplyAreaOf(all, AREA);
   if (!sa) {
     // 지어내지 않는다. 못 찾았으면 파일을 만들지 않는다.
@@ -254,7 +304,9 @@ async function main() {
     process.exit(1);
   }
 
-  const type = AREA >= 82 ? "84" : AREA >= 56 ? "59" : String(Math.round(AREA));
+  /* ⚠️ 타입 이름은 **띠**로 정한다(2026-12-03) — 예전 `AREA >= 82 ? "84"` 는 95·131㎡ 도 「84」로 적었다.
+     59·84 띠(parse/singo.ts areaType 과 같은 경계) 밖은 반올림한 전용면적이 타입 이름이다. */
+  const type = AREA >= 56 && AREA <= 62 ? "59" : AREA >= 82 && AREA <= 85.5 ? "84" : String(Math.round(AREA));
   const outDir = join(ROOT, OUT);
   mkdirSync(outDir, { recursive: true });
   const path = join(outDir, `${KAPT}-${type}.json`);
