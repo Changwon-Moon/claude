@@ -5283,6 +5283,33 @@
         "singo-수원시청역SKVIEW-59-1202:5be27162c8ed",
         "singo-신나무실신성-59-1202:383952e259b8"
       ]
+    },
+    {
+      "label": "singo-daily-2026-12-03",
+      "title": "🔥 12월 3일 신고가 7곳",
+      "cards": [
+        "singo-시범한양-59-1203",
+        "singo-마곡엠밸리6단지-84",
+        "singo-DMC래미안e편한세상-84-1203",
+        "singo-대림2-84",
+        "singo-DMC래미안e편한세상-59",
+        "singo-관악드림동아-84",
+        "singo-광명역센트럴자이-59-1203"
+      ],
+      "caption": "singo-daily-2026-12-03",
+      "state": "오너 확정",
+      "note": "하루치 신고가를 **캐러셀 한 게시물**로 묶은 세트(오너 2026-08-25 \"하루에 제작되는 카드들은 1개로 묶어서\"). 장 순서는 **거래가 큰 순** — 첫 장이 표지다. 캐러셀 상한 30장. 흡수한 개별 세트 7개의 확정 md5 를 그대로 옮겨 담았다 — 확정 증거는 사라지지 않는다. 개별 캡션 파일은 지우지 않는다(카드별 사실 확인에 쓴다). 정기물이라 픽셀 기준값 미등록. / 오너 2026-12-03 확정 — 7장. 신도림 대림2·관악드림타운(이름 오너) · 리치고 평: 신도림대림84 32평·관악드림84 33평·DMC래미안e편한세상59 26평",
+      "pixelPolicy": "정기물 — data/datasets/singo-history/,data/datasets/molit,data/datasets/apt-station/,data/datasets/apt-detail/,data/datasets/apt-supply/ 갱신 시 다시 그려진다. pixel-baselines 에 넣지 않는다(같은 데이터면 같은 픽셀이라는 결정성으로 보증)",
+      "confirmedAt": "2026-12-03",
+      "confirmedMd5": [
+        "singo-시범한양-59-1203:ade8cdb8d1fe",
+        "singo-마곡엠밸리6단지-84:f689bcff24f5",
+        "singo-DMC래미안e편한세상-84-1203:6cd5c3cc62e8",
+        "singo-대림2-84:9a7324268e11",
+        "singo-DMC래미안e편한세상-59:a4d04163d48d",
+        "singo-관악드림동아-84:4543fabea254",
+        "singo-광명역센트럴자이-59-1203:8debbf89ecbd"
+      ]
     }
   ]
 }
