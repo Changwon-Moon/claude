@@ -10,10 +10,10 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-03",
+    "collectedFor": "2026-12-04",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2966,
+      "APT 분양정보": 2968,
       "APT 무순위/잔여세대": 1774
     },
     "unit": {
@@ -45,7 +45,7 @@
         "수도권",
         "37가구",
         "무순위",
-        "D-5",
+        "D-4",
         "롯데캐슬"
       ]
     },
@@ -73,7 +73,7 @@
         "수도권",
         "371가구",
         "무순위",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -100,33 +100,7 @@
         "수도권",
         "182가구",
         "무순위",
-        "D-4"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026930047",
-      "name": "청량리 롯데캐슬 하이루체",
-      "areaName": "서울",
-      "address": "서울특별시 동대문구 청량리동 199번지 일원",
-      "supply": 1,
-      "noticeDate": "2026-11-26",
-      "receiptFrom": "2026-12-02",
-      "receiptTo": "2026-12-02",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2026-12",
-      "announceDate": "2026-12-07",
-      "builder": "청량리제7구역주택재개발정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-      "score": 69,
-      "reasons": [
-        "서울",
-        "무순위",
-        "롯데캐슬"
+        "D-3"
       ]
     },
     {
@@ -152,8 +126,35 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-4",
+        "D-3",
         "e편한세상"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "areaName": "서울",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "supply": 146,
+      "noticeDate": "2026-12-03",
+      "receiptFrom": "2026-12-15",
+      "receiptTo": "2026-12-17",
+      "specialFrom": "2026-12-14",
+      "rank1From": "2026-12-15",
+      "moveInYm": "2027-02",
+      "announceDate": "2026-12-23",
+      "builder": "롯데건설(주)",
+      "priceCap": true,
+      "speculative": true,
+      "homepage": "https://www.lottecastle.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "score": 63,
+      "reasons": [
+        "서울",
+        "롯데캐슬",
+        "분양가상한제",
+        "투기과열지구"
       ]
     },
     {
@@ -178,8 +179,62 @@
       "score": 59,
       "reasons": [
         "1,165가구 대단지",
-        "D-6",
+        "D-5",
         "푸르지오",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000612",
+      "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+      "areaName": "경기",
+      "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+      "supply": 661,
+      "noticeDate": "2026-11-27",
+      "receiptFrom": "2026-12-09",
+      "receiptTo": "2026-12-10",
+      "specialFrom": "2026-12-07",
+      "rank1From": "2026-12-09",
+      "moveInYm": "2029-05",
+      "announceDate": "2026-12-16",
+      "builder": "(주)동일토건",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://용인동일하이빌파크밸리2단지.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
+      "score": 56,
+      "reasons": [
+        "수도권",
+        "661가구",
+        "D-6",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000611",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "areaName": "경기",
+      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
+      "supply": 726,
+      "noticeDate": "2026-11-26",
+      "receiptFrom": "2026-12-07",
+      "receiptTo": "2026-12-10",
+      "specialFrom": null,
+      "rank1From": "2026-12-07",
+      "moveInYm": "2030-06",
+      "announceDate": "2026-12-23",
+      "builder": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://apply.lh.or.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
+      "score": 56,
+      "reasons": [
+        "수도권",
+        "726가구",
+        "D-6",
         "분양가상한제"
       ]
     },
@@ -206,7 +261,7 @@
       "reasons": [
         "광역시",
         "507가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -233,7 +288,7 @@
       "reasons": [
         "광역시",
         "648가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -260,85 +315,8 @@
       "reasons": [
         "광역시",
         "818가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000612",
-      "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-      "areaName": "경기",
-      "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-      "supply": 661,
-      "noticeDate": "2026-11-27",
-      "receiptFrom": "2026-12-09",
-      "receiptTo": "2026-12-10",
-      "specialFrom": "2026-12-07",
-      "rank1From": "2026-12-09",
-      "moveInYm": "2029-05",
-      "announceDate": "2026-12-16",
-      "builder": "(주)동일토건",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://용인동일하이빌파크밸리2단지.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
-      "score": 48,
-      "reasons": [
-        "수도권",
-        "661가구",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000611",
-      "name": "병점복합타운 주복1블록 공공분양",
-      "areaName": "경기",
-      "address": "경기도 화성시 병점구 병점동, 진안동 일원 병점복합타운 내 주복1블록",
-      "supply": 726,
-      "noticeDate": "2026-11-26",
-      "receiptFrom": "2026-12-07",
-      "receiptTo": "2026-12-10",
-      "specialFrom": null,
-      "rank1From": "2026-12-07",
-      "moveInYm": "2030-06",
-      "announceDate": "2026-12-23",
-      "builder": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://apply.lh.or.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
-      "score": 48,
-      "reasons": [
-        "수도권",
-        "726가구",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910311",
-      "name": "향남역 그로브 스위첸",
-      "areaName": "경기",
-      "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
-      "supply": 2,
-      "noticeDate": "2026-11-26",
-      "receiptFrom": "2026-12-01",
-      "receiptTo": "2026-12-01",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-06",
-      "announceDate": "2026-12-04",
-      "builder": "대신자산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://향남역스위첸.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
-      "score": 47,
-      "reasons": [
-        "수도권",
-        "무순위"
       ]
     },
     {
@@ -364,7 +342,7 @@
       "reasons": [
         "수도권",
         "592가구",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -390,7 +368,7 @@
       "reasons": [
         "광역시",
         "1,968가구 대단지",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -415,7 +393,7 @@
       "score": 42,
       "reasons": [
         "562가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -441,7 +419,7 @@
       "score": 37,
       "reasons": [
         "765가구",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -466,7 +444,7 @@
       "score": 36,
       "reasons": [
         "광역시",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -493,6 +471,30 @@
       "reasons": [
         "수도권",
         "투기과열지구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "areaName": "경기",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "supply": 5,
+      "noticeDate": "2026-12-03",
+      "receiptFrom": "2026-12-14",
+      "receiptTo": "2026-12-15",
+      "specialFrom": null,
+      "rank1From": "2026-12-14",
+      "moveInYm": "2030-09",
+      "announceDate": "2026-12-21",
+      "builder": "(주)서희건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.starhills-yg.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "score": 20,
+      "reasons": [
+        "수도권"
       ]
     }
   ]
