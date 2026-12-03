@@ -70,7 +70,7 @@
 # ⚡ 2026-12-03 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-04 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 lawd=11440 umd=아현동 type=84 apt="마포래미안푸르지오3단지"
-lawd=41117 umd=이의동 type=84 apt="자연앤힐스테이트" force=1
+lawd=41117 umd=이의동 type=84 apt="자연앤힐스테이트"
 lawd=41450 umd=망월동 type=84 apt="미사강변푸르지오" force=1
 lawd=11410 umd=남가좌동 type=59 apt="DMC센트럴아이파크" force=1
 lawd=41450 umd=망월동 type=59 apt="미사강변루나리움" force=1

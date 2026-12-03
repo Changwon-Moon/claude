@@ -5,14 +5,14 @@
     "aptNm": "자연앤힐스테이트",
     "type": "84",
     "from": "202001",
-    "to": "202609",
-    "monthsTried": 81,
+    "to": "202612",
+    "monthsTried": 84,
     "monthsFailed": 0,
-    "monthsTraded": 78,
+    "monthsTraded": 81,
     "peak": {
-      "manwon": 214000,
-      "date": "2026-09-21",
-      "area": 84.37,
+      "manwon": 218000,
+      "date": "2026-12-03",
+      "area": 84.63,
       "floor": 7
     },
     "source": "국토교통부 아파트 매매 실거래가 상세자료",
@@ -742,10 +742,37 @@
     {
       "ym": "202609",
       "maxManwon": 214000,
-      "count": 1,
+      "count": 4,
       "area": 84.37,
       "floor": 7,
       "date": "2026-09-21",
+      "ok": true
+    },
+    {
+      "ym": "202610",
+      "maxManwon": 213000,
+      "count": 5,
+      "area": 84.5,
+      "floor": 6,
+      "date": "2026-10-29",
+      "ok": true
+    },
+    {
+      "ym": "202611",
+      "maxManwon": 214000,
+      "count": 3,
+      "area": 84.5,
+      "floor": 20,
+      "date": "2026-11-07",
+      "ok": true
+    },
+    {
+      "ym": "202612",
+      "maxManwon": 218000,
+      "count": 1,
+      "area": 84.63,
+      "floor": 7,
+      "date": "2026-12-03",
       "ok": true
     }
   ]
