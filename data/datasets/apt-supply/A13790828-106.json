@@ -1,0 +1,31 @@
+{
+  "kaptCode": "A13790828",
+  "kaptName": "신반포4차",
+  "type": "106",
+  "jibun": "70",
+  "exclusive": 105.89,
+  "commonResidential": 7.89,
+  "supply": 113.78,
+  "pyeong": 34.42,
+  "pyeongLabel": "34평",
+  "sampleDong": "203동",
+  "sampleHo": "304호",
+  "sampleCount": 44,
+  "ratio": 0.9307,
+  "parts": [
+    {
+      "purpose": "/",
+      "floor": "지층",
+      "area": 7.29
+    },
+    {
+      "purpose": "/",
+      "floor": "옥탑",
+      "area": 0.6
+    }
+  ],
+  "warn": "전용률 93.1% — 흔한 범위(70~90%) 밖이다. parts 를 보고 기타공용이 주건축물로 잡혔는지, 정말 그런 단지인지 확인할 것",
+  "source": "국토교통부 건축물대장 전유공용면적(getBrExposPubuseAreaInfo)",
+  "platGbCd": "0",
+  "note": "공급면적 = 전유 + 「주건축물」 공용. 부속건축물 공용(지하주차장·관리·경비·기계전기)은 기타공용이라 뺀다. 용도 이름으로 거르지 않는 이유는 「승강기계단」이 '기계'에 걸리는 오탐 때문이다 — mainAtchGbCd 는 대장이 나눠 둔 칸이라 흔들리지 않는다."
+}
