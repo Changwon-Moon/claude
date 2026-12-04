@@ -8,96 +8,58 @@
 ── 고덕그라시움 전용 59타입 (11740)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11740 --apt '고덕그라시움' --umd '고덕동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11740 --apt '고덕그라시움' --umd '고덕동' --type 59 --from 202001
 
-고덕그라시움 · 전용 59타입 · 11740 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11740-고덕그라시움-59.json
-거래 있던 달 74/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 22억 (2026-11-07 · 전용 59.785㎡ 12층)
-🧹 force=1 을 지웠습니다 — lawd=11740 umd=고덕동 type=59 apt="고덕그라시움"
+⏭ 이미 있음 — 11740-고덕그라시움-59.json (다시 받으려면 force=1)
 
 ── 동천센트럴자이 전용 84타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '동천센트럴자이' --umd '동천동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '동천센트럴자이' --umd '동천동' --type 84 --from 202001
 
-동천센트럴자이 · 전용 84타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-동천센트럴자이-84.json
-거래 있던 달 51/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 15.4억 (2026-11-26 · 전용 84.8152㎡ 13층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=동천동 type=84 apt="동천센트럴자이"
+⏭ 이미 있음 — 41465-동천센트럴자이-84.json (다시 받으려면 force=1)
 
 ── 동아1 전용 59타입 (11530)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11530 --apt '동아1' --umd '신도림동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11530 --apt '동아1' --umd '신도림동' --type 59 --from 202001
 
-동아1 · 전용 59타입 · 11530 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11530-동아1-59.json
-거래 있던 달 47/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 14.3억 (2026-11-18 · 전용 59.978㎡ 18층)
-🧹 force=1 을 지웠습니다 — lawd=11530 umd=신도림동 type=59 apt="동아1"
+⏭ 이미 있음 — 11530-동아1-59.json (다시 받으려면 force=1)
 
 ── 광명 두산위브 트레지움 전용 84타입 (41210)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '광명 두산위브 트레지움' --umd '하안동' --type 84 --from 202001
 
-광명 두산위브 트레지움 · 전용 84타입 · 41210 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41210-광명두산위브트레지움-84.json
-거래 있던 달 52/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 13.6억 (2026-12-02 · 전용 84.9861㎡ 15층)
+⏭ 이미 있음 — 41210-광명두산위브트레지움-84.json (다시 받으려면 force=1)
 
 ── 공작아파트 전용 59타입 (41173)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41173 --apt '공작아파트' --umd '관양동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41173 --apt '공작아파트' --umd '관양동' --type 59 --from 202001
 
-공작아파트 · 전용 59타입 · 41173 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41173-공작아파트-59.json
-거래 있던 달 63/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 9.8억 (2026-11-02 · 전용 60㎡ 12층)
-🧹 force=1 을 지웠습니다 — lawd=41173 umd=관양동 type=59 apt="공작아파트"
+⏭ 이미 있음 — 41173-공작아파트-59.json (다시 받으려면 force=1)
 
 ── 삼익아파트 전용 59타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '삼익아파트' --umd '풍덕천동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '삼익아파트' --umd '풍덕천동' --type 59 --from 202001
 
-삼익아파트 · 전용 59타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-삼익아파트-59.json
-거래 있던 달 69/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 8.55억 (2026-11-24 · 전용 59.76㎡ 7층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=풍덕천동 type=59 apt="삼익아파트"
+⏭ 이미 있음 — 41465-삼익아파트-59.json (다시 받으려면 force=1)
 
 ── 주공4-2 전용 59타입 (41310)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41310 --apt '주공4-2' --umd '인창동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41310 --apt '주공4-2' --umd '인창동' --type 59 --from 202001
 
-주공4-2 · 전용 59타입 · 41310 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41310-주공42-59.json
-거래 있던 달 64/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 8억 (2026-11-19 · 전용 59.98㎡ 8층)
-🧹 force=1 을 지웠습니다 — lawd=41310 umd=인창동 type=59 apt="주공4-2"
+⏭ 이미 있음 — 41310-주공42-59.json (다시 받으려면 force=1)
 
 ── 한일타운대림 전용 59타입 (41111)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '한일타운대림' --umd '조원동' --type 59 --from 202001
 
-한일타운대림 · 전용 59타입 · 41111 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41111-한일타운대림-59.json
-거래 있던 달 62/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 6.1억 (2026-12-03 · 전용 59.842㎡ 18층)
+⏭ 이미 있음 — 41111-한일타운대림-59.json (다시 받으려면 force=1)
 
 ── 마포래미안푸르지오3단지 전용 84타입 (11440)
 
