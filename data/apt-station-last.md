@@ -5,4296 +5,3857 @@
 
 ```
 
-── A15282105
+── A13593801
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15282105
+> tsx src/aptStationCli.ts -- --kapt A13593801
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15282105.json
-개봉영화 (주소로 좌표) → 개봉역 직선 205m · 노선 1
-   다음: 구일역 856m
-   다음: 오류동역 1358m
-   다음: 양천구청역 1868m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13593801.json
+일원동 수서아파트 (주소로 좌표) → 대청역 직선 958m · 노선 3
+   다음: 수서역 1080m
+   다음: 일원역 1103m
+   다음: 석촌고분역 1222m
 
-── A10023598
+── A13594203
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023598
+> tsx src/aptStationCli.ts -- --kapt A13594203
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023598.json
-고척아이파크RD (이름로 좌표) → 개봉역 직선 654m · 노선 1
-   다음: 구일역 1034m
-   다음: 양천구청역 1434m
-   다음: 오류동역 1449m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13594203.json
+푸른마을아파트 (주소로 좌표) → 일원역 직선 288m · 노선 3
+   다음: 대모산입구역 1096m
+   다음: 대청역 1098m
+   다음: 개포동역 1429m
 
-── A10023604
+── A13594403
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023604
+> tsx src/aptStationCli.ts -- --kapt A13594403
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023604.json
-고척아이파크MD (이름로 좌표) → 개봉역 직선 393m · 노선 1
-   다음: 구일역 896m
-   다음: 오류동역 1388m
-   다음: 양천구청역 1671m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13594403.json
+개포7차우성 (주소로 좌표) → 대청역 직선 189m · 노선 3
+   다음: 대모산입구역 472m
+   다음: 학여울역 812m
+   다음: 일원역 1054m
 
-── A15208003
+── A13594701
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15208003
+> tsx src/aptStationCli.ts -- --kapt A13594701
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15208003.json
-고척삼환로즈빌 (주소로 좌표) → 개봉역 직선 365m · 노선 1
-   다음: 구일역 1051m
-   다음: 오류동역 1226m
-   다음: 양천구청역 1749m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13594701.json
+한솔마을 (주소로 좌표) → 일원역 직선 596m · 노선 3
+   다음: 대모산입구역 1138m
+   다음: 개포동역 1303m
+   다음: 대청역 1305m
 
-── A15208006
+── A13594702
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15208006
+> tsx src/aptStationCli.ts -- --kapt A13594702
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15208006.json
-고척벽산베스트블루밍 (주소로 좌표) → 양천구청역 직선 1019m · 노선 2
-   다음: 개봉역 1127m
-   다음: 구일역 1322m
-   다음: 오류동역 1720m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13594702.json
+상록수아파트 (주소로 좌표) → 일원역 직선 325m · 노선 3
+   다음: 대모산입구역 1366m
+   다음: 대청역 1368m
+   다음: 개포동역 1644m
 
-── A15208204
+── A10022652
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15208204
+> tsx src/aptStationCli.ts -- --kapt A10022652
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15208204.json
-고척한일유앤아이 (주소로 좌표) → 신정네거리역 직선 1366m · 노선 2
-   다음: 양천구청역 1377m
-   다음: 오류동역 1609m
-   다음: 개봉역 1625m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022652.json
+LH 수서2단지 (주소로 좌표) → 수서역 직선 864m · 노선 GTX-A·3·수인분당
+   다음: 문정역 1502m
+   다음: 가락시장역 1648m
+   다음: 장지역 1669m
 
-── A15279402
+── A10023132
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15279402
+> tsx src/aptStationCli.ts -- --kapt A10023132
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15279402.json
-고척LIG리가아파트 (주소로 좌표) → 양천구청역 직선 842m · 노선 2
-   다음: 개봉역 1240m
-   다음: 구일역 1267m
-   다음: 신정네거리역 1790m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023132.json
+디아크리온강남 아파트 (이름로 좌표) → 수서역 직선 1161m · 노선 GTX-A·3·수인분당
+   다음: 장지역 1684m
+   다음: 문정역 1687m
+   다음: 복정역 1850m
 
-── A15279403
+── A10023314
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15279403
+> tsx src/aptStationCli.ts -- --kapt A10023314
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15279403.json
-고척파크푸르지오 (주소로 좌표) → 양천구청역 직선 856m · 노선 2
-   다음: 개봉역 1440m
-   다음: 신정네거리역 1473m
-   다음: 구일역 1623m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023314.json
+LH수서1단지(행복주택) (주소로 좌표) → 수서역 직선 967m · 노선 GTX-A·3·수인분당
+   다음: 문정역 1672m
+   다음: 장지역 1769m
+   다음: 가락시장역 1840m
 
-── A15279404
+── A10028172
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15279404
+> tsx src/aptStationCli.ts -- --kapt A10028172
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15279404.json
-고척대우 (주소로 좌표) → 개봉역 직선 973m · 노선 1
-   다음: 오류동역 1344m
-   다음: 양천구청역 1378m
-   다음: 구일역 1464m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10028172.json
+강남자곡아이파크 (주소로 좌표) → 수서역 직선 1327m · 노선 GTX-A·3·수인분당
+   다음: 일원역 1864m
 
-── A15282405
+── A13519008
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15282405
+> tsx src/aptStationCli.ts -- --kapt A13519008
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15282405.json
-산업인 (주소로 좌표) → 양천구청역 직선 856m · 노선 2
-   다음: 구일역 971m
-   다음: 개봉역 1337m
-   다음: 구로역 1364m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13519008.json
+강남에버시움 (주소로 좌표) → 일원역 직선 1583m · 노선 3
 
-── A15282608
 
+── A13520003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13520003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13520003.json
+래미안강남힐즈 (주소로 좌표) → 일원역 직선 1382m · 노선 3
+   다음: 수서역 1584m
+
+── A13520004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13520004
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13520004.json
+강남브리즈힐 (주소로 좌표) → 일원역 직선 1400m · 노선 3
+   다음: 수서역 1862m
+
+── A13510005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13510005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13510005.json
+청담삼성진흥 (주소로 좌표) → 청담역 직선 217m · 노선 7
+   다음: 삼성중앙역 808m
+   다음: 강남구청역 949m
+   다음: 봉은사역 1016m
+
+── A13510007
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13510007
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13510007.json
+청담자이 (주소로 좌표) → 청담역 직선 534m · 노선 7
+   다음: 봉은사역 1036m
+   다음: 삼성중앙역 1209m
+   다음: 자양역 1239m
+
+── A13510102
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13510102
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13510102.json
+청담현대3차 (주소로 좌표) → 청담역 직선 830m · 노선 7
+   다음: 압구정로데오역 1103m
+   다음: 자양역 1317m
+   다음: 강남구청역 1497m
+
+── A13510103
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13510103
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13510103.json
+삼성청담공원 (주소로 좌표) → 청담역 직선 432m · 노선 7
+   다음: 강남구청역 999m
+   다음: 압구정로데오역 1044m
+   다음: 삼성중앙역 1072m
+
+── A13816202
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13816202
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13816202.json
+가락극동 (주소로 좌표) → 개롱역 직선 329m · 노선 5
+   다음: 경찰병원역 725m
+   다음: 오금역 823m
+   다음: 거여역 1015m
+
+── A13880105
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13880105
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13880105.json
+가락2차쌍용아파트 (주소로 좌표) → 오금역 직선 436m · 노선 5·3
+   다음: 경찰병원역 714m
+   다음: 방이역 762m
+   다음: 송파역 1000m
+
+── A13880204
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13880204
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13880204.json
+가락대림아파트 (주소로 좌표) → 경찰병원역 직선 479m · 노선 3
+   다음: 가락시장역 514m
+   다음: 송파역 682m
+   다음: 오금역 902m
+
+── A13880406
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13880406
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13880406.json
+가락우성1차 (주소로 좌표) → 가락시장역 직선 393m · 노선 8·3
+   다음: 경찰병원역 595m
+   다음: 송파역 602m
+   다음: 오금역 1086m
+
+── A13880407
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13880407
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13880407.json
+가락금호 (주소로 좌표) → 가락시장역 직선 399m · 노선 8·3
+   다음: 송파역 523m
+   다음: 경찰병원역 719m
+   다음: 오금역 1208m
+
+── A13880701
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13880701
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13880701.json
+가락미륭아파트 (주소로 좌표) → 경찰병원역 직선 437m · 노선 3
+   다음: 개롱역 737m
+   다음: 가락시장역 916m
+   다음: 오금역 927m
+
+── A13881005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881005.json
+가락래미안파크팰리스 (주소로 좌표) → 개롱역 직선 265m · 노선 5
+   다음: 오금역 558m
+   다음: 경찰병원역 715m
+   다음: 거여역 1165m
+
+── A13881103
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881103
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881103.json
+삼환가락 (주소로 좌표) → 개롱역 직선 326m · 노선 5
+   다음: 거여역 658m
+   다음: 오금역 1065m
+   다음: 경찰병원역 1089m
+
+── A13881204
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881204
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881204.json
+가락프라자 (주소로 좌표) → 개롱역 직선 679m · 노선 5
+   다음: 경찰병원역 916m
+   다음: 거여역 919m
+   다음: 문정역 1177m
+
+── A13895501
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13895501
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13895501.json
+송파성원상떼빌 (주소로 좌표) → 가락시장역 직선 290m · 노선 8·3
+   다음: 경찰병원역 372m
+   다음: 송파역 893m
+   다음: 문정역 1018m
+
+── A10023922
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10023922
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023922.json
+송파레이크파크 호반 써밋2 (주소로 좌표) → 거여역 직선 1120m · 노선 5
+   다음: 장지역 1456m
+   다음: 마천역 1635m
+   다음: 문정역 1709m
+
+── A10023927
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10023927
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023927.json
+송파레이크파크호반써밋1차 (주소로 좌표) → 거여역 직선 1068m · 노선 5
+   다음: 장지역 1298m
+   다음: 문정역 1455m
+   다음: 개롱역 1526m
+
+── A10024085
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10024085
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024085.json
+송파위례리슈빌 (주소로 좌표) → 거여역 직선 1017m · 노선 5
+   다음: 마천역 1323m
+   다음: 개롱역 1801m
+   다음: 장지역 1880m
+
+── A10024197
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10024197
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024197.json
+송파레이크힐아파트 (주소로 좌표) → 거여역 직선 815m · 노선 5
+   다음: 마천역 1273m
+   다음: 개롱역 1547m
+   다음: 장지역 1776m
+
+── A10024492
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10024492
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024492.json
+위례포레샤인13단지아파트 (주소로 좌표) → 장지역 직선 1131m · 노선 8
+   다음: 거여역 1315m
+   다음: 문정역 1437m
+   다음: 복정역 1635m
+
+── A10024577
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10024577
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024577.json
+위례포레샤인18단지 (주소로 좌표) → 마천역 직선 818m · 노선 5
+   다음: 거여역 972m
+   다음: 개롱역 1894m
+
+── A13811001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13811001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13811001.json
+거여6단지 (주소로 좌표) → 거여역 직선 580m · 노선 5
+   다음: 마천역 899m
+   다음: 개롱역 1455m
+
+── A13811202
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13811202
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13811202.json
+동아효성아파트(거여2단지) (주소로 좌표) → 거여역 직선 404m · 노선 5
+   다음: 마천역 791m
+   다음: 개롱역 1305m
+
+── A13811203
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13811203
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13811203.json
+거여4단지 (주소로 좌표) → 거여역 직선 444m · 노선 5
+   다음: 마천역 1018m
+   다음: 개롱역 1233m
+   다음: 경찰병원역 1865m
+
+── A13811204
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13811204
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13811204.json
+거여3단지 (주소로 좌표) → 거여역 직선 511m · 노선 5
+   다음: 마천역 729m
+   다음: 개롱역 1427m
+
+── A13811205
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13811205
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13811205.json
+거여5단지 (주소로 좌표) → 거여역 직선 516m · 노선 5
+   다음: 마천역 959m
+   다음: 개롱역 1357m
+
+── A13881302
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881302
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881302.json
+거여현대3차 (주소로 좌표) → 거여역 직선 417m · 노선 5
+   다음: 마천역 723m
+   다음: 개롱역 888m
+   다음: 오금역 1581m
+
+── A13881603
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881603
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881603.json
+거여현대1차 (주소로 좌표) → 거여역 직선 248m · 노선 5
+   다음: 개롱역 774m
+   다음: 마천역 1073m
+   다음: 경찰병원역 1504m
+
+── A13812005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13812005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13812005.json
+송파파크데일2단지 (주소로 좌표) → 마천역 직선 535m · 노선 5
+   다음: 거여역 1360m
+
+── A13881701
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13881701
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13881701.json
+송파파크데일1단지 (주소로 좌표) → 마천역 직선 702m · 노선 5
+   다음: 거여역 1489m
+
+── A10022621
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10022621
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022621.json
+문정동마에스트로청년주택 (주소로 좌표) → 문정역 직선 64m · 노선 8
+   다음: 가락시장역 810m
+   다음: 장지역 901m
+   다음: 경찰병원역 1076m
+
+── A10027346
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027346
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027346.json
+파크하비오푸르지오아파트 (주소로 좌표) → 장지역 직선 311m · 노선 8
+   다음: 문정역 611m
+   다음: 복정역 1127m
+   다음: 가락시장역 1397m
+
+── A13820004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13820004
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13820004.json
+가락1차현대아파트 (주소로 좌표) → 경찰병원역 직선 589m · 노선 3
+   다음: 문정역 792m
+   다음: 가락시장역 890m
+   다음: 개롱역 938m
+
+── A13820005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13820005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13820005.json
+문정건영 (주소로 좌표) → 장지역 직선 339m · 노선 8
+   다음: 문정역 561m
+   다음: 복정역 1215m
+   다음: 가락시장역 1374m
+
+── A13820007
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13820007
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13820007.json
+문정시영 (주소로 좌표) → 거여역 직선 805m · 노선 5
+   다음: 개롱역 817m
+   다음: 경찰병원역 1131m
+   다음: 문정역 1244m
+
+── A13805001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13805001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13805001.json
+방이대림가락 (주소로 좌표) → 방이역 직선 216m · 노선 5
+   다음: 오금역 686m
+   다음: 송파나루역 1088m
+   다음: 올림픽공원역 1093m
+
+── A13883602
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13883602
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13883602.json
+방이코오롱 (주소로 좌표) → 방이역 직선 329m · 노선 5
+   다음: 오금역 871m
+   다음: 송파나루역 899m
+   다음: 한성백제역 1024m
+
+── A13819001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13819001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13819001.json
+잠실한솔 (주소로 좌표) → 석촌역 직선 240m · 노선 9·8
+   다음: 석촌고분역 730m
+   다음: 송파역 795m
+   다음: 송파나루역 1085m
+
+── A13817001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13817001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13817001.json
+래미안송파파인탑 (주소로 좌표) → 오금역 직선 705m · 노선 5·3
+   다음: 송파역 765m
+   다음: 경찰병원역 839m
+   다음: 방이역 862m
+
+── A13877501
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13877501
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13877501.json
+송파삼성래미안 (주소로 좌표) → 방이역 직선 793m · 노선 5
+   다음: 송파역 798m
+   다음: 오금역 869m
+   다음: 송파나루역 877m
+
+── A13885102
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13885102
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13885102.json
+한양아파트 (주소로 좌표) → 송파나루역 직선 608m · 노선 9
+   다음: 석촌역 622m
+   다음: 송파역 678m
+   다음: 방이역 1120m
+
+── A13885303
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13885303
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13885303.json
+송파미성 (주소로 좌표) → 방이역 직선 680m · 노선 5
+   다음: 송파나루역 810m
+   다음: 오금역 877m
+   다음: 송파역 931m
+
+── A13885304
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13885304
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13885304.json
+송파한양2차 (주소로 좌표) → 송파역 직선 692m · 노선 8
+   다음: 송파나루역 727m
+   다음: 석촌역 811m
+   다음: 방이역 966m
+
+── A13885306
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13885306
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13885306.json
+가락삼익맨숀 (주소로 좌표) → 오금역 직선 637m · 노선 5·3
+   다음: 방이역 694m
+   다음: 송파역 915m
+   다음: 경찰병원역 928m
+
+── A10020230
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10020230
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020230.json
+잠실르엘 (주소로 좌표) → 잠실나루역 직선 220m · 노선 2
+   다음: 몽촌토성역 651m
+   다음: 잠실역 730m
+   다음: 한성백제역 997m
+
+── A10020294
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10020294
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020294.json
+잠실래미안아이파크 (주소로 좌표) → 몽촌토성역 직선 198m · 노선 8
+   다음: 한성백제역 544m
+   다음: 잠실나루역 665m
+   다음: 잠실역 799m
+
+── A13824003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13824003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13824003.json
+한신코아 (주소로 좌표) → 잠실역 직선 262m · 노선 8·2
+   다음: 잠실나루역 461m
+   다음: 몽촌토성역 779m
+   다음: 송파나루역 970m
+
+── A13872502
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13872502
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13872502.json
+롯데캐슬골드 (주소로 좌표) → 잠실나루역 직선 460m · 노선 2
+   다음: 잠실역 624m
+   다음: 몽촌토성역 1219m
+   다음: 잠실새내역 1390m
+
+── A13872503
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13872503
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13872503.json
+잠실푸르지오월드마크 (주소로 좌표) → 잠실나루역 직선 129m · 노선 2
+   다음: 잠실역 637m
+   다음: 몽촌토성역 939m
+   다음: 한성백제역 1282m
+
+── A10022649
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10022649
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022649.json
+송파더플래티넘 (주소로 좌표) → 개롱역 직선 527m · 노선 5
+   다음: 오금역 652m
+   다음: 방이역 1093m
+   다음: 경찰병원역 1248m
+
+── A10026249
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10026249
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026249.json
+송파레미니스2단지 (주소로 좌표) → 오금역 직선 963m · 노선 3·5
+   다음: 개롱역 979m
+   다음: 방이역 1087m
+   다음: 올림픽공원역 1261m
+
+── A10026734
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10026734
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026734.json
+송파레미니스아파트 (주소로 좌표) → 방이역 직선 843m · 노선 5
+   다음: 오금역 844m
+   다음: 개롱역 1056m
+   다음: 올림픽공원역 1061m
+
+── A13813008
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13813008
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13813008.json
+오금대림 (주소로 좌표) → 방이역 직선 224m · 노선 5
+   다음: 오금역 650m
+   다음: 올림픽공원역 893m
+   다음: 개롱역 1272m
+
+── A13886009
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13886009
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13886009.json
+상아2차아파트 (주소로 좌표) → 개롱역 직선 145m · 노선 5
+   다음: 거여역 806m
+   다음: 오금역 876m
+   다음: 경찰병원역 1103m
+
+── A13822301
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13822301
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13822301.json
+갤러리아팰리스 (주소로 좌표) → 잠실역 직선 609m · 노선 2·8
+   다음: 잠실새내역 674m
+   다음: 삼전역 930m
+   다음: 석촌고분역 986m
+
+── A13822701
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13822701
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13822701.json
+잠실아시아선수촌 (주소로 좌표) → 종합운동장역 직선 364m · 노선 9·2
+   다음: 잠실새내역 932m
+   다음: 삼전역 1022m
+   다음: 삼성역 1213m
+
+── A13822902
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13822902
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13822902.json
+잠실우성4차 (주소로 좌표) → 삼전역 직선 436m · 노선 9
+   다음: 잠실새내역 1022m
+   다음: 대청역 1054m
+   다음: 종합운동장역 1118m
+
+── A13886701
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13886701
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13886701.json
+잠실현대 (주소로 좌표) → 삼전역 직선 192m · 노선 9
+   다음: 잠실새내역 851m
+   다음: 석촌고분역 1005m
+   다음: 종합운동장역 1143m
+
+── A10023897
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10023897
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023897.json
+위례중앙푸르지오아파트 (주소로 좌표) → 남위례역 직선 1367m · 노선 8
+   다음: 복정역 1490m
+   다음: 장지역 1534m
+
+── A10026682
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10026682
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026682.json
+위례포레샤인아파트 (주소로 좌표) → 장지역 직선 838m · 노선 8
+   다음: 복정역 991m
+   다음: 문정역 1547m
+   다음: 남위례역 1572m
+
+── A10027461
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027461
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027461.json
+힐스테이트 송파위례아파트 (이름로 좌표) → 장지역 직선 1403m · 노선 8
+   다음: 거여역 1531m
+   다음: 복정역 1670m
+   다음: 문정역 1867m
+
+── A10027553
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027553
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027553.json
+위례2차아이파크아파트 (주소로 좌표) → 거여역 직선 1527m · 노선 5
+   다음: 장지역 1554m
+   다음: 복정역 1793m
+   다음: 마천역 1898m
+
+── A10027632
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027632
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027632.json
+송파 와이즈더샵 (주소로 좌표) → 장지역 직선 1548m · 노선 8
+   다음: 남위례역 1559m
+   다음: 복정역 1606m
+   다음: 거여역 1880m
+
+── A10027744
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027744
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027744.json
+위례아이파크아파트 (주소로 좌표) → 장지역 직선 1423m · 노선 8
+   다음: 복정역 1477m
+   다음: 남위례역 1511m
+   다음: 거여역 1910m
+
+── A10028086
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10028086
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10028086.json
+위례 송파푸르지오 (주소로 좌표) → 장지역 직선 1315m · 노선 8
+   다음: 거여역 1401m
+   다음: 복정역 1679m
+   다음: 문정역 1713m
+
+── A13821002
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821002
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821002.json
+송파파인타운11단지 (주소로 좌표) → 장지역 직선 629m · 노선 8
+   다음: 복정역 1140m
+   다음: 문정역 1181m
+   다음: 거여역 1784m
+
+── A13821003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821003.json
+송파파인타운5단지 (주소로 좌표) → 장지역 직선 368m · 노선 8
+   다음: 문정역 937m
+   다음: 복정역 1070m
+   다음: 가락시장역 1738m
+
+── A13821004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821004
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821004.json
+송파파인타운7단지 (주소로 좌표) → 장지역 직선 409m · 노선 8
+   다음: 복정역 999m
+   다음: 문정역 1056m
+   다음: 가락시장역 1859m
+
+── A13821005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821005.json
+송파파인타운10단지 (주소로 좌표) → 장지역 직선 400m · 노선 8
+   다음: 복정역 834m
+   다음: 문정역 1172m
+   다음: 남위례역 1829m
+
+── A13821006
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821006
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821006.json
+송파파인타운8단지 (주소로 좌표) → 장지역 직선 224m · 노선 8
+   다음: 문정역 920m
+   다음: 복정역 963m
+   다음: 가락시장역 1732m
+
+── A13821007
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13821007
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13821007.json
+송파파인타운9단지 (주소로 좌표) → 장지역 직선 236m · 노선 8
+   다음: 복정역 845m
+   다음: 문정역 1034m
+   다음: 가락시장역 1846m
+
+── A13876108
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13876108
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13876108.json
+송파파인타운6단지 (주소로 좌표) → 장지역 직선 542m · 노선 8
+   다음: 문정역 1050m
+   다음: 복정역 1156m
+   다음: 거여역 1784m
+
+── A13876109
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13876109
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13876109.json
+송파파인타운2단지 (주소로 좌표) → 장지역 직선 743m · 노선 8
+   다음: 문정역 797m
+   다음: 경찰병원역 1453m
+   다음: 가락시장역 1502m
+
+── A13876110
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13876110
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13876110.json
+송파파인타운3단지 (주소로 좌표) → 장지역 직선 835m · 노선 8
+   다음: 문정역 954m
+   다음: 거여역 1420m
+   다음: 경찰병원역 1538m
+
+── A10025185
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10025185
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10025185.json
+잠실올림픽공원아이파크 (주소로 좌표) → 강동구청역 직선 908m · 노선 8
+   다음: 잠실나루역 1086m
+   다음: 몽촌토성역 1268m
+   다음: 한성백제역 1491m
+
+── A13804001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A13804001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A13804001.json
+풍납극동 (주소로 좌표) → 강동구청역 직선 518m · 노선 8
+   다음: 몽촌토성역 1034m
+   다음: 한성백제역 1117m
+   다음: 잠실나루역 1315m
+
+── A13804002
+
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15282608
+> tsx src/aptStationCli.ts -- --kapt A13804002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15282608.json
-고척우성현대 (주소로 좌표) → 개봉역 직선 589m · 노선 1
-   다음: 구일역 674m
-   다음: 양천구청역 1525m
-   다음: 오류동역 1665m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13804002.json
+풍납쌍용 (주소로 좌표) → 강동구청역 직선 408m · 노선 8
+   다음: 몽촌토성역 1132m
+   다음: 한성백제역 1194m
+   다음: 천호역 1281m
 
-── A15282810
+── A13804003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15282810
+> tsx src/aptStationCli.ts -- --kapt A13804003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15282810.json
-고척서울가든 (주소로 좌표) → 개봉역 직선 902m · 노선 1
-   다음: 구일역 1074m
-   다음: 양천구청역 1174m
-   다음: 오류동역 1666m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13804003.json
+풍납시티극동 (주소로 좌표) → 천호역 직선 478m · 노선 8·5
+   다음: 강동구청역 1061m
+   다음: 강동역 1320m
+   다음: 암사역 1432m
 
-── A15283706
+── A13804004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283706
+> tsx src/aptStationCli.ts -- --kapt A13804004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283706.json
-고척동아한신 (주소로 좌표) → 구일역 직선 675m · 노선 1
-   다음: 개봉역 897m
-   다음: 양천구청역 1262m
-   다음: 구로역 1556m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13804004.json
+풍납현대 (주소로 좌표) → 강동구청역 직선 163m · 노선 8
+   다음: 천호역 1021m
+   다음: 몽촌토성역 1391m
+   다음: 강동역 1393m
 
-── A15283707
+── A13804206
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283707
+> tsx src/aptStationCli.ts -- --kapt A13804206
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283707.json
-고척동센츄리 (주소로 좌표) → 양천구청역 직선 931m · 노선 2
-   다음: 구일역 1120m
-   다음: 개봉역 1134m
-   다음: 구로역 1773m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13804206.json
+풍납한강극동 (주소로 좌표) → 강동구청역 직선 671m · 노선 8
+   다음: 잠실나루역 1267m
+   다음: 천호역 1302m
+   다음: 몽촌토성역 1304m
 
-── A15283709
+── A13887302
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283709
+> tsx src/aptStationCli.ts -- --kapt A13887302
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283709.json
-고척청구아파트 (주소로 좌표) → 구일역 직선 782m · 노선 1
-   다음: 개봉역 889m
-   다음: 양천구청역 1215m
-   다음: 구로역 1645m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13887302.json
+풍납동아한가람 (주소로 좌표) → 천호역 직선 671m · 노선 8·5
+   다음: 강동구청역 912m
+   다음: 광나루역 1377m
+   다음: 강동역 1493m
 
-── A15283711
+── A13887403
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283711
+> tsx src/aptStationCli.ts -- --kapt A13887403
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283711.json
-고척벽산블루밍 (주소로 좌표) → 구일역 직선 467m · 노선 1
-   다음: 개봉역 519m
-   다음: 오류동역 1742m
-   다음: 구로역 1795m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13887403.json
+현대리버빌2차아파트 (주소로 좌표) → 강동구청역 직선 384m · 노선 8
+   다음: 천호역 855m
+   다음: 강동역 1437m
+   다음: 몽촌토성역 1628m
 
-── A15205002
+── A13887405
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205002
+> tsx src/aptStationCli.ts -- --kapt A13887405
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205002.json
-구로두산제2 (주소로 좌표) → 남구로역 직선 289m · 노선 7
-   다음: 대림역 747m
-   다음: 가산디지털단지역 960m
-   다음: 구로디지털단지역 1170m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13887405.json
+풍납 현대리버빌1차 (주소로 좌표) → 강동구청역 직선 455m · 노선 8
+   다음: 천호역 1050m
+   다음: 몽촌토성역 1462m
+   다음: 잠실나루역 1517m
 
-── A15205104
+── A10024410
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205104
+> tsx src/aptStationCli.ts -- --kapt A10024410
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205104.json
-구로한일유엔아이 (주소로 좌표) → 가산디지털단지역 직선 798m · 노선 1·7
-   다음: 남구로역 1005m
-   다음: 구일역 1222m
-   다음: 철산역 1335m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024410.json
+강동리엔파크9단지아파트 (이름로 좌표) → 강일역 직선 450m · 노선 5
+   다음: 미사역 1231m
+   다음: 상일동역 1312m
 
-── A15205108
+── A10024421
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205108
+> tsx src/aptStationCli.ts -- --kapt A10024421
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205108.json
-구일우성아파트 (주소로 좌표) → 구일역 직선 920m · 노선 1
-   다음: 남구로역 1030m
-   다음: 가산디지털단지역 1094m
-   다음: 구로역 1525m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024421.json
+강동 리버스트 7단지 아파트 (이름로 좌표) → 강일역 직선 1476m · 노선 5
+   다음: 상일동역 1696m
+   다음: 미사역 1863m
 
-── A15205303
+── A10024422
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205303
+> tsx src/aptStationCli.ts -- --kapt A10024422
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205303.json
-구로한신휴플러스 (주소로 좌표) → 남구로역 직선 372m · 노선 7
-   다음: 대림역 660m
-   다음: 구로디지털단지역 1023m
-   다음: 가산디지털단지역 1043m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024422.json
+강동리버스트6단지 (주소로 좌표) → 강일역 직선 1571m · 노선 5
+   다음: 상일동역 1690m
 
-── A15205305
+── A10024440
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205305
+> tsx src/aptStationCli.ts -- --kapt A10024440
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205305.json
-구로두산위브 (주소로 좌표) → 남구로역 직선 261m · 노선 7
-   다음: 가산디지털단지역 852m
-   다음: 대림역 896m
-   다음: 구로디지털단지역 986m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024440.json
+강동리버스트 8단지 (이름로 좌표) → 강일역 직선 1565m · 노선 5
+   다음: 미사역 1723m
+   다음: 상일동역 1882m
 
-── A15205511
+── A10027638
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15205511
+> tsx src/aptStationCli.ts -- --kapt A10027638
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15205511.json
-신도림롯데 (주소로 좌표) → 구로역 직선 168m · 노선 1
-   다음: 신도림역 838m
-   다음: 도림천역 1229m
-   다음: 대림역 1475m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027638.json
+강일리버파크11단지 (주소로 좌표) → 강일역 직선 733m · 노선 5
+   다음: 미사역 1100m
+   다음: 상일동역 1435m
 
-── A15283809
+── A13410002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283809
+> tsx src/aptStationCli.ts -- --kapt A13410002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283809.json
-구로우성 (주소로 좌표) → 신도림역 직선 524m · 노선 2·1
-   다음: 구로역 597m
-   다음: 대림역 1293m
-   다음: 도림천역 1298m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410002.json
+강일리버파크8단지 (주소로 좌표) → 강일역 직선 459m · 노선 5
+   다음: 상일동역 1111m
+   다음: 미사역 1381m
 
-── A15283902
+── A13410003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15283902
+> tsx src/aptStationCli.ts -- --kapt A13410003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15283902.json
-신구로현대 (주소로 좌표) → 대림역 직선 351m · 노선 2·7
-   다음: 남구로역 1201m
-   다음: 구로역 1244m
-   다음: 신도림역 1350m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410003.json
+강일리버파크2단지 (주소로 좌표) → 강일역 직선 1307m · 노선 5
+   다음: 미사역 1601m
+   다음: 상일동역 1657m
 
-── A15284603
+── A13410004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15284603
+> tsx src/aptStationCli.ts -- --kapt A13410004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15284603.json
-구로럭키 (주소로 좌표) → 대림역 직선 163m · 노선 2·7
-   다음: 남구로역 868m
-   다음: 구로디지털단지역 995m
-   다음: 가산디지털단지역 1542m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410004.json
+강일리버파크6단지 (주소로 좌표) → 강일역 직선 725m · 노선 5
+   다음: 상일동역 1228m
+   다음: 미사역 1425m
 
-── A15285004
+── A13410005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15285004
+> tsx src/aptStationCli.ts -- --kapt A13410005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15285004.json
-구로극동 (주소로 좌표) → 대림역 직선 519m · 노선 2·7
-   다음: 남구로역 573m
-   다음: 구로디지털단지역 1219m
-   다음: 가산디지털단지역 1233m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410005.json
+강일리버파크10단지 (주소로 좌표) → 강일역 직선 532m · 노선 5
+   다음: 미사역 1089m
+   다음: 상일동역 1361m
 
-── A15285503
+── A13410006
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15285503
+> tsx src/aptStationCli.ts -- --kapt A13410006
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15285503.json
-구로보광 (주소로 좌표) → 대림역 직선 859m · 노선 2·7
-   다음: 구로역 956m
-   다음: 남구로역 997m
-   다음: 구일역 1401m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410006.json
+강일리버파크4단지 (주소로 좌표) → 강일역 직선 1080m · 노선 5
+   다음: 상일동역 1485m
+   다음: 미사역 1495m
 
-── A15285804
+── A13410007
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15285804
+> tsx src/aptStationCli.ts -- --kapt A13410007
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15285804.json
-구로중앙하이츠아파트 (주소로 좌표) → 구로역 직선 522m · 노선 1
-   다음: 구일역 1002m
-   다음: 대림역 1412m
-   다음: 신도림역 1428m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410007.json
+강일리버파크9단지 (주소로 좌표) → 강일역 직선 401m · 노선 5
+   다음: 상일동역 1199m
+   다음: 미사역 1252m
 
-── A15286210
+── A13410008
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15286210
+> tsx src/aptStationCli.ts -- --kapt A13410008
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15286210.json
-신도림현대 (주소로 좌표) → 구로역 직선 346m · 노선 1
-   다음: 신도림역 640m
-   다음: 도림천역 1110m
-   다음: 대림역 1512m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410008.json
+강일리버파크3단지 (주소로 좌표) → 강일역 직선 1042m · 노선 5
+   다음: 상일동역 1359m
+   다음: 미사역 1635m
 
-── A15286805
+── A13410009
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15286805
+> tsx src/aptStationCli.ts -- --kapt A13410009
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15286805.json
-구로한신1차 (주소로 좌표) → 구일역 직선 351m · 노선 1
-   다음: 구로역 1078m
-   다음: 개봉역 1337m
-   다음: 남구로역 1664m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410009.json
+강일리버파크5단지 (주소로 좌표) → 강일역 직선 1140m · 노선 5
+   다음: 미사역 1358m
+   다음: 상일동역 1620m
 
-── A15286806
+── A13410010
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15286806
+> tsx src/aptStationCli.ts -- --kapt A13410010
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15286806.json
-중앙구로하이츠 (주소로 좌표) → 구일역 직선 556m · 노선 1
-   다음: 구로역 908m
-   다음: 개봉역 1542m
-   다음: 남구로역 1560m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410010.json
+강일리버파크7단지 (주소로 좌표) → 강일역 직선 868m · 노선 5
+   다음: 미사역 1215m
+   다음: 상일동역 1462m
 
-── A15286807
+── A13410011
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15286807
+> tsx src/aptStationCli.ts -- --kapt A13410011
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15286807.json
-구로현대연예인 (주소로 좌표) → 구일역 직선 750m · 노선 1
-   다음: 남구로역 1177m
-   다음: 구로역 1237m
-   다음: 가산디지털단지역 1361m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410011.json
+고덕리엔파크2단지 (주소로 좌표) → 강일역 직선 342m · 노선 5
+   다음: 상일동역 729m
+   다음: 미사역 1743m
+   다음: 고덕역 1760m
 
-── A15288002
+── A13410012
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288002
+> tsx src/aptStationCli.ts -- --kapt A13410012
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288002.json
-구로이화우성 (주소로 좌표) → 대림역 직선 396m · 노선 2·7
-   다음: 남구로역 696m
-   다음: 구로디지털단지역 841m
-   다음: 가산디지털단지역 1357m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13410012.json
+고덕리엔파크1단지 (주소로 좌표) → 강일역 직선 547m · 노선 5
+   다음: 상일동역 713m
+   다음: 고덕역 1689m
+   다음: 미사역 1850m
 
-── A15288004
+── A10022715
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288004
+> tsx src/aptStationCli.ts -- --kapt A10022715
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288004.json
-구로현대 (주소로 좌표) → 대림역 직선 490m · 노선 7·2
-   다음: 구로디지털단지역 598m
-   다음: 남구로역 799m
-   다음: 가산디지털단지역 1413m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022715.json
+고덕풍경채어바니티 (이름로 좌표) → 상일동역 직선 815m · 노선 5
+   다음: 강일역 936m
+   다음: 고덕역 1597m
 
-── A15288301
+── A10024562
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288301
+> tsx src/aptStationCli.ts -- --kapt A10024562
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288301.json
-궁동우신빌라 (주소로 좌표) → 온수역 직선 625m · 노선 1·7
-   다음: 천왕역 1087m
-   다음: 오류동역 1264m
-   다음: 역곡역 1908m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024562.json
+고덕센트럴푸르지오 (주소로 좌표) → 상일동역 직선 302m · 노선 5
+   다음: 강일역 599m
+   다음: 고덕역 1344m
 
-── A15277302
+── A13480401
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15277302
+> tsx src/aptStationCli.ts -- --kapt A13480401
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15277302.json
-신도림디큐브시티 (주소로 좌표) → 신도림역 직선 216m · 노선 1·2
-   다음: 구로역 823m
-   다음: 도림천역 858m
-   다음: 문래역 1164m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13480401.json
+고덕현대 (주소로 좌표) → 고덕역 직선 238m · 노선 5
+   다음: 명일역 917m
+   다음: 상일동역 1211m
+   다음: 암사역사공원역 1295m
 
-── A15288611
+── A13480403
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288611
+> tsx src/aptStationCli.ts -- --kapt A13480403
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288611.json
-신도림미성 (주소로 좌표) → 구로역 직선 679m · 노선 1
-   다음: 도림천역 954m
-   다음: 양천구청역 1106m
-   다음: 신도림역 1315m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13480403.json
+고덕아남 (주소로 좌표) → 명일역 직선 740m · 노선 5
+   다음: 암사역사공원역 747m
+   다음: 고덕역 789m
+   다음: 굽은다리역 1399m
 
-── A15288805
+── A10024932
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288805
+> tsx src/aptStationCli.ts -- --kapt A10024932
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288805.json
-신도림대림5차e-편한세상 (주소로 좌표) → 구로역 직선 433m · 노선 1
-   다음: 도림천역 846m
-   다음: 신도림역 958m
-   다음: 양천구청역 1453m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024932.json
+e편한세상 강동에코포레 아파트 (이름로 좌표) → 굽은다리역 직선 664m · 노선 5
+   다음: 길동역 812m
+   다음: 명일역 1183m
+   다음: 중앙보훈병원역 1425m
 
-── A15288806
+── A13481305
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288806
+> tsx src/aptStationCli.ts -- --kapt A13481305
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288806.json
-신도림우성1,2차 (주소로 좌표) → 도림천역 직선 439m · 노선 2
-   다음: 신도림역 553m
-   다음: 구로역 978m
-   다음: 문래역 1042m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13481305.json
+길동우성2차 (주소로 좌표) → 길동역 직선 374m · 노선 5
+   다음: 굽은다리역 934m
+   다음: 중앙보훈병원역 1042m
+   다음: 강동역 1051m
 
-── A15288807
+── A13488104
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288807
+> tsx src/aptStationCli.ts -- --kapt A13488104
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288807.json
-신도림대림7차e-편한세상 (주소로 좌표) → 구로역 직선 579m · 노선 1
-   다음: 도림천역 661m
-   다음: 신도림역 754m
-   다음: 문래역 1488m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13488104.json
+길동GS강동자이 (주소로 좌표) → 길동역 직선 804m · 노선 5
+   다음: 굽은다리역 1029m
+   다음: 중앙보훈병원역 1032m
+   다음: 강동역 1491m
 
-── A15288808
+── A10021705
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288808
+> tsx src/aptStationCli.ts -- --kapt A10021705
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288808.json
-SK VIEW (주소로 좌표) → 신도림역 직선 470m · 노선 2·1
-   다음: 구로역 553m
-   다음: 도림천역 895m
-   다음: 문래역 1417m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10021705.json
+더샵둔촌포레 (주소로 좌표) → 중앙보훈병원역 직선 412m · 노선 9
+   다음: 길동역 883m
+   다음: 둔촌동역 1028m
+   다음: 강동역 1333m
 
-── A15288809
+── A13406005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288809
+> tsx src/aptStationCli.ts -- --kapt A13406005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288809.json
-신도림동아2차 (주소로 좌표) → 신도림역 직선 480m · 노선 1·2
-   다음: 구로역 658m
-   다음: 도림천역 721m
-   다음: 문래역 1308m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13406005.json
+둔촌프라자 (주소로 좌표) → 길동역 직선 774m · 노선 5
+   다음: 중앙보훈병원역 776m
+   다음: 굽은다리역 1218m
+   다음: 둔촌동역 1366m
 
-── A15288810
+── A13406204
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288810
+> tsx src/aptStationCli.ts -- --kapt A13406204
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288810.json
-신도림동아3차 (주소로 좌표) → 도림천역 직선 554m · 노선 2
-   다음: 신도림역 659m
-   다음: 구로역 710m
-   다음: 문래역 1336m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13406204.json
+둔촌신동아 (주소로 좌표) → 둔촌동역 직선 512m · 노선 5
+   다음: 중앙보훈병원역 598m
+   다음: 길동역 975m
+   다음: 강동역 1112m
 
-── A15288812
+── A13406205
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15288812
+> tsx src/aptStationCli.ts -- --kapt A13406205
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15288812.json
-신도림4차e-편한세상 (주소로 좌표) → 신도림역 직선 425m · 노선 1·2
-   다음: 도림천역 577m
-   다음: 구로역 910m
-   다음: 문래역 1064m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13406205.json
+신성둔촌미소지움1차 (주소로 좌표) → 중앙보훈병원역 직선 497m · 노선 9
+   다음: 둔촌동역 584m
+   다음: 둔촌오륜역 1007m
+   다음: 길동역 1134m
 
-── A10026434
+── A13470503
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026434
+> tsx src/aptStationCli.ts -- --kapt A13470503
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026434.json
-서울 오류동 행복주택 (주소로 좌표) → 오류동역 직선 412m · 노선 1
-   다음: 개봉역 902m
-   다음: 천왕역 1386m
-   다음: 구일역 1852m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13470503.json
+둔촌푸르지오 (주소로 좌표) → 중앙보훈병원역 직선 659m · 노선 9
+   다음: 길동역 704m
+   다음: 둔촌동역 1161m
+   다음: 강동역 1262m
 
-── A15210107
+── A13407002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210107
+> tsx src/aptStationCli.ts -- --kapt A13407002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210107.json
-오류동부골든 (주소로 좌표) → 오류동역 직선 719m · 노선 1
-   다음: 천왕역 1365m
-   다음: 온수역 1558m
-   다음: 개봉역 1790m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13407002.json
+명일삼익가든1,2차 (주소로 좌표) → 굽은다리역 직선 421m · 노선 5
+   다음: 명일역 539m
+   다음: 고덕역 1067m
+   다음: 길동역 1217m
 
-── A15210209
+── A13407202
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210209
+> tsx src/aptStationCli.ts -- --kapt A13407202
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210209.json
-오류푸르지오 (주소로 좌표) → 오류동역 직선 417m · 노선 1
-   다음: 천왕역 593m
-   다음: 개봉역 1549m
-   다음: 온수역 1571m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13407202.json
+명일삼환아파트 (주소로 좌표) → 고덕역 직선 152m · 노선 5
+   다음: 명일역 900m
+   다음: 상일동역 1117m
+   다음: 굽은다리역 1325m
 
-── A15210210
+── A13407204
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210210
+> tsx src/aptStationCli.ts -- --kapt A13407204
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210210.json
-오류삼천리 (주소로 좌표) → 오류동역 직선 522m · 노선 1
-   다음: 천왕역 636m
-   다음: 온수역 1374m
-   다음: 개봉역 1726m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13407204.json
+명일신동아 (주소로 좌표) → 고덕역 직선 232m · 노선 5
+   다음: 명일역 758m
+   다음: 굽은다리역 1223m
+   다음: 상일동역 1261m
 
-── A15210211
+── A13478601
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210211
+> tsx src/aptStationCli.ts -- --kapt A13478601
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210211.json
-오류금강수목원 (주소로 좌표) → 천왕역 직선 590m · 노선 7
-   다음: 온수역 846m
-   다음: 오류동역 1318m
-   다음: 역곡역 1802m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13478601.json
+고덕현대아파트 (주소로 좌표) → 고덕역 직선 507m · 노선 5
+   다음: 명일역 843m
+   다음: 굽은다리역 1091m
+   다음: 상일동역 1290m
 
-── A15210212
+── A13482505
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210212
+> tsx src/aptStationCli.ts -- --kapt A13482505
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210212.json
-오류동 영풍마드레빌 (주소로 좌표) → 천왕역 직선 516m · 노선 7
-   다음: 오류동역 649m
-   다음: 온수역 1290m
-   다음: 개봉역 1827m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13482505.json
+명일동우성 (주소로 좌표) → 고덕역 직선 475m · 노선 5
+   다음: 명일역 696m
+   다음: 굽은다리역 1014m
+   다음: 상일동역 1379m
 
-── A15278301
+── A13482603
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15278301
+> tsx src/aptStationCli.ts -- --kapt A13482603
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15278301.json
-오류동부골든SH임대 (주소로 좌표) → 오류동역 직선 719m · 노선 1
-   다음: 천왕역 1365m
-   다음: 온수역 1558m
-   다음: 개봉역 1790m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13482603.json
+명일한양 (주소로 좌표) → 고덕역 직선 516m · 노선 5
+   다음: 명일역 986m
+   다음: 상일동역 1174m
+   다음: 굽은다리역 1215m
 
-── A15289508
+── A13483002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15289508
+> tsx src/aptStationCli.ts -- --kapt A13483002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15289508.json
-서울가든빌라 (주소로 좌표) → 온수역 직선 635m · 노선 7·1
-   다음: 천왕역 904m
-   다음: 오류동역 1240m
-   다음: 역곡역 1848m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13483002.json
+명일지에스 (주소로 좌표) → 명일역 직선 300m · 노선 5
+   다음: 굽은다리역 459m
+   다음: 고덕역 1005m
+   다음: 암사역사공원역 1154m
 
-── A15279101
+── A10022756
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15279101
+> tsx src/aptStationCli.ts -- --kapt A10022756
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15279101.json
-온수힐스테이트 (주소로 좌표) → 온수역 직선 531m · 노선 1·7
-   다음: 까치울역 1373m
-   다음: 역곡역 1511m
-   다음: 천왕역 1881m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022756.json
+e편한세상 고덕 어반브릿지 (주소로 좌표) → 강일역 직선 536m · 노선 5
+   다음: 미사역 1095m
+   다음: 상일동역 1404m
 
-── A10027764
+── A10023855
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027764
+> tsx src/aptStationCli.ts -- --kapt A10023855
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027764.json
-천왕이펜하우스7단지 (이름로 좌표) → 천왕역 직선 844m · 노선 7
-   다음: 광명사거리역 1350m
-   다음: 오류동역 1738m
-   다음: 온수역 1980m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023855.json
+강동리엔파크13단지아파트 (이름로 좌표) → 강일역 직선 794m · 노선 5
+   다음: 상일동역 1481m
+   다음: 미사역 1545m
+   다음: 하남풍산역 1976m
 
-── A15210001
+── A10024412
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15210001
+> tsx src/aptStationCli.ts -- --kapt A10024412
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15210001.json
-천왕연지타운1단지 (주소로 좌표) → 천왕역 직선 140m · 노선 7
-   다음: 오류동역 982m
-   다음: 광명사거리역 1526m
-   다음: 온수역 1563m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024412.json
+강동리엔파크 14단지 아파트 (주소로 좌표) → 강일역 직선 788m · 노선 5
+   다음: 상일동역 1429m
+   다음: 미사역 1635m
 
-── A15213001
+── A10024420
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15213001
+> tsx src/aptStationCli.ts -- --kapt A10024420
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15213001.json
-천왕이펜하우스5단지 (이름로 좌표) → 천왕역 직선 816m · 노선 7
-   다음: 광명사거리역 1203m
-   다음: 오류동역 1647m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024420.json
+강동리엔파크11단지 (주소로 좌표) → 강일역 직선 605m · 노선 5
+   다음: 상일동역 1321m
+   다음: 미사역 1517m
 
-── A15213002
+── A10025104
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15213002
+> tsx src/aptStationCli.ts -- --kapt A10025104
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15213002.json
-천왕이펜하우스6단지 (이름로 좌표) → 천왕역 직선 970m · 노선 7
-   다음: 광명사거리역 1200m
-   다음: 오류동역 1802m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10025104.json
+고덕센트럴 아이파크 (이름로 좌표) → 상일동역 직선 530m · 노선 5
+   다음: 강일역 992m
+   다음: 고덕역 1167m
 
-── A15213003
+── A10026403
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15213003
+> tsx src/aptStationCli.ts -- --kapt A10026403
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15213003.json
-천왕이펜하우스2단지 (주소로 좌표) → 천왕역 직선 236m · 노선 7
-   다음: 오류동역 1165m
-   다음: 광명사거리역 1499m
-   다음: 온수역 1587m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026403.json
+고덕숲아이파크아파트 (주소로 좌표) → 상일동역 직선 696m · 노선 5
+   다음: 고덕역 772m
+   다음: 강일역 1410m
+   다음: 명일역 1553m
 
-── A15213004
+── A13483803
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15213004
+> tsx src/aptStationCli.ts -- --kapt A13483803
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15213004.json
-천왕이펜하우스4단지 (이름로 좌표) → 천왕역 직선 712m · 노선 7
-   다음: 광명사거리역 1498m
-   다음: 오류동역 1661m
-   다음: 온수역 1788m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13483803.json
+명일중앙하이츠아파트 (주소로 좌표) → 고덕역 직선 697m · 노선 5
+   다음: 상일동역 859m
+   다음: 명일역 1394m
+   다음: 강일역 1592m
 
-── A15213006
+── A10022996
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15213006
+> tsx src/aptStationCli.ts -- --kapt A10022996
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15213006.json
-천왕이펜하우스1단지 (이름로 좌표) → 천왕역 직선 136m · 노선 7
-   다음: 오류동역 1130m
-   다음: 온수역 1363m
-   다음: 광명사거리역 1720m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022996.json
+천호역 효성해링턴타워 (주소로 좌표) → 천호역 직선 219m · 노선 8·5
+   다음: 강동구청역 682m
+   다음: 강동역 814m
+   다음: 둔촌동역 1474m
 
-── A10024849
+── A10027354
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024849
+> tsx src/aptStationCli.ts -- --kapt A10027354
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024849.json
-구로항동우남퍼스트빌 (주소로 좌표) → 역곡역 직선 1147m · 노선 1
-   다음: 온수역 1690m
-   다음: 천왕역 1980m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027354.json
+올림픽파크한양수자인 (주소로 좌표) → 강동구청역 직선 688m · 노선 8
+   다음: 둔촌동역 775m
+   다음: 강동역 1028m
+   다음: 천호역 1218m
 
-── A10024927
+── A13403002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024927
+> tsx src/aptStationCli.ts -- --kapt A13403002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024927.json
-구로항동제일풍경채포레스트 (이름로 좌표) → 역곡역 직선 1114m · 노선 1
-   다음: 소새울역 1823m
-   다음: 온수역 1937m
-   다음: 소사역 1947m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13403002.json
+성내성안청구 (주소로 좌표) → 강동구청역 직선 400m · 노선 8
+   다음: 천호역 699m
+   다음: 강동역 832m
+   다음: 둔촌동역 1124m
 
-── A10025115
+── A13484004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025115
+> tsx src/aptStationCli.ts -- --kapt A13484004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025115.json
-항동중흥S클래스베르데카운티 (주소로 좌표) → 역곡역 직선 835m · 노선 1
-   다음: 온수역 1193m
-   다음: 천왕역 1723m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13484004.json
+SK허브진주상복합아파트 (주소로 좌표) → 강동역 직선 85m · 노선 5
+   다음: 길동역 709m
+   다음: 천호역 862m
+   다음: 둔촌동역 887m
 
-── A10025193
+── A10025174
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025193
+> tsx src/aptStationCli.ts -- --kapt A10025174
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025193.json
-항동 한양수자인 에듀힐즈 (이름로 좌표) → 역곡역 직선 1474m · 노선 1
-   다음: 천왕역 1500m
-   다음: 온수역 1571m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10025174.json
+힐스테이트강동리버뷰 (주소로 좌표) → 암사역 직선 242m · 노선 8
+   다음: 천호역 1151m
+   다음: 암사역사공원역 1421m
+   다음: 강동역 1564m
 
-── A10025387
+── A13405002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025387
+> tsx src/aptStationCli.ts -- --kapt A13405002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025387.json
-항동하버라인2단지 (이름로 좌표) → 역곡역 직선 980m · 노선 1
-   다음: 온수역 1126m
-   다음: 천왕역 1545m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13405002.json
+암사삼성광나루 (주소로 좌표) → 암사역 직선 432m · 노선 8
+   다음: 암사역사공원역 988m
+   다음: 명일역 1525m
+   다음: 굽은다리역 1684m
 
-── A10025858
+── A13471501
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025858
+> tsx src/aptStationCli.ts -- --kapt A13471501
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025858.json
-항동하버라인8단지 (이름로 좌표) → 역곡역 직선 1278m · 노선 1
-   다음: 소새울역 1913m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13471501.json
+암사한강현대 (주소로 좌표) → 암사역사공원역 직선 544m · 노선 8
+   다음: 암사역 681m
+   다음: 명일역 1151m
+   다음: 굽은다리역 1447m
 
-── A10024302
+── A13485301
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024302
+> tsx src/aptStationCli.ts -- --kapt A13485301
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024302.json
-독산역 롯데캐슬아파트 (주소로 좌표) → 독산역 직선 317m · 노선 1
-   다음: 금천구청역 854m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13485301.json
+강동현대홈타운 (주소로 좌표) → 암사역사공원역 직선 132m · 노선 8
+   다음: 명일역 735m
+   다음: 암사역 1227m
+   다음: 굽은다리역 1278m
 
-── A10025116
+── A10020258
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025116
+> tsx src/aptStationCli.ts -- --kapt A10020258
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025116.json
-e편한세상독산더타워아파트 (주소로 좌표) → 독산역 직선 491m · 노선 1
-   다음: 금천구청역 1134m
-   다음: 가산디지털단지역 1903m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020258.json
+이편한세상 강동 프레스티지원 (주소로 좌표) → 천호역 직선 523m · 노선 5·8
+   다음: 암사역 832m
+   다음: 강동역 908m
+   다음: 길동역 1296m
 
-── A15301105
+── A10020336
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15301105
+> tsx src/aptStationCli.ts -- --kapt A10020336
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15301105.json
-독산동중앙하이츠빌아파트 (주소로 좌표) → 독산역 직선 152m · 노선 1
-   다음: 금천구청역 1055m
-   다음: 가산디지털단지역 1806m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020336.json
+더샵강동센트럴시티 (주소로 좌표) → 천호역 직선 392m · 노선 5·8
+   다음: 강동역 517m
+   다음: 길동역 1048m
+   다음: 강동구청역 1214m
 
-── A15375809
+── A10026852
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15375809
+> tsx src/aptStationCli.ts -- --kapt A10026852
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15375809.json
-독산주공14단지 (주소로 좌표) → 독산역 직선 705m · 노선 1
-   다음: 금천구청역 764m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026852.json
+래미안강동팰리스 (주소로 좌표) → 강동역 직선 153m · 노선 5
+   다음: 길동역 714m
+   다음: 천호역 725m
+   다음: 둔촌동역 1125m
 
-── A15381706
+── A13402002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15381706
+> tsx src/aptStationCli.ts -- --kapt A13402002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15381706.json
-금천현대 (주소로 좌표) → 독산역 직선 418m · 노선 1
-   다음: 금천구청역 733m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13402002.json
+천호태영 (주소로 좌표) → 강동역 직선 336m · 노선 5
+   다음: 천호역 534m
+   다음: 길동역 890m
+   다음: 강동구청역 1223m
 
-── A15382301
+── A13402103
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15382301
+> tsx src/aptStationCli.ts -- --kapt A13402103
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15382301.json
-독산신도브래뉴 (주소로 좌표) → 구로디지털단지역 직선 879m · 노선 2
-   다음: 남구로역 1501m
-   다음: 독산역 1585m
-   다음: 가산디지털단지역 1589m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13402103.json
+천호우성 (주소로 좌표) → 명일역 직선 496m · 노선 5
+   다음: 굽은다리역 592m
+   다음: 암사역사공원역 830m
+   다음: 암사역 997m
 
-── A15383307
+── A13402305
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15383307
+> tsx src/aptStationCli.ts -- --kapt A13402305
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15383307.json
-독산한신 (주소로 좌표) → 금천구청역 직선 383m · 노선 1
-   다음: 독산역 1156m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13402305.json
+천호삼성아파트 (주소로 좌표) → 강동역 직선 402m · 노선 5
+   다음: 길동역 434m
+   다음: 천호역 999m
+   다음: 굽은다리역 1013m
 
-── A15383308
+── A13486504
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15383308
+> tsx src/aptStationCli.ts -- --kapt A13486504
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15383308.json
-독산주공13단지 (주소로 좌표) → 금천구청역 직선 624m · 노선 1
-   다음: 독산역 931m
+/home/runner/work/claude/claude/data/datasets/apt-station/A13486504.json
+천호동아하이빌 (주소로 좌표) → 굽은다리역 직선 753m · 노선 5
+   다음: 암사역 857m
+   다음: 길동역 910m
+   다음: 강동역 996m
 
-── A15303202
+── A10027135
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15303202
+> tsx src/aptStationCli.ts -- --kapt A10027135
 
 ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15303203
+── A44021003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15303203
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15303203.json
-관악우방 (주소로 좌표) → 석수역 직선 1865m · 노선 1
-   다음: 금천구청역 1910m
-
-── A15303204
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15303204
+> tsx src/aptStationCli.ts -- --kapt A44021003
 
 ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15383702
+── A44080703
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15383702
+> tsx src/aptStationCli.ts -- --kapt A44080703
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15383702.json
-시흥삼익 (주소로 좌표) → 금천구청역 직선 1609m · 노선 1
-   다음: 독산역 1786m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44080703.json
+연무신미주 (주소로 좌표) → 광교역 직선 1163m · 노선 신분당
 
-── A15383905
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15383905
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15383905.json
-남서울 무지개 (주소로 좌표) → 금천구청역 직선 419m · 노선 1
-   다음: 독산역 1352m
+── A10026691
 
-── A15384603
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15384603
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15384603.json
-남서울건영2차 (주소로 좌표) → 금천구청역 직선 1702m · 노선 1
-   다음: 석수역 1744m
+> tsx src/aptStationCli.ts -- --kapt A10026691
 
-── A15386303
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026691.json
+성균관대역 동문 디 이스트 (이름로 좌표) → 성균관대역 직선 549m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15386303
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15386303.json
-시흥현대빌라 (주소로 좌표) → 석수역 직선 494m · 노선 1
-   다음: 금천구청역 1992m
 
-── A15386506
+── A44070506
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15386506
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15386506.json
-남서울럭키아파트 (주소로 좌표) → 금천구청역 직선 817m · 노선 1
-   다음: 석수역 1726m
-   다음: 독산역 1932m
-
-── A15081001
+> tsx src/aptStationCli.ts -- --kapt A44070506
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081001
+/home/runner/work/claude/claude/data/datasets/apt-station/A44070506.json
+율전삼성1단지 (주소로 좌표) → 성균관대역 직선 939m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081001.json
-래미안당산1차아파트 (주소로 좌표) → 당산역 직선 291m · 노선 2·9
-   다음: 선유도역 1189m
-   다음: 영등포구청역 1227m
-   다음: 국회의사당역 1254m
 
-── A15081002
+── A44070509
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081002
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081002.json
-당산강변래미안3차 (주소로 좌표) → 당산역 직선 694m · 노선 9·2
-   다음: 영등포시장역 834m
-   다음: 국회의사당역 868m
-   다음: 영등포구청역 1114m
+> tsx src/aptStationCli.ts -- --kapt A44070509
 
-── A15080002
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15080002
+/home/runner/work/claude/claude/data/datasets/apt-station/A44070509.json
+율전삼성2단지 (주소로 좌표) → 성균관대역 직선 623m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15080002.json
-당산진로 (주소로 좌표) → 문래역 직선 327m · 노선 2
-   다음: 영등포구청역 407m
-   다음: 영등포시장역 814m
-   다음: 양평역 1033m
 
-── A10023489
+── A44072408
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023489
+> tsx src/aptStationCli.ts -- --kapt A44072408
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023489.json
-포레나 당산 (주소로 좌표) → 영등포구청역 직선 203m · 노선 5·2
-   다음: 문래역 492m
-   다음: 양평역 861m
-   다음: 영등포시장역 873m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072408.json
+율전밤꽃마을주공2단지 (주소로 좌표) → 성균관대역 직선 783m · 노선 1
 
-── A15004201
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004201
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004201.json
-당산동대우 (주소로 좌표) → 문래역 직선 386m · 노선 2
-   다음: 영등포구청역 396m
-   다음: 양평역 761m
-   다음: 영등포시장역 1088m
+── A44072611
 
-── A15004202
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004202
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004202.json
-당산2가현대 (주소로 좌표) → 영등포구청역 직선 78m · 노선 5·2
-   다음: 문래역 624m
-   다음: 양평역 782m
-   다음: 영등포시장역 912m
-
-── A15080204
+> tsx src/aptStationCli.ts -- --kapt A44072611
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15080204
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072611.json
+율전신일 (주소로 좌표) → 성균관대역 직선 345m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15080204.json
-당산한양 (주소로 좌표) → 영등포구청역 직선 346m · 노선 2·5
-   다음: 영등포시장역 503m
-   다음: 당산역 945m
-   다음: 문래역 966m
 
-── A15080205
+── A44073707
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15080205
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15080205.json
-당산동부센트레빌 (주소로 좌표) → 영등포구청역 직선 360m · 노선 2·5
-   다음: 영등포시장역 467m
-   다음: 문래역 871m
-   다음: 당산역 1048m
+> tsx src/aptStationCli.ts -- --kapt A44073707
 
-── A15004405
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004405
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073707.json
+율전이안 (주소로 좌표) → 성균관대역 직선 536m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004405.json
-당산2차삼성 (주소로 좌표) → 영등포구청역 직선 272m · 노선 2·5
-   다음: 당산역 736m
-   다음: 영등포시장역 825m
-   다음: 양평역 1091m
 
-── A15004406
+── A44073805
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004406
+> tsx src/aptStationCli.ts -- --kapt A44073805
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004406.json
-당산현대3차 (주소로 좌표) → 영등포구청역 직선 580m · 노선 2·5
-   다음: 당산역 593m
-   다음: 선유도역 832m
-   다음: 양평역 1070m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073805.json
+율전벽산블루밍 (주소로 좌표) → 성균관대역 직선 629m · 노선 1
 
-── A15080507
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15080507
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15080507.json
-당산현대5차 (주소로 좌표) → 당산역 직선 470m · 노선 9·2
-   다음: 영등포구청역 554m
-   다음: 영등포시장역 880m
-   다음: 선유도역 1131m
+── A44070601
 
-── A10024789
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024789
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024789.json
-당산센트럴아이파크 (주소로 좌표) → 당산역 직선 431m · 노선 9·2
-   다음: 영등포구청역 732m
-   다음: 영등포시장역 826m
-   다음: 선유도역 1254m
-
-── A15004505
+> tsx src/aptStationCli.ts -- --kapt A44070601
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004505
+/home/runner/work/claude/claude/data/datasets/apt-station/A44070601.json
+수원장안힐스테이트 (주소로 좌표) → 성균관대역 직선 1782m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004505.json
-당산유원제일2차 (주소로 좌표) → 당산역 직선 329m · 노선 9·2
-   다음: 선유도역 730m
-   다음: 영등포구청역 819m
-   다음: 영등포시장역 1289m
 
-── A15004506
+── A44070602
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15004506
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15004506.json
-당산동1차효성아파트 (주소로 좌표) → 당산역 직선 353m · 노선 9·2
-   다음: 영등포구청역 696m
-   다음: 영등포시장역 928m
-   다음: 선유도역 1121m
+> tsx src/aptStationCli.ts -- --kapt A44070602
 
-── A10024725
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024725
+/home/runner/work/claude/claude/data/datasets/apt-station/A44070602.json
+수원장안STX칸 (주소로 좌표) → 성균관대역 직선 1798m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024725.json
-e편한세상 영등포 아델포레 (주소로 좌표) → 신풍역 직선 688m · 노선 7
-   다음: 대림역 905m
-   다음: 신대방역 956m
-   다음: 보라매공원역 1011m
 
-── A15007201
+── A10022938
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15007201
+> tsx src/aptStationCli.ts -- --kapt A10022938
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15007201.json
-신대림자이 (주소로 좌표) → 구로디지털단지역 직선 169m · 노선 2
-   다음: 대림역 861m
-   다음: 신대방역 984m
-   다음: 남구로역 1330m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10022938.json
+화서역푸르지오브리시엘 (주소로 좌표) → 화서역 직선 503m · 노선 1
 
-── A15081105
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081105
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081105.json
-대림코오롱 (주소로 좌표) → 신도림역 직선 323m · 노선 2·1
-   다음: 구로역 1184m
-   다음: 문래역 1222m
-   다음: 도림천역 1369m
+── A44030004
 
-── A15081503
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081503
+> tsx src/aptStationCli.ts -- --kapt A44030004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081503.json
-대림우성 (주소로 좌표) → 대림역 직선 541m · 노선 7·2
-   다음: 신풍역 885m
-   다음: 구로디지털단지역 1240m
-   다음: 신대방역 1482m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44030004.json
+정자백설마을주공2단지 (주소로 좌표) → 화서역 직선 1402m · 노선 1
+   다음: 성균관대역 1873m
 
-── A15081604
+── A44070703
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081604
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081604.json
-대림3동현대아파트 (주소로 좌표) → 신도림역 직선 734m · 노선 2·1
-   다음: 대림역 980m
-   다음: 구로역 1121m
-   다음: 신풍역 1332m
-
-── A15081606
+> tsx src/aptStationCli.ts -- --kapt A44070703
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15081606
+/home/runner/work/claude/claude/data/datasets/apt-station/A44070703.json
+정자동신3차 (주소로 좌표) → 화서역 직선 1969m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15081606.json
-대림신동아 (주소로 좌표) → 대림역 직선 417m · 노선 2·7
-   다음: 신도림역 1268m
-   다음: 구로역 1296m
-   다음: 남구로역 1360m
 
-── A15076702
+── A44071902
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15076702
+> tsx src/aptStationCli.ts -- --kapt A44071902
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15076702.json
-영등포아트자이 (이름로 좌표) → 신도림역 직선 790m · 노선 1·2
-   다음: 영등포역 851m
-   다음: 문래역 884m
-   다음: 영등포시장역 1373m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071902.json
+백설에듀빌 (주소로 좌표) → 화서역 직선 1350m · 노선 1
+   다음: 성균관대역 1796m
 
-── A15083202
+── A44071906
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15083202
+> tsx src/aptStationCli.ts -- --kapt A44071906
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15083202.json
-도림동아에코빌 (주소로 좌표) → 신도림역 직선 637m · 노선 2·1
-   다음: 문래역 1039m
-   다음: 영등포역 1064m
-   다음: 신풍역 1398m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071906.json
+화서역 더 센트럴 (주소로 좌표) → 화서역 직선 1203m · 노선 1
+   다음: 성균관대역 1952m
 
-── A15009201
+── A44071908
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15009201
+> tsx src/aptStationCli.ts -- --kapt A44071908
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15009201.json
-문래남성 (주소로 좌표) → 신도림역 직선 409m · 노선 1·2
-   다음: 문래역 660m
-   다음: 도림천역 819m
-   다음: 구로역 1314m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071908.json
+정자백설마을코오롱현대 (주소로 좌표) → 화서역 직선 1378m · 노선 1
+   다음: 성균관대역 1563m
 
-── A15083602
+── A44071909
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15083602
+> tsx src/aptStationCli.ts -- --kapt A44071909
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15083602.json
-문래공원한신 (주소로 좌표) → 문래역 직선 163m · 노선 2
-   다음: 영등포구청역 765m
-   다음: 신도림역 974m
-   다음: 도림천역 976m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071909.json
+삼환나우빌 (주소로 좌표) → 화서역 직선 1084m · 노선 1
+   다음: 성균관대역 1773m
 
-── A15083603
+── A44072003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15083603
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15083603.json
-문래힐스테이트 (주소로 좌표) → 문래역 직선 348m · 노선 2
-   다음: 영등포구청역 761m
-   다음: 도림천역 842m
-   다음: 양평역 892m
+> tsx src/aptStationCli.ts -- --kapt A44072003
 
-── A15009402
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15009402
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072003.json
+정자연꽃마을벽산 (주소로 좌표) → 화서역 직선 1717m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15009402.json
-문래삼환 (주소로 좌표) → 신도림역 직선 562m · 노선 1·2
-   다음: 도림천역 611m
-   다음: 문래역 660m
-   다음: 영등포구청역 1269m
 
-── A15009505
+── A44072010
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15009505
+> tsx src/aptStationCli.ts -- --kapt A44072010
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15009505.json
-문래두산위브 (주소로 좌표) → 도림천역 직선 380m · 노선 2
-   다음: 문래역 804m
-   다음: 양평역 970m
-   다음: 신도림역 1007m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072010.json
+정자연꽃마을풍림 (주소로 좌표) → 화서역 직선 1593m · 노선 1
+   다음: 성균관대역 1996m
 
-── A10024925
+── A44072108
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024925
+> tsx src/aptStationCli.ts -- --kapt A44072108
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024925.json
-문래롯데캐슬아파트 (주소로 좌표) → 도림천역 직선 485m · 노선 2
-   다음: 문래역 813m
-   다음: 양평역 822m
-   다음: 영등포구청역 1090m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072108.json
+꽃뫼노을마을신안아파트 (주소로 좌표) → 화서역 직선 1064m · 노선 1
 
-── A15009606
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15009606
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15009606.json
-문래베어스타운 (주소로 좌표) → 도림천역 직선 561m · 노선 2
-   다음: 양평역 723m
-   다음: 문래역 852m
-   다음: 영등포구청역 1055m
+── A44072110
 
-── A15009607
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15009607
+> tsx src/aptStationCli.ts -- --kapt A44072110
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15009607.json
-문래현대2차 (주소로 좌표) → 양평역 직선 651m · 노선 5
-   다음: 도림천역 658m
-   다음: 오목교역 807m
-   다음: 문래역 1088m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072110.json
+화서역파크뷰아파트 (주소로 좌표) → 화서역 직선 917m · 노선 1
+   다음: 성균관대역 1966m
 
-── A10021210
+── A44072209
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10021210
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10021210.json
-신풍역 비스타동원 (주소로 좌표) → 신풍역 직선 58m · 노선 7
-   다음: 보라매공원역 908m
-   다음: 보라매역 981m
-   다음: 대림역 1352m
+> tsx src/aptStationCli.ts -- --kapt A44072209
 
-── A10023715
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072209.json
+정자두견마을벽산3차 (주소로 좌표) → 화서역 직선 1335m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023715
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023715.json
-더샵파크프레스티지 (이름로 좌표) → 서울지방병무청역 직선 569m · 노선 신림
-   다음: 보라매역 907m
-   다음: 대방역 941m
-   다음: 신길역 994m
 
-── A10024470
+── A44072211
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024470
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024470.json
-신길파크자이 (이름로 좌표) → 신풍역 직선 444m · 노선 7
-   다음: 보라매역 674m
-   다음: 서울지방병무청역 892m
-   다음: 보라매공원역 913m
-
-── A10025070
+> tsx src/aptStationCli.ts -- --kapt A44072211
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025070
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072211.json
+화서역현대벽산 (주소로 좌표) → 화서역 직선 1238m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025070.json
-보라매 sk뷰 (이름로 좌표) → 보라매역 직선 382m · 노선 신림·7
-   다음: 서울지방병무청역 555m
-   다음: 신풍역 774m
-   다음: 보라매공원역 838m
 
-── A10025562
+── A44072805
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025562
+> tsx src/aptStationCli.ts -- --kapt A44072805
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025562.json
-신길센트럴아이파크 (이름로 좌표) → 신풍역 직선 642m · 노선 7
-   다음: 신도림역 1217m
-   다음: 영등포역 1334m
-   다음: 대림역 1400m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072805.json
+정자대월마을대림진흥 (주소로 좌표) → 성균관대역 직선 1572m · 노선 1
+   다음: 화서역 1831m
 
-── A10027755
+── A44072806
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027755
+> tsx src/aptStationCli.ts -- --kapt A44072806
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027755.json
-래미안프레비뉴 (주소로 좌표) → 신풍역 직선 641m · 노선 7
-   다음: 영등포역 1104m
-   다음: 보라매역 1255m
-   다음: 서울지방병무청역 1302m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072806.json
+북수원 리버파크아파트 (주소로 좌표) → 성균관대역 직선 1324m · 노선 1
+   다음: 화서역 1830m
 
-── A15005001
+── A44073307
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005001
+> tsx src/aptStationCli.ts -- --kapt A44073307
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005001.json
-신길우성4차아파트 (주소로 좌표) → 신길역 직선 338m · 노선 1·5
-   다음: 대방역 702m
-   다음: 영등포역 909m
-   다음: 서울지방병무청역 973m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073307.json
+화서역위너스파크아파트 (주소로 좌표) → 화서역 직선 1006m · 노선 1
+   다음: 성균관대역 1552m
 
-── A15005301
+── A44073411
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005301
+> tsx src/aptStationCli.ts -- --kapt A44073411
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005301.json
-신길우성5차 (주소로 좌표) → 신풍역 직선 922m · 노선 7
-   다음: 영등포역 1051m
-   다음: 신도림역 1062m
-   다음: 문래역 1462m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073411.json
+정자청솔마을한라비발디 (주소로 좌표) → 화서역 직선 1243m · 노선 1
+   다음: 성균관대역 1316m
 
-── A15005302
+── A44073504
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005302
+> tsx src/aptStationCli.ts -- --kapt A44073504
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005302.json
-신길건영 (주소로 좌표) → 신도림역 직선 898m · 노선 2·1
-   다음: 신풍역 974m
-   다음: 영등포역 1233m
-   다음: 문래역 1474m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073504.json
+정자청솔마을SK한화 (주소로 좌표) → 화서역 직선 1213m · 노선 1
+   다음: 성균관대역 1460m
 
-── A15005303
+── A44083704
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005303
+> tsx src/aptStationCli.ts -- --kapt A44083704
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005303.json
-신길1차우성아파트 (주소로 좌표) → 신도림역 직선 842m · 노선 2·1
-   다음: 신풍역 1007m
-   다음: 영등포역 1310m
-   다음: 대림역 1419m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15005401
+── A44084005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005401
+> tsx src/aptStationCli.ts -- --kapt A44084005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005401.json
-신길삼성제2 (주소로 좌표) → 서울지방병무청역 직선 820m · 노선 신림
-   다음: 신풍역 876m
-   다음: 보라매역 993m
-   다음: 영등포역 1061m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15005402
+── A10023773
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005402
+> tsx src/aptStationCli.ts -- --kapt A10023773
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005402.json
-신길삼성래미안 (주소로 좌표) → 서울지방병무청역 직선 655m · 노선 신림
-   다음: 보라매역 719m
-   다음: 신풍역 763m
-   다음: 보라매공원역 1128m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15005603
+── A44070202
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15005603
+> tsx src/aptStationCli.ts -- --kapt A44070202
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15005603.json
-신길삼성 (주소로 좌표) → 신풍역 직선 438m · 노선 7
-   다음: 보라매공원역 618m
-   다음: 보라매역 917m
-   다음: 신대방역 986m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15083703
+── A44070801
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15083703
+> tsx src/aptStationCli.ts -- --kapt A44070801
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15083703.json
-신길경남 (주소로 좌표) → 신길역 직선 121m · 노선 1·5
-   다음: 대방역 690m
-   다음: 여의도역 816m
-   다음: 샛강역 893m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15085404
+── A44071602
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15085404
+> tsx src/aptStationCli.ts -- --kapt A44071602
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15085404.json
-신길한성 (주소로 좌표) → 서울지방병무청역 직선 336m · 노선 신림
-   다음: 보라매역 494m
-   다음: 신대방삼거리역 956m
-   다음: 신풍역 985m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15086004
+── A44071006
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15086004
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15086004.json
-신길우성3차아파트 (주소로 좌표) → 신풍역 직선 332m · 노선 7
-   다음: 보라매공원역 853m
-   다음: 보라매역 1087m
-   다음: 신대방역 1144m
+> tsx src/aptStationCli.ts -- --kapt A44071006
 
-── A15086006
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071006.json
+천천현대 (주소로 좌표) → 성균관대역 직선 759m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15086006
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15086006.json
-보라매경남아너스빌 (주소로 좌표) → 신풍역 직선 582m · 노선 7
-   다음: 보라매공원역 732m
-   다음: 신대방역 863m
-   다음: 보라매역 1101m
+── A44071301
 
-── A15086007
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15086007
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15086007.json
-신길우성2차 (주소로 좌표) → 신풍역 직선 326m · 노선 7
-   다음: 보라매공원역 580m
-   다음: 보라매역 733m
-   다음: 보라매병원역 1132m
+> tsx src/aptStationCli.ts -- --kapt A44071301
 
-── A10024316
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071301.json
+삼호진덕 (주소로 좌표) → 성균관대역 직선 599m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024316
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024316.json
-영등포 중흥S-클래스 (이름로 좌표) → 양평역 직선 241m · 노선 5
-   다음: 영등포구청역 805m
-   다음: 문래역 963m
-   다음: 오목교역 977m
 
-── A15086202
+── A44071704
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15086202
+> tsx src/aptStationCli.ts -- --kapt A44071704
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15086202.json
-양평신동아아파트 (주소로 좌표) → 양평역 직선 380m · 노선 5
-   다음: 영등포구청역 809m
-   다음: 문래역 863m
-   다음: 도림천역 915m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44071704.json
+천천비단마을현대성우우방 (주소로 좌표) → 성균관대역 직선 1248m · 노선 1
+   다음: 화서역 1512m
 
-── A15010202
+── A44072307
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15010202
+> tsx src/aptStationCli.ts -- --kapt A44072307
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15010202.json
-양평삼성래미안 (주소로 좌표) → 양평역 직선 364m · 노선 5
-   다음: 오목교역 642m
-   다음: 도림천역 1097m
-   다음: 영등포구청역 1127m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072307.json
+천천삼성래미안 (주소로 좌표) → 성균관대역 직선 556m · 노선 1
+   다음: 화서역 1915m
 
-── A15010203
+── A44072503
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15010203
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15010203.json
-양평벽산 (주소로 좌표) → 양평역 직선 475m · 노선 5
-   다음: 오목교역 723m
-   다음: 도림천역 862m
-   다음: 영등포구청역 1111m
-
-── A15010305
+> tsx src/aptStationCli.ts -- --kapt A44072503
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15010305
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072503.json
+천천신안한일 (주소로 좌표) → 성균관대역 직선 431m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15010305.json
-양평현대2차 (주소로 좌표) → 당산역 직선 611m · 노선 9·2
-   다음: 영등포구청역 698m
-   다음: 선유도역 705m
-   다음: 양평역 1084m
 
-── A15010306
+── A44072702
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15010306
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15010306.json
-양평거성파스텔 (주소로 좌표) → 선유도역 직선 750m · 노선 9
-   다음: 영등포구청역 758m
-   다음: 양평역 815m
-   다음: 당산역 944m
+> tsx src/aptStationCli.ts -- --kapt A44072702
 
-── A15010307
+/home/runner/work/claude/claude/data/datasets/apt-station/A44072702.json
+천천일성 (주소로 좌표) → 성균관대역 직선 783m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15010307
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15010307.json
-양평동6차현대아파트 (주소로 좌표) → 선유도역 직선 700m · 노선 9
-   다음: 영등포구청역 724m
-   다음: 당산역 794m
-   다음: 양평역 936m
+── A44073205
 
-── A15086603
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15086603
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15086603.json
-양평성원 (주소로 좌표) → 선유도역 직선 432m · 노선 9
-   다음: 당산역 729m
-   다음: 영등포구청역 970m
-   다음: 양평역 1173m
+> tsx src/aptStationCli.ts -- --kapt A44073205
 
-── A10022891
+/home/runner/work/claude/claude/data/datasets/apt-station/A44073205.json
+천천비단마을신명 (주소로 좌표) → 성균관대역 직선 951m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10022891
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10022891.json
-브라이튼여의도아파트 (주소로 좌표) → 여의나루역 직선 440m · 노선 5
-   다음: 여의도역 544m
-   다음: 샛강역 754m
-   다음: 국회의사당역 1153m
 
-── A15001009
+── A44172603
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15001009
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15001009.json
-여의도수정 (주소로 좌표) → 여의나루역 직선 488m · 노선 5
-   다음: 여의도역 583m
-   다음: 샛강역 669m
-   다음: 대방역 1147m
-
-── A15001012
+> tsx src/aptStationCli.ts -- --kapt A44172603
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15001012
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172603.json
+고색거산 (주소로 좌표) → 고색역 직선 478m · 노선 수인분당
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15001012.json
-여의도공작 (주소로 좌표) → 여의나루역 직선 286m · 노선 5
-   다음: 여의도역 712m
-   다음: 샛강역 1023m
-   다음: 국회의사당역 1075m
 
-── A15001016
+── A44172605
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15001016
+> tsx src/aptStationCli.ts -- --kapt A44172605
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15001016.json
-여의도대교 (주소로 좌표) → 여의나루역 직선 557m · 노선 5
-   다음: 샛강역 667m
-   다음: 여의도역 804m
-   다음: 노량진역 1144m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172605.json
+고색연합대원 (주소로 좌표) → 고색역 직선 351m · 노선 수인분당
+   다음: 오목천역 1889m
 
-── A15001019
+── A44172708
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15001019
+> tsx src/aptStationCli.ts -- --kapt A44172708
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15001019.json
-여의도광장 (주소로 좌표) → 여의도역 직선 325m · 노선 5·9
-   다음: 신길역 500m
-   다음: 샛강역 762m
-   다음: 국회의사당역 857m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172708.json
+고색대한 (주소로 좌표) → 고색역 직선 411m · 노선 수인분당
+   다음: 오목천역 1410m
 
-── A15001020
+── A44172807
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15001020
+> tsx src/aptStationCli.ts -- --kapt A44172807
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15001020.json
-여의도삼부 (주소로 좌표) → 여의나루역 직선 257m · 노선 5
-   다음: 여의도역 765m
-   다음: 샛강역 893m
-   다음: 국회의사당역 1309m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172807.json
+고색태산1차 (주소로 좌표) → 고색역 직선 339m · 노선 수인분당
+   다음: 오목천역 1431m
 
-── A15076302
+── A44172904
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15076302
+> tsx src/aptStationCli.ts -- --kapt A44172904
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15076302.json
-여의도자이 (주소로 좌표) → 샛강역 직선 223m · 노선 9·신림
-   다음: 여의도역 354m
-   다음: 대방역 536m
-   다음: 신길역 696m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172904.json
+고색2차태산 (주소로 좌표) → 고색역 직선 234m · 노선 수인분당
+   다음: 오목천역 1705m
 
-── A15088208
+── A44176406
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15088208
+> tsx src/aptStationCli.ts -- --kapt A44176406
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15088208.json
-여의도목화 (주소로 좌표) → 여의나루역 직선 130m · 노선 5
-   다음: 여의도역 866m
-   다음: 샛강역 1019m
-   다음: 국회의사당역 1329m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44176406.json
+고색우림필유 (주소로 좌표) → 고색역 직선 301m · 노선 수인분당
+   다음: 오목천역 1364m
 
-── A15088614
+── A44171101
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15088614
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15088614.json
-롯데캐슬엠파이어 (주소로 좌표) → 여의도역 직선 188m · 노선 9·5
-   다음: 샛강역 358m
-   다음: 대방역 760m
-   다음: 신길역 805m
+> tsx src/aptStationCli.ts -- --kapt A44171101
 
-── A15088717
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171101.json
+곡반정한솔 (주소로 좌표) → 세류역 직선 1478m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15088717
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15088717.json
-여의도미성 (주소로 좌표) → 여의도역 직선 99m · 노선 9·5
-   다음: 샛강역 510m
-   다음: 신길역 643m
-   다음: 대방역 813m
+── A44171102
 
-── A15088915
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15088915
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15088915.json
-롯데캐슬아이비 (주소로 좌표) → 샛강역 직선 484m · 노선 신림·9
-   다음: 여의도역 529m
-   다음: 여의나루역 667m
-   다음: 대방역 968m
+> tsx src/aptStationCli.ts -- --kapt A44171102
 
-── A15088918
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171102.json
+권선동삼성아파트(곡반정동) (주소로 좌표) → 세류역 직선 1616m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15088918
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15088918.json
-여의도한양 (주소로 좌표) → 샛강역 직선 548m · 노선 신림·9
-   다음: 여의나루역 631m
-   다음: 여의도역 693m
-   다음: 대방역 1045m
 
-── A15089411
+── A44171103
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15089411
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15089411.json
-여의도삼익 (주소로 좌표) → 샛강역 직선 509m · 노선 신림·9
-   다음: 여의나루역 829m
-   다음: 여의도역 861m
-   다음: 노량진역 901m
-
-── A15089510
+> tsx src/aptStationCli.ts -- --kapt A44171103
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15089510
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171103.json
+곡반정현대아이파크 (주소로 좌표) → 세류역 직선 1457m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15089510.json
-여의도은하 (주소로 좌표) → 샛강역 직선 537m · 노선 신림·9
-   다음: 노량진역 762m
-   다음: 여의나루역 952m
-   다음: 여의도역 970m
 
-── A15089513
+── A44173004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15089513
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15089513.json
-여의도진주 (주소로 좌표) → 샛강역 직선 336m · 노선 신림·9
-   다음: 여의도역 762m
-   다음: 대방역 812m
-   다음: 노량진역 920m
+> tsx src/aptStationCli.ts -- --kapt A44173004
 
-── A15003701
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15003701
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173004.json
+구운 강남아파트 (주소로 좌표) → 화서역 직선 1230m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15003701.json
-영등포경남아너스빌 (주소로 좌표) → 영등포시장역 직선 262m · 노선 5
-   다음: 영등포구청역 570m
-   다음: 문래역 973m
-   다음: 영등포역 1022m
 
-── A15003801
+── A44173202
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15003801
+> tsx src/aptStationCli.ts -- --kapt A44173202
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15003801.json
-영등포삼환 (주소로 좌표) → 당산역 직선 546m · 노선 9·2
-   다음: 영등포시장역 748m
-   다음: 영등포구청역 845m
-   다음: 국회의사당역 1136m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173202.json
+구운성원 (주소로 좌표) → 화서역 직선 1200m · 노선 1
+   다음: 성균관대역 1951m
 
-── A15003802
+── A44173303
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15003802
+> tsx src/aptStationCli.ts -- --kapt A44173303
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15003802.json
-당산푸르지오 (주소로 좌표) → 당산역 직선 555m · 노선 9·2
-   다음: 영등포시장역 821m
-   다음: 영등포구청역 974m
-   다음: 국회의사당역 1038m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173303.json
+일월청구 (주소로 좌표) → 화서역 직선 1076m · 노선 1
+   다음: 성균관대역 1729m
 
-── A15603205
+── A44173405
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603205
+> tsx src/aptStationCli.ts -- --kapt A44173405
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603205.json
-상도건영 (주소로 좌표) → 상도역 직선 547m · 노선 7
-   다음: 노들역 649m
-   다음: 노량진역 948m
-   다음: 장승배기역 952m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173405.json
+코오롱하늘채아파트 (주소로 좌표) → 화서역 직선 1296m · 노선 1
+   다음: 성균관대역 1771m
 
-── A15605002
+── A10026938
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15605002
+> tsx src/aptStationCli.ts -- --kapt A10026938
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15605002.json
-노량진우성 (주소로 좌표) → 노들역 직선 577m · 노선 9
-   다음: 노량진역 703m
-   다음: 상도역 750m
-   다음: 장승배기역 933m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026938.json
+수원아이파크시티8단지 (주소로 좌표) → 매탄권선역 직선 1134m · 노선 수인분당
+   다음: 세류역 1496m
+   다음: 수원시청역 1692m
 
-── A15676701
+── A44171223
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15676701
+> tsx src/aptStationCli.ts -- --kapt A44171223
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15676701.json
-신동아리버파크제2관리사무소 (주소로 좌표) → 장승배기역 직선 342m · 노선 7
-   다음: 상도역 620m
-   다음: 노량진역 810m
-   다음: 노들역 1170m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171223.json
+권선두산동아 (주소로 좌표) → 세류역 직선 1198m · 노선 1
+   다음: 매탄권선역 1408m
+   다음: 수원시청역 1472m
+   다음: 매교역 1976m
 
-── A15602007
+── A44171418
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15602007
+> tsx src/aptStationCli.ts -- --kapt A44171418
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15602007.json
-대방1차e편한세상 (주소로 좌표) → 대방역 직선 256m · 노선 1·신림
-   다음: 샛강역 559m
-   다음: 서울지방병무청역 872m
-   다음: 노량진역 1066m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171418.json
+권선벽산한성 (주소로 좌표) → 매탄권선역 직선 977m · 노선 수인분당
+   다음: 수원시청역 1336m
+   다음: 세류역 1608m
 
-── A15676512
+── A44171520
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15676512
+> tsx src/aptStationCli.ts -- --kapt A44171520
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15676512.json
-대방주공1단지 (주소로 좌표) → 대방역 직선 502m · 노선 1·신림
-   다음: 서울지방병무청역 782m
-   다음: 샛강역 809m
-   다음: 장승배기역 964m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171520.json
+권선삼성 (주소로 좌표) → 수원시청역 직선 1154m · 노선 수인분당
+   다음: 세류역 1356m
+   다음: 매교역 1481m
+   다음: 매탄권선역 1563m
 
-── A15681105
+── A44171614
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15681105
+> tsx src/aptStationCli.ts -- --kapt A44171614
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15681105.json
-대방성원 (주소로 좌표) → 대방역 직선 385m · 노선 신림·1
-   다음: 서울지방병무청역 464m
-   다음: 샛강역 914m
-   다음: 신길역 1061m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171614.json
+권선삼천리1차 (주소로 좌표) → 수원시청역 직선 1254m · 노선 수인분당
+   다음: 세류역 1284m
+   다음: 매탄권선역 1479m
+   다음: 매교역 1668m
 
-── A15681106
+── A44171716
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15681106
+> tsx src/aptStationCli.ts -- --kapt A44171716
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15681106.json
-대방현대1차 (주소로 좌표) → 대방역 직선 389m · 노선 1·신림
-   다음: 샛강역 512m
-   다음: 노량진역 896m
-   다음: 서울지방병무청역 1026m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171716.json
+삼천리권선2차 (주소로 좌표) → 매탄권선역 직선 322m · 노선 수인분당
+   다음: 수원시청역 1055m
+   다음: 망포역 1969m
 
-── A15681108
+── A44171821
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15681108
+> tsx src/aptStationCli.ts -- --kapt A44171821
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15681108.json
-대방주공2단지 (주소로 좌표) → 대방역 직선 502m · 노선 1·신림
-   다음: 서울지방병무청역 782m
-   다음: 샛강역 809m
-   다음: 장승배기역 964m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171821.json
+권선성지 (주소로 좌표) → 세류역 직선 1189m · 노선 1
+   다음: 수원시청역 1322m
+   다음: 매교역 1578m
+   다음: 매탄권선역 1646m
 
-── A10023898
+── A44171822
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023898
+> tsx src/aptStationCli.ts -- --kapt A44171822
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023898.json
-이수스위첸포레힐즈아파트 (주소로 좌표) → 동작역 직선 682m · 노선 4·9
-   다음: 구반포역 716m
-   다음: 총신대입구역 1125m
-   다음: 이수역 1291m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44171822.json
+권선한양 (주소로 좌표) → 세류역 직선 1153m · 노선 1
+   다음: 수원시청역 1360m
+   다음: 매교역 1511m
+   다음: 매탄권선역 1753m
 
-── A15608003
+── A44172017
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15608003
+> tsx src/aptStationCli.ts -- --kapt A44172017
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15608003.json
-이수힐스테이트 (주소로 좌표) → 동작역 직선 890m · 노선 9·4
-   다음: 총신대입구역 958m
-   다음: 구반포역 1070m
-   다음: 이수역 1104m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172017.json
+권선풍림신안 (주소로 좌표) → 매탄권선역 직선 652m · 노선 수인분당
+   다음: 수원시청역 913m
 
-── A15606002
+── A44172115
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15606002
+> tsx src/aptStationCli.ts -- --kapt A44172115
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15606002.json
-유원강변 (주소로 좌표) → 노들역 직선 335m · 노선 9
-   다음: 노량진역 768m
-   다음: 흑석역 1301m
-   다음: 상도역 1371m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172115.json
+권선신우 (주소로 좌표) → 매탄권선역 직선 1099m · 노선 수인분당
+   다음: 수원시청역 1197m
+   다음: 세류역 1543m
+   다음: 매교역 1931m
 
-── A15606003
+── A44172325
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15606003
+> tsx src/aptStationCli.ts -- --kapt A44172325
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15606003.json
-본동삼성래미안아파트 (주소로 좌표) → 노들역 직선 384m · 노선 9
-   다음: 상도역 830m
-   다음: 노량진역 831m
-   다음: 장승배기역 1137m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44172325.json
+권선현대 (주소로 좌표) → 매탄권선역 직선 376m · 노선 수인분당
+   다음: 수원시청역 1086m
 
-── A15606004
+── A44173512
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15606004
+> tsx src/aptStationCli.ts -- --kapt A44173512
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15606004.json
-본동신동아 (주소로 좌표) → 노들역 직선 350m · 노선 9
-   다음: 상도역 831m
-   다음: 노량진역 985m
-   다음: 흑석역 1031m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173512.json
+권선3주공1단지 (주소로 좌표) → 매탄권선역 직선 690m · 노선 수인분당
+   다음: 수원시청역 1580m
+   다음: 세류역 1964m
+   다음: 망포역 1974m
 
-── A15606007
+── A44173619
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15606007
+> tsx src/aptStationCli.ts -- --kapt A44173619
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15606007.json
-래미안트윈파크 (주소로 좌표) → 노들역 직선 253m · 노선 9
-   다음: 노량진역 771m
-   다음: 흑석역 1242m
-   다음: 상도역 1270m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173619.json
+매탄권선역 리버파크 (주소로 좌표) → 매탄권선역 직선 273m · 노선 수인분당
+   다음: 수원시청역 1510m
+   다음: 망포역 1653m
 
-── A10024245
+── A44173909
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024245
+> tsx src/aptStationCli.ts -- --kapt A44173909
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024245.json
-이수푸르지오더프레티움 (이름로 좌표) → 총신대입구역 직선 693m · 노선 4
-   다음: 이수역 850m
-   다음: 동작역 1120m
-   다음: 구반포역 1135m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173909.json
+권선3지구대림 (주소로 좌표) → 매탄권선역 직선 588m · 노선 수인분당
+   다음: 수원시청역 1699m
+   다음: 망포역 1730m
 
-── A10025013
+── A44173910
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025013
+> tsx src/aptStationCli.ts -- --kapt A44173910
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025013.json
-사당롯데캐슬골든포레 (주소로 좌표) → 숭실대입구역 직선 907m · 노선 7
-   다음: 남성역 1096m
-   다음: 서울대입구역 1435m
-   다음: 낙성대역 1636m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173910.json
+수원아이파크시티3단지 (주소로 좌표) → 세류역 직선 1090m · 노선 1
+   다음: 매탄권선역 1731m
 
-── A10026299
+── A44173911
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026299
+> tsx src/aptStationCli.ts -- --kapt A44173911
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026299.json
-래미안로이파크아파트 (주소로 좌표) → 남성역 직선 464m · 노선 7
-   다음: 총신대입구역 808m
-   다음: 이수역 820m
-   다음: 사당역 1420m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173911.json
+수원아이파크시티1단지 (주소로 좌표) → 세류역 직선 1171m · 노선 1
+   다음: 매탄권선역 1456m
+   다음: 수원시청역 1841m
 
-── A15609003
+── A44173914
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609003
+> tsx src/aptStationCli.ts -- --kapt A44173914
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609003.json
-사당휴먼시아 (주소로 좌표) → 낙성대역 직선 606m · 노선 2
-   다음: 남성역 655m
-   다음: 사당역 1047m
-   다음: 이수역 1252m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44173914.json
+수원아이파크시티4단지 (주소로 좌표) → 세류역 직선 1281m · 노선 1
+   다음: 매탄권선역 1617m
 
-── A15609006
+── A44174010
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609006
+> tsx src/aptStationCli.ts -- --kapt A44174010
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609006.json
-신동아5 (주소로 좌표) → 총신대입구역 직선 665m · 노선 4
-   다음: 이수역 765m
-   다음: 남성역 869m
-   다음: 동작역 1327m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44174010.json
+권선대우 (주소로 좌표) → 매탄권선역 직선 421m · 노선 수인분당
+   다음: 수원시청역 1588m
+   다음: 망포역 1691m
 
-── A15609007
+── A44174213
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609007
+> tsx src/aptStationCli.ts -- --kapt A44174213
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609007.json
-이수역리가 (주소로 좌표) → 남성역 직선 575m · 노선 7
-   다음: 총신대입구역 786m
-   다음: 이수역 821m
-   다음: 사당역 1477m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44174213.json
+권선3단지상록 (주소로 좌표) → 매탄권선역 직선 285m · 노선 수인분당
+   다음: 수원시청역 1404m
+   다음: 망포역 1772m
 
-── A15609303
+── A44183711
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609303
+> tsx src/aptStationCli.ts -- --kapt A44183711
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609303.json
-사당경남아너스빌 (주소로 좌표) → 남성역 직선 471m · 노선 7
-   다음: 이수역 1270m
-   다음: 총신대입구역 1284m
-   다음: 낙성대역 1294m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44183711.json
+권선벽산 (주소로 좌표) → 매탄권선역 직선 718m · 노선 수인분당
+   다음: 수원시청역 1260m
+   다음: 세류역 1866m
 
-── A15609305
+── A10022723
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609305
+> tsx src/aptStationCli.ts -- --kapt A10022723
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609305.json
-사당롯데캐슬샤인 (주소로 좌표) → 남성역 직선 681m · 노선 7
-   다음: 총신대입구역 971m
-   다음: 이수역 1020m
-   다음: 동작역 1435m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15609306
+── A10027067
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609306
+> tsx src/aptStationCli.ts -- --kapt A10027067
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609306.json
-사당동작삼성래미안아파트 (주소로 좌표) → 남성역 직선 479m · 노선 7
-   다음: 총신대입구역 1069m
-   다음: 이수역 1077m
-   다음: 낙성대역 1467m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15609502
+── A44174607
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15609502
+> tsx src/aptStationCli.ts -- --kapt A44174607
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15609502.json
-사당자이 (주소로 좌표) → 남성역 직선 855m · 노선 7
-   다음: 숭실대입구역 1158m
-   다음: 서울대입구역 1198m
-   다음: 낙성대역 1290m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15677204
+── A44174608
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15677204
+> tsx src/aptStationCli.ts -- --kapt A44174608
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15677204.json
-사당신동아4단지 (주소로 좌표) → 총신대입구역 직선 663m · 노선 4
-   다음: 남성역 686m
-   다음: 이수역 723m
-   다음: 사당역 1446m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15677501
+── A44174609
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15677501
+> tsx src/aptStationCli.ts -- --kapt A44174609
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15677501.json
-남성두산위브트레지움 (주소로 좌표) → 남성역 직선 74m · 노선 7
-   다음: 이수역 919m
-   다음: 총신대입구역 979m
-   다음: 낙성대역 1148m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15681501
+── A44174612
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15681501
+> tsx src/aptStationCli.ts -- --kapt A44174612
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15681501.json
-사당우성(4-3)아파트 (주소로 좌표) → 총신대입구역 직선 663m · 노선 4
-   다음: 남성역 686m
-   다음: 이수역 723m
-   다음: 사당역 1446m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44174612.json
+와이시티 (Y CITY) (이름로 좌표) → 백석역 직선 382m · 노선 3
+   다음: 곡산역 919m
+   다음: 마두역 1710m
+   다음: 백마역 1739m
 
-── A15681503
+── A44174613
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15681503
+> tsx src/aptStationCli.ts -- --kapt A44174613
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15681503.json
-사당극동 (주소로 좌표) → 총신대입구역 직선 663m · 노선 4
-   다음: 남성역 686m
-   다음: 이수역 723m
-   다음: 사당역 1446m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10024365
+── A44174704
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024365
+> tsx src/aptStationCli.ts -- --kapt A44174704
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024365.json
-상도역롯데캐슬파크엘 (주소로 좌표) → 상도역 직선 261m · 노선 7
-   다음: 숭실대입구역 796m
-   다음: 장승배기역 804m
-   다음: 노들역 1441m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10025768
+── A44174906
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025768
+> tsx src/aptStationCli.ts -- --kapt A44174906
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025768.json
-이편한세상 상도노빌리티 (주소로 좌표) → 상도역 직선 273m · 노선 7
-   다음: 장승배기역 773m
-   다음: 노들역 939m
-   다음: 노량진역 1090m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10027424
+── A44175005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027424
+> tsx src/aptStationCli.ts -- --kapt A44175005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027424.json
-상도파크자이 아파트 (주소로 좌표) → 장승배기역 직선 210m · 노선 7
-   다음: 노량진역 969m
-   다음: 신대방삼거리역 990m
-   다음: 상도역 1024m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10027633
+── A10023135
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027633
+> tsx src/aptStationCli.ts -- --kapt A10023135
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027633.json
-상도2차 두산위브트레지움 아파트 (주소로 좌표) → 장승배기역 직선 346m · 노선 7
-   다음: 상도역 467m
-   다음: 노량진역 1090m
-   다음: 숭실대입구역 1273m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603002
+── A10023200
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603002
+> tsx src/aptStationCli.ts -- --kapt A10023200
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603002.json
-브라운스톤상도 (주소로 좌표) → 장승배기역 직선 437m · 노선 7
-   다음: 상도역 501m
-   다음: 노량진역 880m
-   다음: 노들역 1104m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603003
+── A10023223
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603003
+> tsx src/aptStationCli.ts -- --kapt A10023223
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603003.json
-상도건영제2 관리사무소 (주소로 좌표) → 상도역 직선 504m · 노선 7
-   다음: 노들역 677m
-   다음: 장승배기역 979m
-   다음: 노량진역 1021m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603004
+── A44175105
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603004
+> tsx src/aptStationCli.ts -- --kapt A44175105
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603004.json
-상도sh-ville (주소로 좌표) → 상도역 직선 575m · 노선 7
-   다음: 숭실대입구역 648m
-   다음: 흑석역 1121m
-   다음: 노들역 1175m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603008
+── A44175203
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603008
+> tsx src/aptStationCli.ts -- --kapt A44175203
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603008.json
-힐스테이트상도프레스티지 (주소로 좌표) → 숭실대입구역 직선 396m · 노선 7
-   다음: 상도역 692m
-   다음: 장승배기역 1273m
-   다음: 봉천역 1713m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603203
+── A44176102
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603203
+> tsx src/aptStationCli.ts -- --kapt A44176102
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603203.json
-아이파크상도동 (주소로 좌표) → 상도역 직선 517m · 노선 7
-   다음: 장승배기역 561m
-   다음: 숭실대입구역 1083m
-   다음: 신대방삼거리역 1286m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603204
+── A44176104
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603204
+> tsx src/aptStationCli.ts -- --kapt A44176104
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603204.json
-상도래미안1차 (주소로 좌표) → 장승배기역 직선 449m · 노선 7
-   다음: 신대방삼거리역 757m
-   다음: 서울지방병무청역 1006m
-   다음: 노량진역 1151m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15603502
+── A44176201
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15603502
+> tsx src/aptStationCli.ts -- --kapt A44176201
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15603502.json
-래미안상도2차 (주소로 좌표) → 숭실대입구역 직선 454m · 노선 7
-   다음: 상도역 1060m
-   다음: 흑석역 1315m
-   다음: 노들역 1685m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15678102
+── A10020957
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15678102
+> tsx src/aptStationCli.ts -- --kapt A10020957
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15678102.json
-상도삼호 (주소로 좌표) → 숭실대입구역 직선 457m · 노선 7
-   다음: 상도역 1335m
-   다음: 서울대입구역 1421m
-   다음: 남성역 1536m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020957.json
+힐스테이트수원파크포레 (주소로 좌표) → 화서역 직선 1296m · 노선 1
+   다음: 수원역 1907m
 
-── A15683402
+── A44175302
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15683402
+> tsx src/aptStationCli.ts -- --kapt A44175302
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15683402.json
-상도동중앙하이츠빌아파트 (주소로 좌표) → 상도역 직선 451m · 노선 7
-   다음: 숭실대입구역 458m
-   다음: 장승배기역 1144m
-   다음: 노들역 1538m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175302.json
+화서성일 (주소로 좌표) → 화서역 직선 993m · 노선 1
 
-── A15683901
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15683901
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15683901.json
-상도쌍용 (주소로 좌표) → 신대방삼거리역 직선 375m · 노선 7
-   다음: 장승배기역 742m
-   다음: 서울지방병무청역 946m
-   다음: 보라매역 1006m
+── A44175303
 
-── A10020786
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10020786
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10020786.json
-골드타워신대방청년주택 (주소로 좌표) → 신대방삼거리역 직선 121m · 노선 7
-   다음: 보라매역 649m
-   다음: 보라매병원역 740m
-   다음: 보라매공원역 927m
+> tsx src/aptStationCli.ts -- --kapt A44175303
 
-── A15183001
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175303.json
+화서동남 (주소로 좌표) → 화서역 직선 904m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15183001
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15183001.json
-해태보라매타워 (주소로 좌표) → 보라매병원역 직선 220m · 노선 신림
-   다음: 당곡역 269m
-   다음: 보라매공원역 750m
-   다음: 신림역 826m
 
-── A15601003
+── A10027921
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15601003
+> tsx src/aptStationCli.ts -- --kapt A10027921
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15601003.json
-보라매e편한세상 (주소로 좌표) → 신대방삼거리역 직선 486m · 노선 7
-   다음: 보라매병원역 511m
-   다음: 당곡역 577m
-   다음: 보라매역 859m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027921.json
+수원역센트럴타운아파트 (주소로 좌표) → 수원역 직선 660m · 노선 1·수인분당
+   다음: 매교역 877m
 
-── A15601103
+── A10027961
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15601103
+> tsx src/aptStationCli.ts -- --kapt A10027961
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15601103.json
-신대방경남아너스빌 (주소로 좌표) → 신대방역 직선 479m · 노선 2
-   다음: 구로디지털단지역 785m
-   다음: 보라매공원역 1072m
-   다음: 대림역 1114m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027961.json
+수원역해모로아파트 (주소로 좌표) → 매교역 직선 576m · 노선 수인분당
+   다음: 수원역 841m
+   다음: 수원시청역 1917m
 
-── A15601104
+── A44174403
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15601104
+> tsx src/aptStationCli.ts -- --kapt A44174403
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15601104.json
-보라매롯데낙천대 (주소로 좌표) → 보라매공원역 직선 419m · 노선 신림
-   다음: 신풍역 719m
-   다음: 신대방역 749m
-   다음: 보라매역 872m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44174403.json
+매교역성원상떼빌 (주소로 좌표) → 매교역 직선 222m · 노선 수인분당
+   다음: 수원시청역 1357m
+   다음: 수원역 1403m
 
-── A15601105
+── A44175402
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15601105
+> tsx src/aptStationCli.ts -- --kapt A44175402
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15601105.json
-신대방현대 (주소로 좌표) → 보라매공원역 직선 562m · 노선 신림
-   다음: 신풍역 624m
-   다음: 신대방역 801m
-   다음: 보라매역 964m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175402.json
+세류미영 (주소로 좌표) → 세류역 직선 494m · 노선 1
+   다음: 매교역 1910m
 
-── A15670001
+── A44175502
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15670001
+> tsx src/aptStationCli.ts -- --kapt A44175502
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15670001.json
-동작상떼빌주상복합 (주소로 좌표) → 구로디지털단지역 직선 537m · 노선 2
-   다음: 신대방역 589m
-   다음: 대림역 1072m
-   다음: 보라매공원역 1330m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175502.json
+세류삼익 (주소로 좌표) → 매교역 직선 491m · 노선 수인분당
+   다음: 수원시청역 1198m
+   다음: 수원역 1614m
+   다음: 세류역 1951m
 
-── A15685503
+── A10023582
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15685503
+> tsx src/aptStationCli.ts -- --kapt A10023582
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15685503.json
-보라매파크빌 (주소로 좌표) → 보라매공원역 직선 257m · 노선 신림
-   다음: 보라매병원역 726m
-   다음: 보라매역 758m
-   다음: 신대방역 771m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023582.json
+쌍용더플래티넘 오목천역 (이름로 좌표) → 오목천역 직선 115m · 노선 수인분당
+   다음: 고색역 1535m
 
-── A10025867
+── A10027422
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025867
+> tsx src/aptStationCli.ts -- --kapt A10027422
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025867.json
-흑석롯데캐슬에듀포레 (주소로 좌표) → 흑석역 직선 633m · 노선 9
-   다음: 숭실대입구역 1037m
-   다음: 상도역 1050m
-   다음: 노들역 1092m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027422.json
+오목천역 서희스타힐스아파트 (주소로 좌표) → 오목천역 직선 488m · 노선 수인분당
+   다음: 고색역 1574m
 
-── A15607001
+── A44135003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15607001
+> tsx src/aptStationCli.ts -- --kapt A44135003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15607001.json
-흑석동양 (주소로 좌표) → 숭실대입구역 직선 635m · 노선 7
-   다음: 상도역 979m
-   다음: 흑석역 1057m
-   다음: 노들역 1439m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44135003.json
+오목천남광하우스토리 (주소로 좌표) → 오목천역 직선 298m · 노선 수인분당
+   다음: 고색역 1385m
 
-── A15679104
+── A44135004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15679104
+> tsx src/aptStationCli.ts -- --kapt A44135004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15679104.json
-흑석청호 (주소로 좌표) → 흑석역 직선 871m · 노선 9
-   다음: 숭실대입구역 1004m
-   다음: 동작역 1339m
-   다음: 상도역 1352m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44135004.json
+오목천영조아름다운나날 (주소로 좌표) → 오목천역 직선 451m · 노선 수인분당
+   다음: 고색역 1366m
 
-── A15679105
+── A44175602
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15679105
+> tsx src/aptStationCli.ts -- --kapt A44175602
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15679105.json
-명수대현대아파트 (주소로 좌표) → 흑석역 직선 345m · 노선 9
-   다음: 동작역 1122m
-   다음: 노들역 1341m
-   다음: 이촌역 1718m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175602.json
+오목천청구1차 (주소로 좌표) → 오목천역 직선 457m · 노선 수인분당
+   다음: 고색역 1528m
 
-── A15679107
+── A44175707
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15679107
+> tsx src/aptStationCli.ts -- --kapt A44175707
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15679107.json
-흑석한강센트레빌 (주소로 좌표) → 흑석역 직선 414m · 노선 9
-   다음: 동작역 1170m
-   다음: 노들역 1327m
-   다음: 숭실대입구역 1472m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44175707.json
+오목천청구2차 (주소로 좌표) → 오목천역 직선 192m · 노선 수인분당
+   다음: 고색역 1809m
 
-── A15679108
+── A44176505
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15679108
+> tsx src/aptStationCli.ts -- --kapt A44176505
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15679108.json
-흑석한강푸르지오 (주소로 좌표) → 흑석역 직선 680m · 노선 9
-   다음: 동작역 1104m
-   다음: 숭실대입구역 1312m
-   다음: 노들역 1520m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44176505.json
+오목천대우푸르지오1단지 (주소로 좌표) → 오목천역 직선 417m · 노선 수인분당
+   다음: 고색역 1258m
 
-── A15679109
+── A44176506
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15679109
+> tsx src/aptStationCli.ts -- --kapt A44176506
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15679109.json
-흑석한강센트레빌2차 (주소로 좌표) → 숭실대입구역 직선 795m · 노선 7
-   다음: 흑석역 875m
-   다음: 상도역 949m
-   다음: 노들역 1253m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44176506.json
+오목천대우푸르지오2단지 (주소로 좌표) → 오목천역 직선 375m · 노선 수인분당
+   다음: 고색역 1275m
 
-── A15685702
+── A44176609
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15685702
+> tsx src/aptStationCli.ts -- --kapt A44176609
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15685702.json
-흑석한강현대 (주소로 좌표) → 흑석역 직선 603m · 노선 9
-   다음: 동작역 867m
-   다음: 노들역 1599m
-   다음: 구반포역 1685m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44176609.json
+오목천상송마을주공 (주소로 좌표) → 오목천역 직선 216m · 노선 수인분당
+   다음: 고색역 1761m
 
-── A10024894
+── A44147001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024894
+> tsx src/aptStationCli.ts -- --kapt A44147001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024894.json
-이편한세상서울대입구2차(5단지) (주소로 좌표) → 봉천역 직선 453m · 노선 2
-   다음: 서원역 764m
-   다음: 서울대벤처타운역 988m
-   다음: 서울대입구역 1021m
-
-── A10025092
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025092
+/home/runner/work/claude/claude/data/datasets/apt-station/A44147001.json
+서수원자이 (주소로 좌표) → 성균관대역 직선 1092m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025092.json
-e편한세상서울대입구아파트 (이름로 좌표) → 봉천역 직선 573m · 노선 2
-   다음: 서원역 909m
-   다음: 서울대입구역 929m
-   다음: 관악산역 944m
 
-── A15105004
+── A44147002
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15105004
+> tsx src/aptStationCli.ts -- --kapt A44147002
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15105004.json
-보라매삼성 (주소로 좌표) → 보라매병원역 직선 428m · 노선 신림
-   다음: 당곡역 434m
-   다음: 신대방삼거리역 627m
-   다음: 보라매공원역 899m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44147002.json
+서수원레이크푸르지오2단지 (주소로 좌표) → 성균관대역 직선 1620m · 노선 1
 
-── A15105008
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15105008
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15105008.json
-관악파크푸르지오 (주소로 좌표) → 낙성대역 직선 660m · 노선 2
-   다음: 서울대입구역 776m
-   다음: 남성역 879m
-   다음: 숭실대입구역 1649m
+── A44147003
 
-── A15105301
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15105301
+> tsx src/aptStationCli.ts -- --kapt A44147003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44147003.json
+서수원레이크푸르지오1단지 (주소로 좌표) → 성균관대역 직선 1595m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15105301.json
-관악푸르지오제2단지 (주소로 좌표) → 숭실대입구역 직선 937m · 노선 7
-   다음: 남성역 1089m
-   다음: 서울대입구역 1153m
-   다음: 낙성대역 1433m
 
-── A15105503
+── A44175902
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15105503
+> tsx src/aptStationCli.ts -- --kapt A44175902
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15105503.json
-관악드림타운제2 (주소로 좌표) → 숭실대입구역 직선 708m · 노선 7
-   다음: 봉천역 1168m
-   다음: 서울대입구역 1219m
-   다음: 상도역 1245m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15105602
+── A44176001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15105602
+> tsx src/aptStationCli.ts -- --kapt A44176001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15105602.json
-봉천우성제2 (주소로 좌표) → 서울대입구역 직선 826m · 노선 2
-   다음: 낙성대역 837m
-   다음: 남성역 859m
-   다음: 숭실대입구역 1481m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44176001.json
+평동동남 (주소로 좌표) → 수원역 직선 370m · 노선 1·수인분당
+   다음: 매교역 1413m
 
-── A15106103
+── A10025347
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15106103
+> tsx src/aptStationCli.ts -- --kapt A10025347
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15106103.json
-봉천은천2단지 (주소로 좌표) → 낙성대역 직선 799m · 노선 2
-   다음: 서울대입구역 1638m
-   다음: 사당역 1672m
-   다음: 관악산역 1724m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10025347.json
+호매실금호 어울림 에듀포레 (주소로 좌표) → 오목천역 직선 1931m · 노선 수인분당
 
-── A15178203
 
+── A10025769
+
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15178203
+> tsx src/aptStationCli.ts -- --kapt A10025769
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10025769.json
+힐스테이트호매실 (주소로 좌표) → 오목천역 직선 1936m · 노선 수인분당
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15178203.json
-봉천두산3단지 (주소로 좌표) → 봉천역 직선 480m · 노선 2
-   다음: 서울대입구역 762m
-   다음: 서원역 1367m
-   다음: 숭실대입구역 1403m
 
-── A15178204
+── A10026483
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15178204
+> tsx src/aptStationCli.ts -- --kapt A10026483
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15178204.json
-관악벽산블루밍임대 (주소로 좌표) → 봉천역 직선 1039m · 노선 2
-   다음: 숭실대입구역 1087m
-   다음: 상도역 1311m
-   다음: 당곡역 1350m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15184101
+── A10027150
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15184101
+> tsx src/aptStationCli.ts -- --kapt A10027150
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15184101.json
-서울대입구아이원 (1560-61) (주소로 좌표) → 봉천역 직선 547m · 노선 2
-   다음: 서울대입구역 755m
-   다음: 관악산역 1025m
-   다음: 서원역 1054m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027150.json
+호매실 엔루체 (주소로 좌표) → 오목천역 직선 1596m · 노선 수인분당
+   다음: 고색역 1932m
 
-── A15192201
+── A10027696
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15192201
+> tsx src/aptStationCli.ts -- --kapt A10027696
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15192201.json
-관악동부센트레빌 (주소로 좌표) → 서울대입구역 직선 674m · 노선 2
-   다음: 봉천역 976m
-   다음: 숭실대입구역 1037m
-   다음: 낙성대역 1577m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027696.json
+수원호매실능실마을22단지 (주소로 좌표) → 오목천역 직선 1688m · 노선 수인분당
 
-── A15192202
 
+── A44170803
+
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15192202
+> tsx src/aptStationCli.ts -- --kapt A44170803
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15192202.json
-봉천동아제2 (주소로 좌표) → 서울대입구역 직선 795m · 노선 2
-   다음: 숭실대입구역 961m
-   다음: 남성역 1347m
-   다음: 낙성대역 1363m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10021418
+── A44170806
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10021418
+> tsx src/aptStationCli.ts -- --kapt A44170806
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10021418.json
-센터스퀘어 서울대점 (주소로 좌표) → 서울대벤처타운역 직선 440m · 노선 신림
-   다음: 관악산역 604m
-   다음: 서원역 1004m
-   다음: 봉천역 1387m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15101101
+── A44174610
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101101
+> tsx src/aptStationCli.ts -- --kapt A44174610
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101101.json
-신림동부 (주소로 좌표) → 신림역 직선 417m · 노선 2·신림
-   다음: 서원역 426m
-   다음: 서울대벤처타운역 1034m
-   다음: 당곡역 1086m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A15101503
+── A10024465
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101503
+> tsx src/aptStationCli.ts -- --kapt A10024465
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101503.json
-신림2차푸르지오 (주소로 좌표) → 서울대벤처타운역 직선 1716m · 노선 신림
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024465.json
+수원고등LH2단지 (이름로 좌표) → 수원역 직선 710m · 노선 수인분당·1
+   다음: 화서역 1487m
+   다음: 매교역 1754m
 
+── A10023717
 
-── A15101507
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101507
+> tsx src/aptStationCli.ts -- --kapt A10023717
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101507.json
-신림주공1단지 (주소로 좌표) → 서울대벤처타운역 직선 873m · 노선 신림
-   다음: 서원역 1449m
-   다음: 관악산역 1579m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023717.json
+매교역푸르지오SK뷰아파트 (이름로 좌표) → 매교역 직선 487m · 노선 수인분당
+   다음: 수원시청역 1099m
+   다음: 수원역 1819m
 
-── A15101702
+── A44219003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101702
+> tsx src/aptStationCli.ts -- --kapt A44219003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101702.json
-관악산휴먼시아3단지 (주소로 좌표) → 서울대벤처타운역 직선 1861m · 노선 신림
+/home/runner/work/claude/claude/data/datasets/apt-station/A44219003.json
+우만풍림 (주소로 좌표) → 광교중앙역 직선 1826m · 노선 신분당
 
 
-── A15101802
+── A44219004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101802
+> tsx src/aptStationCli.ts -- --kapt A44219004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101802.json
-신림신도브래뉴 (주소로 좌표) → 신대방역 직선 474m · 노선 2
-   다음: 구로디지털단지역 896m
-   다음: 보라매공원역 1431m
-   다음: 보라매병원역 1485m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44219004.json
+수원우만3 (주소로 좌표) → 광교역 직선 1382m · 노선 신분당
+   다음: 광교중앙역 1548m
 
-── A15101903
+── A44275001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15101903
+> tsx src/aptStationCli.ts -- --kapt A44275001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15101903.json
-건영3차아파트 (주소로 좌표) → 관악산역 직선 333m · 노선 신림
-   다음: 서울대벤처타운역 953m
-   다음: 서원역 1517m
-   다음: 봉천역 1736m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44275001.json
+우만주공4단지 (주소로 좌표) → 광교역 직선 1702m · 노선 신분당
+   다음: 광교중앙역 1895m
 
-── A15102203
+── A44275102
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15102203
+> tsx src/aptStationCli.ts -- --kapt A44275102
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15102203.json
-신림쌍용 (주소로 좌표) → 구로디지털단지역 직선 1716m · 노선 2
-   다음: 신대방역 1727m
-   다음: 서울대벤처타운역 1963m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44275102.json
+우만선경 (주소로 좌표) → 광교중앙역 직선 1677m · 노선 신분당
+   다음: 수원시청역 1812m
 
-── A15176701
+── A44275305
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15176701
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15176701.json
-관악국제산장 (주소로 좌표) → 서울대벤처타운역 직선 1353m · 노선 신림
-   다음: 관악산역 1783m
-   다음: 서원역 1987m
+> tsx src/aptStationCli.ts -- --kapt A44275305
 
-── A15179403
+/home/runner/work/claude/claude/data/datasets/apt-station/A44275305.json
+우만주공2단지 (주소로 좌표) → 광교중앙역 직선 1387m · 노선 신분당
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15179403
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15179403.json
-신림주공2단지 (주소로 좌표) → 서울대벤처타운역 직선 1100m · 노선 신림
-   다음: 서원역 1679m
-   다음: 관악산역 1735m
 
-── A15179701
+── A44281603
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15179701
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15179701.json
-임광관악파크 (주소로 좌표) → 서울대벤처타운역 직선 1333m · 노선 신림
-   다음: 서원역 1551m
-   다음: 신림역 1861m
-
-── A15185704
+> tsx src/aptStationCli.ts -- --kapt A44281603
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15185704
+/home/runner/work/claude/claude/data/datasets/apt-station/A44281603.json
+우만현대 (주소로 좌표) → 광교중앙역 직선 1466m · 노선 신분당
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15185704.json
-신림건영1차 (주소로 좌표) → 신대방역 직선 1262m · 노선 2
-   다음: 구로디지털단지역 1380m
-   다음: 신림역 1776m
-   다음: 서원역 1851m
 
-── A15186002
+── A44281604
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15186002
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15186002.json
-대학동현대(구신림9동) (주소로 좌표) → 관악산역 직선 900m · 노선 신림
-   다음: 서울대벤처타운역 947m
-   다음: 서원역 1635m
+> tsx src/aptStationCli.ts -- --kapt A44281604
 
-── A15188101
+/home/runner/work/claude/claude/data/datasets/apt-station/A44281604.json
+우만주공1단지 (주소로 좌표) → 광교중앙역 직선 1387m · 노선 신분당
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15188101
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A15188101.json
-신림건영2차 (주소로 좌표) → 서울대벤처타운역 직선 1512m · 노선 신림
-   다음: 서원역 1650m
-   다음: 신림역 1871m
-   다음: 신대방역 1889m
+── A44276209
 
-── A10022556
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10022556
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10022556.json
-래미안 원펜타스 (주소로 좌표) → 신반포역 직선 236m · 노선 9
-   다음: 구반포역 603m
-   다음: 고속터미널역 974m
-   다음: 동작역 1169m
+> tsx src/aptStationCli.ts -- --kapt A44276209
 
-── A10024254
+/home/runner/work/claude/claude/data/datasets/apt-station/A44276209.json
+인계선경3차 (주소로 좌표) → 수원시청역 직선 1551m · 노선 수인분당
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024254
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024254.json
-디에이치반포라클라스 (주소로 좌표) → 사평역 직선 408m · 노선 9
-   다음: 교대역 754m
-   다음: 고속터미널역 848m
-   다음: 반포역 855m
 
-── A10026015
+── A44277301
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026015
+> tsx src/aptStationCli.ts -- --kapt A44277301
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026015.json
-반포써밋 (주소로 좌표) → 사평역 직선 365m · 노선 9
-   다음: 신논현역 642m
-   다음: 반포역 908m
-   다음: 교대역 932m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44277301.json
+인계파밀리에 (주소로 좌표) → 매교역 직선 820m · 노선 수인분당
+   다음: 수원시청역 1196m
 
-── A10026051
+── A44282607
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026051
+> tsx src/aptStationCli.ts -- --kapt A44282607
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026051.json
-반포래미안아이파크 (주소로 좌표) → 사평역 직선 348m · 노선 9
-   다음: 반포역 751m
-   다음: 고속터미널역 758m
-   다음: 교대역 852m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44282607.json
+인계선경1차 (주소로 좌표) → 수원시청역 직선 1653m · 노선 수인분당
+   다음: 광교중앙역 1918m
 
-── A13770105
+── A44282808
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13770105
+> tsx src/aptStationCli.ts -- --kapt A44282808
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13770105.json
-반포미도2차 (주소로 좌표) → 고속터미널역 직선 256m · 노선 7·3·9
-   다음: 사평역 724m
-   다음: 반포역 755m
-   다음: 신반포역 1019m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44282808.json
+인계삼성 (주소로 좌표) → 수원시청역 직선 1142m · 노선 수인분당
+   다음: 매교역 1933m
 
-── A13776510
+── A44215213
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13776510
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13776510.json
-반포힐스테이트 (주소로 좌표) → 신반포역 직선 265m · 노선 9
-   다음: 고속터미널역 763m
-   다음: 구반포역 828m
-   다음: 서초역 1411m
-
-── A13780403
+> tsx src/aptStationCli.ts -- --kapt A44215213
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13780403
+/home/runner/work/claude/claude/data/datasets/apt-station/A44215213.json
+화서위브하늘채 (주소로 좌표) → 화서역 직선 1098m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13780403.json
-반포한신서래 (주소로 좌표) → 고속터미널역 직선 599m · 노선 7·3·9
-   다음: 신반포역 647m
-   다음: 서초역 1003m
-   다음: 구반포역 1214m
 
-── A10024171
+── A44271805
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024171
+> tsx src/aptStationCli.ts -- --kapt A44271805
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024171.json
-방배그랑자이아파트 (이름로 좌표) → 방배역 직선 577m · 노선 2
-   다음: 내방역 1346m
-   다음: 사당역 1603m
-   다음: 남태령역 1662m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44271805.json
+화서꽃뫼버들마을금강kcc (주소로 좌표) → 화서역 직선 780m · 노선 1
+   다음: 성균관대역 1689m
 
-── A10025927
+── A44271806
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025927
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025927.json
-방배아트자이 (주소로 좌표) → 방배역 직선 477m · 노선 2
-   다음: 내방역 1177m
-   다음: 남부터미널역 1350m
-   다음: 서초역 1413m
+> tsx src/aptStationCli.ts -- --kapt A44271806
 
-── A13706302
+/home/runner/work/claude/claude/data/datasets/apt-station/A44271806.json
+신동아아파트 (주소로 좌표) → 화서역 직선 429m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13706302
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13706302.json
-방배래미안타워 (주소로 좌표) → 사당역 직선 805m · 노선 2·4
-   다음: 방배역 947m
-   다음: 남태령역 1204m
-   다음: 이수역 1377m
+── A44271810
 
-── A13706303
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13706303
+> tsx src/aptStationCli.ts -- --kapt A44271810
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13706303.json
-방배대우효령 (주소로 좌표) → 방배역 직선 385m · 노선 2
-   다음: 내방역 899m
-   다음: 사당역 1101m
-   다음: 이수역 1254m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44271810.json
+꽃뫼버들마을 코오롱아파트 (주소로 좌표) → 화서역 직선 665m · 노선 1
+   다음: 성균관대역 1999m
 
-── A13771001
+── A44271812
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13771001
+> tsx src/aptStationCli.ts -- --kapt A44271812
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13771001.json
-방배롯데캐슬아르떼 (주소로 좌표) → 이수역 직선 291m · 노선 7
-   다음: 총신대입구역 385m
-   다음: 사당역 726m
-   다음: 내방역 922m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44271812.json
+화서꽃뫼버들마을엘지 (주소로 좌표) → 화서역 직선 926m · 노선 1
+   다음: 성균관대역 1596m
 
-── A13771601
+── A44271814
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13771601
+> tsx src/aptStationCli.ts -- --kapt A44271814
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13771601.json
-방배서리풀e편한세상 (주소로 좌표) → 방배역 직선 280m · 노선 2
-   다음: 내방역 589m
-   다음: 서초역 1208m
-   다음: 총신대입구역 1460m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44271814.json
+화서꽃뫼버들마을진흥 (주소로 좌표) → 화서역 직선 743m · 노선 1
+   다음: 성균관대역 1706m
 
-── A13782602
+── A44278207
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13782602
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13782602.json
-방배신삼호 (주소로 좌표) → 구반포역 직선 517m · 노선 9
-   다음: 신반포역 902m
-   다음: 동작역 1055m
-   다음: 내방역 1106m
+> tsx src/aptStationCli.ts -- --kapt A44278207
 
-── A13782803
+/home/runner/work/claude/claude/data/datasets/apt-station/A44278207.json
+화서주공5단지 (주소로 좌표) → 화서역 직선 244m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13782803
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13782803.json
-롯데캐슬헤론 (주소로 좌표) → 구반포역 직선 571m · 노선 9
-   다음: 동작역 757m
-   다음: 총신대입구역 1140m
-   다음: 신반포역 1270m
 
-── A13782804
+── A44278211
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13782804
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13782804.json
-삼호 (주소로 좌표) → 구반포역 직선 546m · 노선 9
-   다음: 동작역 954m
-   다음: 신반포역 1089m
-   다음: 내방역 1124m
-
-── A13783802
+> tsx src/aptStationCli.ts -- --kapt A44278211
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13783802
+/home/runner/work/claude/claude/data/datasets/apt-station/A44278211.json
+화서3단지주공아파트 (주소로 좌표) → 화서역 직선 320m · 노선 1
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13783802.json
-방배디오빌 (주소로 좌표) → 총신대입구역 직선 195m · 노선 4
-   다음: 이수역 238m
-   다음: 내방역 850m
-   다음: 사당역 963m
 
-── A13785001
+── A44285708
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785001
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785001.json
-방배임광3차 (주소로 좌표) → 방배역 직선 765m · 노선 2
-   다음: 남부터미널역 1506m
-   다음: 내방역 1524m
-   다음: 서초역 1765m
+> tsx src/aptStationCli.ts -- --kapt A44285708
 
-── A13785005
+/home/runner/work/claude/claude/data/datasets/apt-station/A44285708.json
+화서성원상떼빌 (주소로 좌표) → 화서역 직선 1322m · 노선 1
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785005.json
-방배임광1,2차 (주소로 좌표) → 방배역 직선 668m · 노선 2
-   다음: 내방역 1426m
-   다음: 남부터미널역 1497m
-   다음: 서초역 1700m
+── A44286501
 
-── A13785008
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785008
+> tsx src/aptStationCli.ts -- --kapt A44286501
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785008.json
-래미안방배아트힐 (주소로 좌표) → 방배역 직선 789m · 노선 2
-   다음: 남부터미널역 1287m
-   다음: 내방역 1504m
-   다음: 서초역 1589m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44286501.json
+화서영광아파트 (주소로 좌표) → 화서역 직선 634m · 노선 1
+   다음: 수원역 1559m
 
-── A13785201
+── A44287009
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785201
+> tsx src/aptStationCli.ts -- --kapt A44287009
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785201.json
-방배2차현대홈타운 (주소로 좌표) → 총신대입구역 직선 404m · 노선 4
-   다음: 이수역 577m
-   다음: 내방역 902m
-   다음: 구반포역 1288m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44287009.json
+화서한진현대 (주소로 좌표) → 화서역 직선 456m · 노선 1
+   다음: 수원역 1770m
 
-── A13785203
+── A10023427
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785203
+> tsx src/aptStationCli.ts -- --kapt A10023427
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785203.json
-방배1차현대 (주소로 좌표) → 총신대입구역 직선 235m · 노선 4
-   다음: 이수역 400m
-   다음: 내방역 861m
-   다음: 남성역 1218m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023427.json
+영통롯데캐슬엘클래스1단지 (주소로 좌표) → 매탄권선역 직선 1064m · 노선 수인분당
+   다음: 망포역 1529m
 
-── A13785301
+── A10023429
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785301
+> tsx src/aptStationCli.ts -- --kapt A10023429
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785301.json
-방배래미안 (주소로 좌표) → 사당역 직선 480m · 노선 2·4
-   다음: 남태령역 1040m
-   다음: 이수역 1412m
-   다음: 방배역 1542m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023429.json
+영통롯데캐슬엘클래스2단지 (주소로 좌표) → 매탄권선역 직선 1387m · 노선 수인분당
+   다음: 망포역 1733m
 
-── A13785302
+── A10023611
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785302
+> tsx src/aptStationCli.ts -- --kapt A10023611
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785302.json
-방배우성 (주소로 좌표) → 사당역 직선 249m · 노선 2·4
-   다음: 이수역 1205m
-   다음: 남태령역 1272m
-   다음: 총신대입구역 1370m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023611.json
+영통아이파크캐슬3단지아파트 (주소로 좌표) → 매탄권선역 직선 1357m · 노선 수인분당
+   다음: 망포역 1535m
 
-── A10024574
+── A10023632
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024574
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024574.json
-서초센트럴아이파크 (주소로 좌표) → 남부터미널역 직선 456m · 노선 3
-   다음: 서초역 640m
-   다음: 교대역 671m
-   다음: 방배역 1381m
+> tsx src/aptStationCli.ts -- --kapt A10023632
 
-── A10026941
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023632.json
+영통자이아파트 (주소로 좌표) → 망포역 직선 1280m · 노선 수인분당
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026941
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026941.json
-서초푸르지오써밋 (이름로 좌표) → 신논현역 직선 453m · 노선 신분당·9
-   다음: 사평역 598m
-   다음: 강남역 719m
-   다음: 교대역 987m
 
-── A10027221
+── A10027247
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027221
+> tsx src/aptStationCli.ts -- --kapt A10027247
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027221.json
-래미안 서초에스티지 (주소로 좌표) → 강남역 직선 514m · 노선 신분당·2
-   다음: 교대역 960m
-   다음: 남부터미널역 1158m
-   다음: 신논현역 1199m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027247.json
+e편한세상영통2차 (주소로 좌표) → 망포역 직선 872m · 노선 수인분당
+   다음: 영통역 1401m
 
-── A13707009
+── A10027563
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13707009
+> tsx src/aptStationCli.ts -- --kapt A10027563
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13707009.json
-래미안 서초스위트 아파트 (주소로 좌표) → 사평역 직선 414m · 노선 9
-   다음: 신논현역 491m
-   다음: 논현역 885m
-   다음: 강남역 904m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027563.json
+영통 SK VIEW 아파트 (이름로 좌표) → 망포역 직선 502m · 노선 수인분당
+   다음: 영통역 1247m
 
-── A13707010
+── A44340012
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13707010
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13707010.json
-래미안서초유니빌 (주소로 좌표) → 남부터미널역 직선 87m · 노선 3
-   다음: 교대역 934m
-   다음: 서초역 1143m
-   다음: 양재역 1520m
-
-── A13707016
+> tsx src/aptStationCli.ts -- --kapt A44340012
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13707016
+/home/runner/work/claude/claude/data/datasets/apt-station/A44340012.json
+엘지동수원자이 (주소로 좌표) → 망포역 직선 1004m · 노선 수인분당
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13707016.json
-서초교대e편한세상 (주소로 좌표) → 교대역 직선 350m · 노선 2·3
-   다음: 사평역 872m
-   다음: 서초역 949m
-   다음: 강남역 1014m
 
-── A13770609
+── A44370702
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13770609
+> tsx src/aptStationCli.ts -- --kapt A44370702
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13770609.json
-현대슈퍼빌 (주소로 좌표) → 남부터미널역 직선 232m · 노선 3
-   다음: 교대역 1087m
-   다음: 서초역 1224m
-   다음: 양재역 1604m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44370702.json
+그대가프리미어 (주소로 좌표) → 망포역 직선 284m · 노선 수인분당
+   다음: 매탄권선역 1517m
+   다음: 영통역 1686m
 
-── A13770611
+── A44370703
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13770611
+> tsx src/aptStationCli.ts -- --kapt A44370703
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13770611.json
-서초이오빌 (주소로 좌표) → 남부터미널역 직선 324m · 노선 3
-   다음: 교대역 693m
-   다음: 서초역 751m
-   다음: 방배역 1472m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44370703.json
+센트럴하이츠 (주소로 좌표) → 망포역 직선 380m · 노선 수인분당
+   다음: 영통역 1456m
+   다음: 매탄권선역 1972m
 
-── A13775102
+── A44370704
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13775102
+> tsx src/aptStationCli.ts -- --kapt A44370704
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13775102.json
-서초삼성쉐르빌2 (주소로 좌표) → 강남역 직선 313m · 노선 신분당·2
-   다음: 역삼역 1064m
-   다음: 신논현역 1103m
-   다음: 양재역 1180m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44370704.json
+한양수자인에듀파크 (주소로 좌표) → 망포역 직선 566m · 노선 수인분당
+   다음: 영통역 1738m
+   다음: 매탄권선역 1977m
 
-── A13785604
+── A44374510
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785604
+> tsx src/aptStationCli.ts -- --kapt A44374510
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785604.json
-서초진흥 (주소로 좌표) → 강남역 직선 483m · 노선 2·신분당
-   다음: 신논현역 725m
-   다음: 교대역 821m
-   다음: 사평역 1002m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44374510.json
+영통뜨란채 (주소로 좌표) → 망포역 직선 812m · 노선 수인분당
+   다음: 영통역 1136m
 
-── A13785607
+── A44374606
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785607
+> tsx src/aptStationCli.ts -- --kapt A44374606
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785607.json
-롯데캐슬클래식 (주소로 좌표) → 신논현역 직선 505m · 노선 신분당·9
-   다음: 강남역 618m
-   다음: 사평역 719m
-   다음: 교대역 921m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44374606.json
+벽산e빌리지 아파트 (주소로 좌표) → 망포역 직선 1323m · 노선 수인분당
+   다음: 매탄권선역 1807m
 
-── A13785705
+── A44376808
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13785705
+> tsx src/aptStationCli.ts -- --kapt A44376808
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13785705.json
-서초우성5차아파트 (주소로 좌표) → 강남역 직선 252m · 노선 신분당·2
-   다음: 신논현역 985m
-   다음: 역삼역 1081m
-   다음: 교대역 1091m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376808.json
+망포역마을쌍용1차아파트 (주소로 좌표) → 망포역 직선 550m · 노선 수인분당
+   다음: 매탄권선역 1457m
+   다음: 영통역 1951m
 
-── A13786606
+── A44376911
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13786606
+> tsx src/aptStationCli.ts -- --kapt A44376911
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13786606.json
-서초더샵 (주소로 좌표) → 남부터미널역 직선 225m · 노선 3
-   다음: 교대역 1075m
-   다음: 서초역 1278m
-   다음: 양재역 1462m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376911.json
+동수원 자이2차 아파트 (주소로 좌표) → 망포역 직선 718m · 노선 수인분당
+   다음: 매탄권선역 1692m
 
-── A13788002
+── A44377009
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13788002
+> tsx src/aptStationCli.ts -- --kapt A44377009
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13788002.json
-서초현대1,2차 (주소로 좌표) → 양재역 직선 789m · 노선 3·신분당
-   다음: 남부터미널역 856m
-   다음: 강남역 1130m
-   다음: 교대역 1235m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44377009.json
+망포역 아이파크 (주소로 좌표) → 망포역 직선 188m · 노선 수인분당
+   다음: 영통역 1521m
+   다음: 매탄권선역 1720m
 
-── A13788203
+── A44377707
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13788203
+> tsx src/aptStationCli.ts -- --kapt A44377707
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13788203.json
-유원서초아파트 (주소로 좌표) → 교대역 직선 434m · 노선 2·3
-   다음: 강남역 878m
-   다음: 사평역 919m
-   다음: 신논현역 1003m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44377707.json
+망포2차현대아이파크 (주소로 좌표) → 망포역 직선 815m · 노선 수인분당
+   다음: 매탄권선역 1639m
 
-── A13788206
+── A44370501
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13788206
+> tsx src/aptStationCli.ts -- --kapt A44370501
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13788206.json
-서초아크로비스타 (주소로 좌표) → 교대역 직선 486m · 노선 2·3
-   다음: 사평역 691m
-   다음: 서초역 863m
-   다음: 고속터미널역 933m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A13792001
+── A44371204
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13792001
+> tsx src/aptStationCli.ts -- --kapt A44371204
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13792001.json
-서초삼풍 (주소로 좌표) → 교대역 직선 547m · 노선 2·3
-   다음: 사평역 611m
-   다음: 신논현역 986m
-   다음: 서초역 1037m
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A10028105
+── A44371303
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10028105
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10028105.json
-서초포레스타6단지 (이름로 좌표) → 청계산입구역 직선 205m · 노선 신분당
+> tsx src/aptStationCli.ts -- --kapt A44371303
 
+/home/runner/work/claude/claude/data/datasets/apt-station/A44371303.json
+매탄현대 (주소로 좌표) → 수원시청역 직선 1287m · 노선 수인분당
+   다음: 매탄권선역 1756m
 
-── A13716001
+── A44371607
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13716001
+> tsx src/aptStationCli.ts -- --kapt A44371607
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13716001.json
-서초포레스타7단지 (이름로 좌표) → 청계산입구역 직선 175m · 노선 신분당
+/home/runner/work/claude/claude/data/datasets/apt-station/A44371607.json
+매탄동남 (주소로 좌표) → 수원시청역 직선 1210m · 노선 수인분당
+   다음: 매탄권선역 1611m
 
+── A44371608
 
-── A13716002
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13716002
+> tsx src/aptStationCli.ts -- --kapt A44371608
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13716002.json
-서초포레스타5단지 (이름로 좌표) → 청계산입구역 직선 456m · 노선 신분당
+/home/runner/work/claude/claude/data/datasets/apt-station/A44371608.json
+매탄성일 (주소로 좌표) → 수원시청역 직선 1230m · 노선 수인분당
+   다음: 매탄권선역 1451m
 
+── A44371706
 
-── A13716003
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13716003
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13716003.json
-서초포레스타3단지 (이름로 좌표) → 청계산입구역 직선 826m · 노선 신분당
+> tsx src/aptStationCli.ts -- --kapt A44371706
 
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A13713002
+── A44371808
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13713002
+> tsx src/aptStationCli.ts -- --kapt A44371808
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13713002.json
-양재리본타워2단지 (주소로 좌표) → 양재시민의숲역 직선 605m · 노선 신분당
+/home/runner/work/claude/claude/data/datasets/apt-station/A44371808.json
+매탄삼성1차아파트 (주소로 좌표) → 수원시청역 직선 1092m · 노선 수인분당
+   다음: 매탄권선역 1499m
 
+── A44371902
 
-── A13789203
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13789203
+> tsx src/aptStationCli.ts -- --kapt A44371902
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13789203.json
-양재우성 (주소로 좌표) → 양재시민의숲역 직선 753m · 노선 신분당
-   다음: 양재역 940m
-   다음: 매봉역 1792m
-   다음: 남부터미널역 1840m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44371902.json
+매탄삼성2차 (주소로 좌표) → 수원시청역 직선 1412m · 노선 수인분당
+   다음: 매탄권선역 1905m
 
-── A13778201
+── A44372005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778201
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778201.json
-서초네이처힐4단지 (주소로 좌표) → 양재시민의숲역 직선 1300m · 노선 신분당
+> tsx src/aptStationCli.ts -- --kapt A44372005
 
+/home/runner/work/claude/claude/data/datasets/apt-station/A44372005.json
+한국2차 (주소로 좌표) → 매탄권선역 직선 1894m · 노선 수인분당
+   다음: 수원시청역 1899m
 
-── A13778202
+── A44375504
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778202
+> tsx src/aptStationCli.ts -- --kapt A44375504
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778202.json
-서초네이처힐5단지 (주소로 좌표) → 양재시민의숲역 직선 1473m · 노선 신분당
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
+── A44379205
 
-── A13778207
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778207
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778207.json
-서초네이처힐6단지 (주소로 좌표) → 양재시민의숲역 직선 1432m · 노선 신분당
+> tsx src/aptStationCli.ts -- --kapt A44379205
 
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379205.json
+매탄에듀파크시티1 (주소로 좌표) → 매탄권선역 직선 1000m · 노선 수인분당
+   다음: 수원시청역 1236m
 
-── A13778209
+── A44379303
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778209
+> tsx src/aptStationCli.ts -- --kapt A44379303
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778209.json
-호반써밋서초파크 (주소로 좌표) → 양재시민의숲역 직선 1843m · 노선 신분당
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379303.json
+매탄주공그린빌2단지 (주소로 좌표) → 매탄권선역 직선 1049m · 노선 수인분당
+   다음: 수원시청역 1451m
+   다음: 망포역 1879m
 
+── A44379404
 
-── A13778210
-
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778210
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778210.json
-호반써밋서초파크뷰 (주소로 좌표) → 양재시민의숲역 직선 1716m · 노선 신분당
+> tsx src/aptStationCli.ts -- --kapt A44379404
 
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379404.json
+매탄주공그린빌3단지 (주소로 좌표) → 매탄권선역 직선 608m · 노선 수인분당
+   다음: 수원시청역 1356m
+   다음: 망포역 1673m
 
-── A13778211
+── A44379502
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778211
+> tsx src/aptStationCli.ts -- --kapt A44379502
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778211.json
-서초호반써밋 (주소로 좌표) → 선바위역 직선 1105m · 노선 4
-   다음: 경마공원역 1464m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379502.json
+매탄그린빌4단지 (주소로 좌표) → 매탄권선역 직선 429m · 노선 수인분당
+   다음: 수원시청역 1340m
+   다음: 망포역 1634m
 
-── A13778212
+── A44379606
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778212
+> tsx src/aptStationCli.ts -- --kapt A44379606
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778212.json
-LH서초3단지 (주소로 좌표) → 선바위역 직선 1918m · 노선 4
-   다음: 양재시민의숲역 1928m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379606.json
+매탄주공그린빌5단지 (주소로 좌표) → 매탄권선역 직선 270m · 노선 수인분당
+   다음: 수원시청역 1195m
+   다음: 망포역 1768m
 
-── A13778306
+── A44379709
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13778306
+> tsx src/aptStationCli.ts -- --kapt A44379709
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13778306.json
-서울우면 (주소로 좌표) → 양재시민의숲역 직선 1260m · 노선 신분당
-   다음: 양재역 1762m
-   다음: 남부터미널역 1810m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379709.json
+매탄주공그린빌6단지 (주소로 좌표) → 매탄권선역 직선 117m · 노선 수인분당
+   다음: 수원시청역 1346m
+   다음: 망포역 1635m
 
-── A13790002
+── A44379801
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790002
+> tsx src/aptStationCli.ts -- --kapt A44379801
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790002.json
-우면코오롱 (주소로 좌표) → 양재시민의숲역 직선 994m · 노선 신분당
-   다음: 양재역 1376m
-   다음: 남부터미널역 1727m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44379801.json
+매탄우남퍼스트빌 (주소로 좌표) → 매탄권선역 직선 629m · 노선 수인분당
+   다음: 수원시청역 1187m
+   다음: 망포역 1841m
 
-── A13790003
+── A44380103
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790003
+> tsx src/aptStationCli.ts -- --kapt A44380103
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790003.json
-우면동동고 (주소로 좌표) → 양재시민의숲역 직선 1313m · 노선 신분당
-   다음: 남부터미널역 1676m
-   다음: 양재역 1686m
-
-── A13790004
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790004
+/home/runner/work/claude/claude/data/datasets/apt-station/A44380103.json
+매탄동남빌라 (주소로 좌표) → 수원시청역 직선 1563m · 노선 수인분당
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790004.json
-우면대림 (주소로 좌표) → 양재시민의숲역 직선 1401m · 노선 신분당
-   다음: 남부터미널역 1509m
-   다음: 양재역 1608m
 
-── A10023143
+── A44380201
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023143
+> tsx src/aptStationCli.ts -- --kapt A44380201
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023143.json
-신반포르엘 (이름로 좌표) → 신사역 직선 494m · 노선 신분당·3
-   다음: 잠원역 510m
-   다음: 논현역 927m
-   다음: 반포역 1002m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44380201.json
+매탄삼성3차 (주소로 좌표) → 매탄권선역 직선 1678m · 노선 수인분당
+   다음: 수원시청역 1761m
 
-── A10023673
+── A44337001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023673
+> tsx src/aptStationCli.ts -- --kapt A44337001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023673.json
-반포 르엘 아파트 (이름로 좌표) → 고속터미널역 직선 205m · 노선 9·3·7
-   다음: 신반포역 746m
-   다음: 반포역 773m
-   다음: 잠원역 963m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44337001.json
+래미안영통마크원1단지 (주소로 좌표) → 매탄권선역 직선 752m · 노선 수인분당
+   다음: 망포역 1267m
 
-── A10024913
+── A44373401
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024913
+> tsx src/aptStationCli.ts -- --kapt A44373401
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024913.json
-반포센트럴자이아파트 (주소로 좌표) → 고속터미널역 직선 231m · 노선 9·3·7
-   다음: 신반포역 630m
-   다음: 반포역 873m
-   다음: 잠원역 1079m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44373401.json
+래미안영통마크원2단지 (이름로 좌표) → 매탄권선역 직선 799m · 노선 수인분당
+   다음: 망포역 1004m
 
-── A10025418
+── A10026903
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025418
+> tsx src/aptStationCli.ts -- --kapt A10026903
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025418.json
-래미안 신반포 리오센트 (주소로 좌표) → 신사역 직선 597m · 노선 신분당·3
-   다음: 잠원역 673m
-   다음: 논현역 1092m
-   다음: 반포역 1182m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026903.json
+수원 영통 라온프라이빗 (주소로 좌표) → 망포역 직선 572m · 노선 수인분당
+   다음: 영통역 1041m
 
-── A10026004
+── A44347003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026004
+> tsx src/aptStationCli.ts -- --kapt A44347003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026004.json
-신반포자이아파트 (주소로 좌표) → 반포역 직선 359m · 노선 7
-   다음: 잠원역 408m
-   다음: 고속터미널역 589m
-   다음: 사평역 896m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347003.json
+영통신나무실건영2차 (주소로 좌표) → 영통역 직선 179m · 노선 수인분당
+   다음: 망포역 1228m
+   다음: 청명역 1264m
 
-── A10026227
+── A44347004
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026227
+> tsx src/aptStationCli.ts -- --kapt A44347004
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026227.json
-아크로리버뷰 신반포 (주소로 좌표) → 잠원역 직선 426m · 노선 3
-   다음: 반포역 815m
-   다음: 고속터미널역 986m
-   다음: 신사역 1115m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347004.json
+영통청명마을대우 (주소로 좌표) → 청명역 직선 217m · 노선 수인분당
+   다음: 영통역 1004m
 
-── A13703019
+── A44347005
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13703019
+> tsx src/aptStationCli.ts -- --kapt A44347005
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13703019.json
-롯데캐슬갤럭시아파트 (주소로 좌표) → 신사역 직선 457m · 노선 신분당·3
-   다음: 잠원역 791m
-   다음: 논현역 1006m
-   다음: 반포역 1267m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347005.json
+영통동신아파트 (주소로 좌표) → 청명역 직선 217m · 노선 수인분당
+   다음: 영통역 1004m
 
-── A13703027
+── A44347006
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13703027
+> tsx src/aptStationCli.ts -- --kapt A44347006
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13703027.json
-잠원동아 (주소로 좌표) → 반포역 직선 137m · 노선 7
-   다음: 잠원역 472m
-   다음: 고속터미널역 613m
-   다음: 사평역 671m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347006.json
+영통건영1차아파트 (주소로 좌표) → 청명역 직선 366m · 노선 수인분당
+   다음: 영통역 797m
 
-── A13790620
+── A44347007
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790620
+> tsx src/aptStationCli.ts -- --kapt A44347007
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790620.json
-한강 (주소로 좌표) → 신사역 직선 700m · 노선 신분당·3
-   다음: 잠원역 991m
-   다음: 한남역 1041m
-   다음: 논현역 1262m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347007.json
+영통신나무실신원미주 (주소로 좌표) → 영통역 직선 414m · 노선 수인분당
+   다음: 망포역 1100m
+   다음: 청명역 1362m
 
-── A13790713
+── A44347008
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790713
+> tsx src/aptStationCli.ts -- --kapt A44347008
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790713.json
-신반포청구 (주소로 좌표) → 잠원역 직선 303m · 노선 3
-   다음: 반포역 726m
-   다음: 고속터미널역 984m
-   다음: 신사역 1006m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347008.json
+벽적골2단지주공아파트 (주소로 좌표) → 망포역 직선 650m · 노선 수인분당
+   다음: 영통역 862m
+   다음: 청명역 1839m
+   다음: 매탄권선역 1870m
 
-── A13790714
+── A44347009
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790714
+> tsx src/aptStationCli.ts -- --kapt A44347009
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790714.json
-강변아파트 (주소로 좌표) → 잠원역 직선 628m · 노선 3
-   다음: 신사역 659m
-   다음: 논현역 1128m
-   다음: 반포역 1147m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347009.json
+영통현대아파트 (주소로 좌표) → 영통역 직선 182m · 노선 수인분당
+   다음: 청명역 1255m
+   다음: 망포역 1351m
 
-── A13790716
+── A44347010
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790716
+> tsx src/aptStationCli.ts -- --kapt A44347010
 
-⛔ 좌표를 못 잡았습니다: 서울특별시 서초구 잠원동 56-2 신반포 한신 25,26,27차 아파트
+⛔ 좌표를 못 잡았습니다: 경기도 수원영통구 영통동 1046-1 영통청명마을4삼성래미안
 /home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-apt-station: `tsx src/aptStationCli.ts -- --kapt A13790716`
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-apt-station: `tsx src/aptStationCli.ts -- --kapt A44347010`
 Exit status 1
 
-── A13790717
+── A44347011
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790717
+> tsx src/aptStationCli.ts -- --kapt A44347011
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790717.json
-신반포한신16차 (주소로 좌표) → 잠원역 직선 472m · 노선 3
-   다음: 신사역 884m
-   다음: 반포역 984m
-   다음: 논현역 1238m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347011.json
+영통신나무실극동풍림 (주소로 좌표) → 영통역 직선 386m · 노선 수인분당
+   다음: 망포역 1021m
+   다음: 청명역 1494m
 
-── A13790721
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790721
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790721.json
-신반포7차 (주소로 좌표) → 잠원역 직선 315m · 노선 3
-   다음: 반포역 577m
-   다음: 고속터미널역 788m
-   다음: 신사역 1106m
-
-── A13790722
+── A44347012
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790722
+> tsx src/aptStationCli.ts -- --kapt A44347012
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790722.json
-잠원한신 (주소로 좌표) → 잠원역 직선 346m · 노선 3
-   다음: 신사역 775m
-   다음: 반포역 869m
-   다음: 논현역 1097m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347012.json
+영통삼성태영아파트 (주소로 좌표) → 망포역 직선 688m · 노선 수인분당
+   다음: 영통역 722m
+   다음: 청명역 1776m
 
-── A13790726
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790726
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790726.json
-신반포한신5지구(12차) (주소로 좌표) → 신사역 직선 701m · 노선 신분당·3
-   다음: 잠원역 810m
-   다음: 한남역 1105m
-   다음: 논현역 1224m
-
-── A13790828
+── A44347013
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13790828
+> tsx src/aptStationCli.ts -- --kapt A44347013
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13790828.json
-신반포4차 (주소로 좌표) → 고속터미널역 직선 306m · 노선 9·3·7
-   다음: 반포역 496m
-   다음: 잠원역 696m
-   다음: 사평역 940m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347013.json
+영통신나무실신명동보 (주소로 좌표) → 영통역 직선 540m · 노선 수인분당
+   다음: 망포역 918m
+   다음: 청명역 1543m
 
-── A13524004
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13524004
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13524004.json
-개포우성3차 (주소로 좌표) → 구룡역 직선 457m · 노선 수인분당
-   다음: 도곡역 778m
-   다음: 매봉역 886m
-   다음: 개포동역 1062m
-
-── A13524005
+── A44347014
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13524005
+> tsx src/aptStationCli.ts -- --kapt A44347014
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13524005.json
-개포현대1차 (주소로 좌표) → 구룡역 직선 659m · 노선 수인분당
-   다음: 매봉역 830m
-   다음: 도곡역 926m
-   다음: 개포동역 1259m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347014.json
+영통황골마을쌍용 (주소로 좌표) → 청명역 직선 560m · 노선 수인분당
+   다음: 영통역 1679m
 
-── A13524006
+── A44347015
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13524006
+> tsx src/aptStationCli.ts -- --kapt A44347015
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13524006.json
-개포2차 현대아파트 (주소로 좌표) → 매봉역 직선 637m · 노선 3
-   다음: 구룡역 886m
-   다음: 도곡역 1015m
-   다음: 양재역 1428m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347015.json
+영통벽산풍림 (주소로 좌표) → 청명역 직선 803m · 노선 수인분당
+   다음: 영통역 1920m
 
-── A13524009
+── A44347016
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13524009
+> tsx src/aptStationCli.ts -- --kapt A44347016
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13524009.json
-개포대치2단지 (주소로 좌표) → 대모산입구역 직선 348m · 노선 수인분당
-   다음: 대청역 384m
-   다음: 학여울역 467m
-   다음: 개포동역 980m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347016.json
+청명주공 (주소로 좌표) → 청명역 직선 146m · 노선 수인분당
+   다음: 영통역 1049m
 
-── A13580602
+── A44347017
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13580602
+> tsx src/aptStationCli.ts -- --kapt A44347017
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13580602.json
-개포경남아파트 (주소로 좌표) → 구룡역 직선 547m · 노선 수인분당
-   다음: 매봉역 712m
-   다음: 도곡역 726m
-   다음: 개포동역 1174m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347017.json
+수원영통벽적골주공1아파트 (이름로 좌표) → 망포역 직선 662m · 노선 수인분당
+   다음: 영통역 870m
+   다음: 청명역 1836m
+   다음: 매탄권선역 1856m
 
-── A13593908
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13593908
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13593908.json
-SH공사대치1단지 (주소로 좌표) → 대모산입구역 직선 348m · 노선 수인분당
-   다음: 대청역 384m
-   다음: 학여울역 467m
-   다음: 개포동역 980m
-
-── A13594007
+── A44347018
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13594007
+> tsx src/aptStationCli.ts -- --kapt A44347018
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13594007.json
-대청 (주소로 좌표) → 대모산입구역 직선 348m · 노선 수인분당
-   다음: 대청역 384m
-   다음: 학여울역 467m
-   다음: 개포동역 980m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347018.json
+영통포레스트아파트 (주소로 좌표) → 청명역 직선 1098m · 노선 수인분당
 
-── A13599301
+
+── A44347022
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13599301
+> tsx src/aptStationCli.ts -- --kapt A44347022
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13599301.json
-개포주공7단지 (주소로 좌표) → 대모산입구역 직선 307m · 노선 수인분당
-   다음: 개포동역 476m
-   다음: 학여울역 867m
-   다음: 대청역 875m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44347022.json
+(살구마을)동아서광성지진덕 (주소로 좌표) → 영통역 직선 415m · 노선 수인분당
+   다음: 망포역 1183m
+   다음: 청명역 1505m
 
-── A13599402
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13599402
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13599402.json
-개포주공5단지 (주소로 좌표) → 개포동역 직선 269m · 노선 수인분당
-   다음: 대모산입구역 594m
-   다음: 구룡역 799m
-   다음: 대치역 895m
-
-── A13501004
+── A44378001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13501004
+> tsx src/aptStationCli.ts -- --kapt A44378001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13501004.json
-논현신동아 (주소로 좌표) → 신사역 직선 282m · 노선 3·신분당
-   다음: 논현역 400m
-   다음: 학동역 817m
-   다음: 잠원역 1014m
+/home/runner/work/claude/claude/data/datasets/apt-station/A44378001.json
+영통3차풍림아이원 (주소로 좌표) → 망포역 직선 797m · 노선 수인분당
+   다음: 영통역 902m
 
-── A13501006
+── A10024458
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13501006
+> tsx src/aptStationCli.ts -- --kapt A10024458
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13501006.json
-아크로힐스논현 (이름로 좌표) → 선정릉역 직선 438m · 노선 수인분당·9
-   다음: 언주역 506m
-   다음: 강남구청역 816m
-   다음: 학동역 821m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10024458.json
+광교원천 행복주택아파트 (주소로 좌표) → 광교중앙역 직선 876m · 노선 신분당
 
-── A13582002
+
+── A10026001
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13582002
+> tsx src/aptStationCli.ts -- --kapt A10026001
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13582002.json
-논현동현 (주소로 좌표) → 강남구청역 직선 481m · 노선 7·수인분당
-   다음: 학동역 692m
-   다음: 압구정로데오역 973m
-   다음: 압구정역 1065m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026001.json
+광교아이파크아파트 (주소로 좌표) → 광교중앙역 직선 1820m · 노선 신분당
 
-── A10023162
+
+── A10026076
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023162
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023162.json
-대치푸르지오써밋 (이름로 좌표) → 대치역 직선 785m · 노선 3
-   다음: 삼성역 823m
-   다음: 한티역 969m
-   다음: 학여울역 977m
-
-── A13528003
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13528003
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13528003.json
-대치삼성 (주소로 좌표) → 대치역 직선 473m · 노선 3
-   다음: 한티역 485m
-   다음: 도곡역 603m
-   다음: 구룡역 1043m
-
-── A13528005
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13528005
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13528005.json
-테헤란로대우아이빌 (주소로 좌표) → 선릉역 직선 421m · 노선 2·수인분당
-   다음: 삼성중앙역 835m
-   다음: 삼성역 915m
-   다음: 선정릉역 1004m
-
-── A13528007
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13528007
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13528007.json
-래미안대치하이스턴 (주소로 좌표) → 학여울역 직선 681m · 노선 3
-   다음: 대치역 754m
-   다음: 삼성역 890m
-   다음: 한티역 1231m
-
-── A13528102
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13528102
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13528102.json
-대치아이파크 (주소로 좌표) → 한티역 직선 200m · 노선 수인분당
-   다음: 도곡역 383m
-   다음: 대치역 766m
-   다음: 구룡역 991m
-
-── A13528103
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13528103
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13528103.json
-대치동부센트레빌 (주소로 좌표) → 도곡역 직선 140m · 노선 수인분당·3
-   다음: 한티역 461m
-   다음: 대치역 686m
-   다음: 구룡역 720m
-
-── A13583402
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13583402
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13583402.json
-대치쌍용2차 (주소로 좌표) → 학여울역 직선 293m · 노선 3
-   다음: 대치역 848m
-   다음: 대모산입구역 908m
-   다음: 대청역 1024m
-
-── A13583403
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13583403
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13583403.json
-대치우성1차아파트 (주소로 좌표) → 학여울역 직선 412m · 노선 3
-   다음: 대치역 825m
-   다음: 대모산입구역 1024m
-   다음: 삼성역 1095m
-
-── A13583404
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13583404
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13583404.json
-쌍용대치1차 (주소로 좌표) → 학여울역 직선 131m · 노선 3
-   다음: 대모산입구역 744m
-   다음: 대치역 800m
-   다음: 대청역 890m
-
-── A13583701
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13583701
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13583701.json
-대치현대 (주소로 좌표) → 대치역 직선 740m · 노선 3
-   다음: 한티역 879m
-   다음: 삼성역 894m
-   다음: 학여울역 1007m
-
-── A13527007
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527007
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527007.json
-도곡1차아이파크 (주소로 좌표) → 매봉역 직선 656m · 노선 3
-   다음: 한티역 942m
-   다음: 도곡역 1028m
-   다음: 역삼역 1121m
-
-── A13527008
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527008
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527008.json
-도곡경남 (주소로 좌표) → 매봉역 직선 564m · 노선 3
-   다음: 양재역 756m
-   다음: 도곡역 1301m
-   다음: 한티역 1350m
-
-── A13527010
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527010
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527010.json
-도곡우성아파트 (주소로 좌표) → 양재역 직선 479m · 노선 3·신분당
-   다음: 매봉역 860m
-   다음: 강남역 1237m
-   다음: 역삼역 1385m
-
-── A13527011
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527011
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527011.json
-아카데미스위트 (주소로 좌표) → 도곡역 직선 319m · 노선 3·수인분당
-   다음: 구룡역 466m
-   다음: 매봉역 697m
-   다음: 한티역 905m
-
-── A13527013
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527013
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527013.json
-개포4차우성 (주소로 좌표) → 매봉역 직선 295m · 노선 3
-   다음: 도곡역 812m
-   다음: 구룡역 903m
-   다음: 한티역 1241m
-
-── A13527014
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527014
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527014.json
-도곡대림아크로빌 (주소로 좌표) → 매봉역 직선 407m · 노선 3
-   다음: 도곡역 503m
-   다음: 구룡역 754m
-   다음: 한티역 920m
-
-── A13527016
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527016
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527016.json
-도곡개포한신아파트 (주소로 좌표) → 매봉역 직선 193m · 노선 3
-   다음: 도곡역 739m
-   다음: 구룡역 937m
-   다음: 한티역 1101m
-
-── A13527019
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13527019
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13527019.json
-도곡쌍용예가 (주소로 좌표) → 양재역 직선 484m · 노선 3·신분당
-   다음: 매봉역 710m
-   다음: 강남역 1424m
-   다음: 역삼역 1525m
-
-── A13550403
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13550403
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13550403.json
-도곡한신 (주소로 좌표) → 매봉역 직선 582m · 노선 3
-   다음: 양재역 647m
-   다음: 도곡역 1381m
-   다음: 강남역 1454m
-
-── A13550502
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13550502
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13550502.json
-도곡삼성래미안 (주소로 좌표) → 도곡역 직선 444m · 노선 수인분당·3
-   다음: 매봉역 471m
-   다음: 한티역 745m
-   다음: 구룡역 842m
-
-── A13585402
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13585402
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13585402.json
-타워팰리스2차 (주소로 좌표) → 도곡역 직선 166m · 노선 3·수인분당
-   다음: 구룡역 533m
-   다음: 한티역 742m
-   다음: 매봉역 753m
-
-── A13585403
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13585403
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13585403.json
-타워팰리스G동 (주소로 좌표) → 도곡역 직선 467m · 노선 3·수인분당
-   다음: 매봉역 543m
-   다음: 구룡역 590m
-   다음: 한티역 993m
-
-── A13585404
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13585404
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13585404.json
-래미안도곡카운티 (이름로 좌표) → 한티역 직선 246m · 노선 수인분당
-   다음: 도곡역 557m
-   다음: 매봉역 967m
-   다음: 선릉역 1052m
-
-── A10024131
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10024131
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10024131.json
-래미안 라클래시 (이름로 좌표) → 청담역 직선 388m · 노선 7
-   다음: 삼성중앙역 566m
-   다음: 강남구청역 764m
-   다음: 선정릉역 924m
-
-── A10026350
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10026350
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10026350.json
-삼성동센트럴아이파크 (주소로 좌표) → 삼성중앙역 직선 321m · 노선 9
-   다음: 청담역 502m
-   다음: 봉은사역 815m
-   다음: 선정릉역 829m
-
-── A13509006
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13509006
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13509006.json
-삼성서광 (주소로 좌표) → 강남구청역 직선 118m · 노선 수인분당·7
-   다음: 선정릉역 681m
-   다음: 학동역 1003m
-   다음: 청담역 1006m
-
-── A13509007
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13509007
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13509007.json
-삼성롯데 (주소로 좌표) → 청담역 직선 485m · 노선 7
-   다음: 강남구청역 647m
-   다음: 삼성중앙역 648m
-   다음: 선정릉역 872m
-
-── A13509009
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13509009
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13509009.json
-아이파크삼성동 (주소로 좌표) → 봉은사역 직선 433m · 노선 9
-   다음: 청담역 526m
-   다음: 삼성중앙역 802m
-   다음: 삼성역 1078m
-
-── A13509010
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13509010
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13509010.json
-삼성롯데캐슬프레미어 (주소로 좌표) → 강남구청역 직선 323m · 노선 수인분당·7
-   다음: 선정릉역 491m
-   다음: 삼성중앙역 777m
-   다음: 청담역 919m
-
-── A13570501
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13570501
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13570501.json
-삼성동힐스테이트2단지 (주소로 좌표) → 삼성중앙역 직선 169m · 노선 9
-   다음: 청담역 651m
-   다음: 선정릉역 767m
-   다음: 봉은사역 774m
-
-── A13519001
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519001
+> tsx src/aptStationCli.ts -- --kapt A10026076
 
 ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A13519002
+── A44382202
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519002
+> tsx src/aptStationCli.ts -- --kapt A44382202
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44382202.json
+원천1차삼성아파트 (주소로 좌표) → 청명역 직선 1456m · 노선 수인분당
+   다음: 영통역 1641m
+
+── A10027037
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027037
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027037.json
+광교호반베르디움트라엘아파트 (주소로 좌표) → 광교역 직선 522m · 노선 신분당
+   다음: 광교중앙역 1685m
+   다음: 상현역 1837m
+
+── A10027083
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027083
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027083.json
+e편한세상 TERRACE 광교 West hill (주소로 좌표) → 광교역 직선 835m · 노선 신분당
+
+
+── A10027814
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027814
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027814.json
+광교푸르지오월드마크 (주소로 좌표) → 광교중앙역 직선 491m · 노선 신분당
+   다음: 광교역 1189m
+   다음: 상현역 1972m
+
+── A10027910
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10027910
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10027910.json
+광교역참누리포레스트 (주소로 좌표) → 광교역 직선 427m · 노선 신분당
+   다음: 광교중앙역 1887m
+
+── A10028125
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10028125
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10028125.json
+써밋플레이스 광교 (주소로 좌표) → 광교중앙역 직선 274m · 노선 신분당
+   다음: 광교역 1385m
+   다음: 상현역 1850m
+
+── A44376003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376003.json
+광교해모로 (주소로 좌표) → 광교역 직선 978m · 노선 신분당
+   다음: 상현역 1758m
+
+── A44376004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376004
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376004.json
+호반가든하임 (주소로 좌표) → 광교역 직선 664m · 노선 신분당
+   다음: 상현역 1983m
+   다음: 광교중앙역 1994m
+
+── A44376005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376005.json
+광교호반베르디움 (주소로 좌표) → 광교역 직선 538m · 노선 신분당
+
+
+── A44376006
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376006
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376006.json
+광교2차E-편한세상 (주소로 좌표) → 광교역 직선 537m · 노선 신분당
+
+
+── A44376007
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376007
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376007.json
+광교오드카운티 (주소로 좌표) → 광교중앙역 직선 804m · 노선 신분당
+   다음: 상현역 1078m
+   다음: 광교역 1715m
+
+── A44376008
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376008
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376008.json
+래미안광교 (주소로 좌표) → 광교중앙역 직선 921m · 노선 신분당
+   다음: 상현역 1004m
+   다음: 광교역 1931m
+
+── A44376010
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376010
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376010.json
+광교에듀타운자이2단지 (주소로 좌표) → 광교중앙역 직선 319m · 노선 신분당
+   다음: 광교역 1674m
+
+── A44376011
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376011
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376011.json
+광교자연앤자이3단지 아파트 (주소로 좌표) → 광교중앙역 직선 455m · 노선 신분당
+   다음: 상현역 1958m
+
+── A44376012
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376012
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376012.json
+e편한세상광교 (주소로 좌표) → 광교중앙역 직선 432m · 노선 신분당
+   다음: 광교역 1452m
+   다음: 상현역 1503m
+
+── A44376014
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376014
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376014.json
+광교센트럴뷰아파트 (주소로 좌표) → 광교중앙역 직선 659m · 노선 신분당
+   다음: 상현역 1326m
+   다음: 광교역 1950m
+
+── A10026256
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10026256
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026256.json
+힐스테이트광교아파트 (주소로 좌표) → 광교중앙역 직선 1148m · 노선 신분당
+   다음: 상현역 1441m
+
+── A44328001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44328001
 
 ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A13519003
+── A44328003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519003
+> tsx src/aptStationCli.ts -- --kapt A44328003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44328003.json
+광교레이크파크수자인 (주소로 좌표) → 상현역 직선 1927m · 노선 신분당
+   다음: 광교중앙역 1931m
+
+── A44328004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44328004
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44328004.json
+광교상록공무원아파트 (주소로 좌표) → 상현역 직선 664m · 노선 신분당
+
+
+── A44328005
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44328005
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44328005.json
+광교더리브아파트 (주소로 좌표) → 광교중앙역 직선 1048m · 노선 신분당
+   다음: 상현역 1084m
+
+── A44328008
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44328008
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44328008.json
+광교 모아엘가 레이크 파크 (주소로 좌표) → 광교중앙역 직선 1887m · 노선 신분당
+
+
+── A44376001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44376001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A44376001.json
+광교호수마을휴먼시아32단지 (이름로 좌표) → 상현역 직선 535m · 노선 신분당
+   다음: 광교중앙역 1379m
+
+── A10026687
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10026687
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10026687.json
+안양한양수자인에듀파크아파트 (주소로 좌표) → 안양역 직선 1655m · 노선 1
+   다음: 관악역 1873m
+
+── A43003001
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A43003001
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A43003001.json
+박달동한일U&I (주소로 좌표) → 광명역 직선 1964m · 노선 1
+
+
+── A43003002
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A43003002
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A43003002.json
+대림한숲타운 (주소로 좌표) → 광명역 직선 1571m · 노선 1
+
+
+── A43003003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A43003003
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A43003003.json
+박달3차한신휴플러스타운 (주소로 좌표) → 안양역 직선 1519m · 노선 1
+   다음: 관악역 1629m
+
+── A43003004
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A43003004
 
 ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 
-── A13519004
+── A43072203
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519004
+> tsx src/aptStationCli.ts -- --kapt A43072203
 
-ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
+/home/runner/work/claude/claude/data/datasets/apt-station/A43072203.json
+박달벽산 (주소로 좌표) → 안양역 직선 1462m · 노선 1
+   다음: 관악역 1806m
 
-── A13519005
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519005
-
-ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
-
-── A13519006
+── A43080302
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519006
+> tsx src/aptStationCli.ts -- --kapt A43080302
 
-ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
+/home/runner/work/claude/claude/data/datasets/apt-station/A43080302.json
+안양극동스타크래스 아파트 (주소로 좌표) → 안양역 직선 1772m · 노선 1
 
-── A13519007
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13519007
-
-ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
-
-── A10027446
+── A43080304
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027446
+> tsx src/aptStationCli.ts -- --kapt A43080304
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027446.json
-강남더샵포레스트 (이름로 좌표) → 수서역 직선 893m · 노선 GTX-A·수인분당·3
-   다음: 일원역 1006m
-   다음: 대청역 1941m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43080304.json
+박달금호 (주소로 좌표) → 안양역 직선 1910m · 노선 1
 
-── A13522003
 
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13522003
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13522003.json
-수서삼익 (주소로 좌표) → 수서역 직선 138m · 노선 수인분당·3·GTX-A
-   다음: 가락시장역 1515m
-   다음: 석촌고분역 1527m
-   다음: 송파역 1536m
-
-── A13522004
+── A10020051
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13522004
+> tsx src/aptStationCli.ts -- --kapt A10020051
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13522004.json
-수서삼성 (주소로 좌표) → 일원역 직선 587m · 노선 3
-   다음: 수서역 969m
-   다음: 대청역 1389m
-   다음: 대모산입구역 1723m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020051.json
+안양자이더포레스트아파트 (주소로 좌표) → 관악역 직선 779m · 노선 1
+   다음: 광명역 1911m
+   다음: 안양역 1930m
 
-── A13522006
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13522006
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13522006.json
-수서신동아 (주소로 좌표) → 수서역 직선 242m · 노선 수인분당·3·GTX-A
-   다음: 일원역 1311m
-   다음: 석촌고분역 1716m
-   다음: 가락시장역 1792m
-
-── A13522007
+── A43070603
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13522007
+> tsx src/aptStationCli.ts -- --kapt A43070603
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13522007.json
-수서까치마을 (주소로 좌표) → 일원역 직선 319m · 노선 3
-   다음: 대청역 1226m
-   다음: 수서역 1232m
-   다음: 대모산입구역 1492m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43070603.json
+럭키석수 (주소로 좌표) → 관악역 직선 1132m · 노선 1
+   다음: 안양역 1568m
 
-── A13522008
+── A43070604
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13522008
+> tsx src/aptStationCli.ts -- --kapt A43070604
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13522008.json
-수서주공 (주소로 좌표) → 수서역 직선 363m · 노선 수인분당·3·GTX-A
-   다음: 석촌고분역 1298m
-   다음: 송파역 1427m
-   다음: 가락시장역 1549m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43070604.json
+석수두산위브 (주소로 좌표) → 석수역 직선 296m · 노선 1
+   다음: 관악역 1593m
 
-── A13552001
+── A43070903
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13552001
+> tsx src/aptStationCli.ts -- --kapt A43070903
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13552001.json
-서울주택도시공사 수서6단지 (주소로 좌표) → 수서역 직선 240m · 노선 GTX-A·3·수인분당
-   다음: 가락시장역 1233m
-   다음: 송파역 1510m
-   다음: 문정역 1540m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43070903.json
+코오롱하늘채아파트 (주소로 좌표) → 광명역 직선 1478m · 노선 1
+   다음: 관악역 1544m
 
-── A13552002
+── A43072101
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13552002
+> tsx src/aptStationCli.ts -- --kapt A43072101
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13552002.json
-강남데시앙포레 (이름로 좌표) → 일원역 직선 712m · 노선 3
-   다음: 수서역 1157m
-   다음: 대청역 1752m
-   다음: 대모산입구역 1989m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43072101.json
+석수역푸르지오 (주소로 좌표) → 석수역 직선 276m · 노선 1
+   다음: 관악역 1567m
 
-── A13588402
+── A43073804
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13588402
+> tsx src/aptStationCli.ts -- --kapt A43073804
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13588402.json
-수서한아름 (주소로 좌표) → 수서역 직선 260m · 노선 3·수인분당·GTX-A
-   다음: 가락시장역 1281m
-   다음: 송파역 1368m
-   다음: 석촌고분역 1571m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43073804.json
+관악산현대홈타운 (주소로 좌표) → 관악역 직선 355m · 노선 1
+   다음: 석수역 1810m
 
-── A13588601
+── A43076003
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13588601
+> tsx src/aptStationCli.ts -- --kapt A43076003
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13588601.json
-수서동익 (주소로 좌표) → 수서역 직선 487m · 노선 수인분당·3·GTX-A
-   다음: 일원역 1105m
-   다음: 대청역 1767m
-   다음: 석촌고분역 1902m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43076003.json
+안양구룡주공그린빌 (주소로 좌표) → 관악역 직선 209m · 노선 1
+   다음: 석수역 1739m
 
-── A13511001
+── A43080405
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13511001
+> tsx src/aptStationCli.ts -- --kapt A43080405
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13511001.json
-압구정미성1차 (주소로 좌표) → 압구정역 직선 755m · 노선 3
-   다음: 신사역 984m
-   다음: 한남역 1065m
-   다음: 논현역 1571m
+/home/runner/work/claude/claude/data/datasets/apt-station/A43080405.json
+석수경남아너스빌 (주소로 좌표) → 관악역 직선 369m · 노선 1
+   다음: 안양역 1997m
 
-── A13511003
+── A10020899
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13511003
+> tsx src/aptStationCli.ts -- --kapt A10020899
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13511003.json
-압구정미성2차 (주소로 좌표) → 신사역 직선 853m · 노선 3·신분당
-   다음: 압구정역 949m
-   다음: 한남역 1004m
-   다음: 잠원역 1367m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020899.json
+안양어반포레자연앤e편한세상4단지 (주소로 좌표) → 명학역 직선 1109m · 노선 1
+   다음: 안양역 1347m
 
-── A13511004
+── A10020901
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13511004
+> tsx src/aptStationCli.ts -- --kapt A10020901
 
-/home/runner/work/claude/claude/data/datasets/apt-station/A13511004.json
-압구정신현대 (주소로 좌표) → 압구정역 직선 357m · 노선 3
-   다음: 신사역 1147m
-   다음: 한남역 1396m
-   다음: 압구정로데오역 1432m
+/home/runner/work/claude/claude/data/datasets/apt-station/A10020901.json
+안양 어반포레 자연& e편한세상 3단지 (주소로 좌표) → 안양역 직선 1141m · 노선 1
+   다음: 명학역 1435m
 
-── A13511101
+── A10023738
 
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13511101
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13511101.json
-압구정 현대(10,13,14차) (주소로 좌표) → 압구정역 직선 593m · 노선 3
-   다음: 옥수역 1185m
-   다음: 한남역 1414m
-   다음: 압구정로데오역 1428m
-
-── A13511201
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13511201
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13511201.json
-압구정현대8차 (주소로 좌표) → 압구정로데오역 직선 613m · 노선 수인분당
-   다음: 압구정역 806m
-   다음: 서울숲역 1606m
-   다음: 강남구청역 1638m
-
-── A13589802
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13589802
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13589802.json
-압구정현대아파트 (주소로 좌표) → 압구정역 직선 706m · 노선 3
-   다음: 옥수역 1145m
-   다음: 압구정로데오역 1310m
-   다음: 한남역 1644m
-
-── A13590204
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13590204
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13590204.json
-압구정한양아파트제2단지 (주소로 좌표) → 압구정로데오역 직선 475m · 노선 수인분당
-   다음: 압구정역 761m
-   다음: 강남구청역 1471m
-   다음: 서울숲역 1718m
-
-── A13590602
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13590602
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13590602.json
-압구정한양3단지 (주소로 좌표) → 압구정로데오역 직선 204m · 노선 수인분당
-   다음: 압구정역 1229m
-   다음: 강남구청역 1302m
-   다음: 청담역 1471m
-
-── A10023825
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023825
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023825.json
-강남센트럴아이파크 (이름로 좌표) → 선릉역 직선 540m · 노선 2·수인분당
-   다음: 한티역 784m
-   다음: 역삼역 815m
-   다음: 선정릉역 1112m
-
-── A10027474
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027474
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027474.json
-역삼자이아파트 (주소로 좌표) → 선릉역 직선 581m · 노선 2·수인분당
-   다음: 역삼역 644m
-   다음: 한티역 987m
-   다음: 선정릉역 998m
-
-── A13508009
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13508009
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13508009.json
-역삼아이파크 (주소로 좌표) → 선릉역 직선 641m · 노선 2·수인분당
-   다음: 한티역 714m
-   다음: 역삼역 837m
-   다음: 도곡역 1186m
-
-── A13508011
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13508011
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13508011.json
-래미안그레이튼 (주소로 좌표) → 한티역 직선 516m · 노선 수인분당
-   다음: 도곡역 798m
-   다음: 매봉역 913m
-   다음: 선릉역 1046m
-
-── A13508012
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13508012
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13508012.json
-테헤란 IPARK (이름로 좌표) → 선릉역 직선 292m · 노선 2·수인분당
-   다음: 한티역 875m
-   다음: 선정릉역 902m
-   다음: 역삼역 936m
-
-── A13579501
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13579501
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13579501.json
-역삼개나리푸르지오 (주소로 좌표) → 한티역 직선 460m · 노선 수인분당
-   다음: 선릉역 537m
-   다음: 도곡역 1006m
-   다음: 역삼역 1199m
-
-── A13579505
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13579505
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13579505.json
-래미안그레이튼3차 (주소로 좌표) → 한티역 직선 421m · 노선 수인분당
-   다음: 도곡역 819m
-   다음: 선릉역 890m
-   다음: 매봉역 1068m
-
-── A13592002
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13592002
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13592002.json
-대우디오빌역삼 (주소로 좌표) → 역삼역 직선 556m · 노선 2
-   다음: 선릉역 649m
-   다음: 선정릉역 990m
-   다음: 언주역 1009m
-
-── A13592601
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13592601
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13592601.json
-역삼개나리래미안 (주소로 좌표) → 한티역 직선 627m · 노선 수인분당
-   다음: 선릉역 695m
-   다음: 역삼역 910m
-   다음: 도곡역 1088m
-
-── A13592604
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13592604
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13592604.json
-역삼푸르지오 (주소로 좌표) → 한티역 직선 565m · 노선 수인분당
-   다음: 선릉역 773m
-   다음: 역삼역 967m
-   다음: 도곡역 1002m
-
-── A13592605
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13592605
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13592605.json
-역삼e-편한세상 (주소로 좌표) → 한티역 직선 512m · 노선 수인분당
-   다음: 선릉역 587m
-   다음: 도곡역 1028m
-   다음: 역삼역 1070m
-
-── A10027912
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10027912
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10027912.json
-강남한신휴플러스 6단지 (이름로 좌표) → 복정역 직선 1890m · 노선 수인분당·8
-
-
-── A10023547
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10023547
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10023547.json
-개포상록스타힐스 (주소로 좌표) → 대모산입구역 직선 453m · 노선 수인분당
-   다음: 대청역 657m
-   다음: 일원역 846m
-   다음: 개포동역 903m
-
-── A10025823
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A10025823
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A10025823.json
-래미안개포루체하임 (주소로 좌표) → 대모산입구역 직선 424m · 노선 수인분당
-   다음: 대청역 450m
-   다음: 일원역 890m
-   다음: 학여울역 945m
-
-── A13523003
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13523003
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13523003.json
-수서가람 (주소로 좌표) → 일원역 직선 204m · 노선 3
-   다음: 대청역 1354m
-   다음: 대모산입구역 1486m
-   다음: 수서역 1506m
-
-── A13523004
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13523004
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13523004.json
-일원샘터마을 (주소로 좌표) → 일원역 직선 138m · 노선 3
-   다음: 대청역 1081m
-   다음: 대모산입구역 1167m
-   다음: 개포동역 1555m
-
-── A13523005
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A13523005
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A13523005.json
-일원목련타운 (주소로 좌표) → 일원역 직선 158m · 노선 3
-   다음: 대청역 1136m
-   다음: 대모산입구역 1347m
-   다음: 수서역 1398m
+> tsx src/aptStationCli.ts -- --kapt A10023738
+
+/home/runner/work/claude/claude/data/datasets/apt-station/A10023738.json
+두산위브더아티움 (주소로 좌표) → 관악역 직선 1011m · 노선 1
+   다음: 안양역 1346m
 
 ⚠️ 일부 줄이 실패했습니다
 ```
