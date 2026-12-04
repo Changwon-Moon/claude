@@ -74,7 +74,7 @@ lawd=11740 umd=고덕동 type=59 apt="고덕그라시움"
 lawd=41465 umd=동천동 type=84 apt="동천센트럴자이"
 lawd=11530 umd=신도림동 type=59 apt="동아1"
 lawd=41210 umd=하안동 type=84 apt="광명 두산위브 트레지움"
-lawd=41173 umd=관양동 type=59 apt="공작아파트" force=1
+lawd=41173 umd=관양동 type=59 apt="공작아파트"
 lawd=41465 umd=풍덕천동 type=59 apt="삼익아파트" force=1
 lawd=41310 umd=인창동 type=59 apt="주공4-2" force=1
 lawd=41111 umd=조원동 type=59 apt="한일타운대림"
