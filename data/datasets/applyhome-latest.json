@@ -10,17 +10,71 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-04",
+    "collectedFor": "2026-12-05",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2968,
-      "APT 무순위/잔여세대": 1774
+      "APT 분양정보": 2971,
+      "APT 무순위/잔여세대": 1776
     },
     "unit": {
       "supply": "가구"
     }
   },
   "notices": [
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910313",
+      "name": "아크메르 동탄 99",
+      "areaName": "경기",
+      "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+      "supply": 371,
+      "noticeDate": "2026-12-02",
+      "receiptFrom": "2026-12-07",
+      "receiptTo": "2026-12-07",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2032-01",
+      "announceDate": "2026-12-10",
+      "builder": "케이비부동산신탁(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://아크메르동탄.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+      "score": 78,
+      "reasons": [
+        "수도권",
+        "371가구",
+        "무순위",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910312",
+      "name": "아크메르 동탄 95",
+      "areaName": "경기",
+      "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+      "supply": 182,
+      "noticeDate": "2026-12-02",
+      "receiptFrom": "2026-12-07",
+      "receiptTo": "2026-12-07",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2032-01",
+      "announceDate": "2026-12-10",
+      "builder": "케이비부동산신탁(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://아크메르동탄.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+      "score": 78,
+      "reasons": [
+        "수도권",
+        "182가구",
+        "무순위",
+        "D-2"
+      ]
+    },
     {
       "kind": "remndr",
       "pblancNo": "2026910308",
@@ -45,62 +99,8 @@
         "수도권",
         "37가구",
         "무순위",
-        "D-4",
+        "D-3",
         "롯데캐슬"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910313",
-      "name": "아크메르 동탄 99",
-      "areaName": "경기",
-      "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
-      "supply": 371,
-      "noticeDate": "2026-12-02",
-      "receiptFrom": "2026-12-07",
-      "receiptTo": "2026-12-07",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2032-01",
-      "announceDate": "2026-12-10",
-      "builder": "케이비부동산신탁(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://아크메르동탄.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
-      "score": 71,
-      "reasons": [
-        "수도권",
-        "371가구",
-        "무순위",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910312",
-      "name": "아크메르 동탄 95",
-      "areaName": "경기",
-      "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
-      "supply": 182,
-      "noticeDate": "2026-12-02",
-      "receiptFrom": "2026-12-07",
-      "receiptTo": "2026-12-07",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2032-01",
-      "announceDate": "2026-12-10",
-      "builder": "케이비부동산신탁(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://아크메르동탄.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
-      "score": 71,
-      "reasons": [
-        "수도권",
-        "182가구",
-        "무순위",
-        "D-3"
       ]
     },
     {
@@ -122,12 +122,45 @@
       "speculative": false,
       "homepage": null,
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-      "score": 65,
+      "score": 72,
       "reasons": [
         "수도권",
         "무순위",
-        "D-3",
+        "D-2",
         "e편한세상"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910309",
+      "name": "계양신도시 카이브 유보라",
+      "areaName": "인천",
+      "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+      "supply": 366,
+      "noticeDate": "2026-12-04",
+      "receiptFrom": "2026-12-09",
+      "receiptTo": "2026-12-09",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-08",
+      "announceDate": "2026-12-14",
+      "builder": "(주)반도건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.gy-bando.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
+      "blocks": 2,
+      "blockNames": [
+        "계양신도시 카이브 유보라(AC3BL)",
+        "계양신도시 카이브 유보라(AC4BL)"
+      ],
+      "score": 71,
+      "reasons": [
+        "수도권",
+        "366가구",
+        "무순위",
+        "D-4",
+        "2개 블록 합계"
       ]
     },
     {
@@ -179,7 +212,7 @@
       "score": 59,
       "reasons": [
         "1,165가구 대단지",
-        "D-5",
+        "D-4",
         "푸르지오",
         "분양가상한제"
       ]
@@ -207,7 +240,7 @@
       "reasons": [
         "수도권",
         "661가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -234,7 +267,7 @@
       "reasons": [
         "수도권",
         "726가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
       ]
     },
@@ -261,7 +294,7 @@
       "reasons": [
         "광역시",
         "507가구",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
@@ -288,7 +321,7 @@
       "reasons": [
         "광역시",
         "648가구",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
@@ -315,7 +348,65 @@
       "reasons": [
         "광역시",
         "818가구",
-        "D-5",
+        "D-4",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000595",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "areaName": "경기",
+      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+      "supply": 564,
+      "noticeDate": "2026-12-04",
+      "receiptFrom": "2026-12-16",
+      "receiptTo": "2026-12-17",
+      "specialFrom": "2026-12-14",
+      "rank1From": "2026-12-16",
+      "moveInYm": "2029-08",
+      "announceDate": "2026-12-23",
+      "builder": "라온건설(주)",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "http://yongin-raon.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+      "score": 48,
+      "reasons": [
+        "수도권",
+        "564가구",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000617",
+      "name": "의정부법조타운지구 공공분양주택",
+      "areaName": "경기",
+      "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+      "supply": 898,
+      "noticeDate": "2026-12-04",
+      "receiptFrom": "2026-12-15",
+      "receiptTo": "2026-12-18",
+      "specialFrom": null,
+      "rank1From": "2026-12-15",
+      "moveInYm": "2030-01",
+      "announceDate": "2027-01-05",
+      "builder": "디엘건설 주식회사, (주) 대림",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://apply.lh.or.kr/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+      "blocks": 2,
+      "blockNames": [
+        "의정부법조타운지구 S1블록 공공분양주택",
+        "의정부법조타운지구 S3블록 공공분양주택"
+      ],
+      "score": 48,
+      "reasons": [
+        "수도권",
+        "898가구",
+        "2개 블록 합계",
         "분양가상한제"
       ]
     },
@@ -342,7 +433,7 @@
       "reasons": [
         "수도권",
         "592가구",
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -368,7 +459,7 @@
       "reasons": [
         "광역시",
         "1,968가구 대단지",
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -393,33 +484,8 @@
       "score": 42,
       "reasons": [
         "562가구",
-        "D-5",
+        "D-4",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000589",
-      "name": "트리븐 가흥",
-      "areaName": "경북",
-      "address": "경상북도 영주시 가흥동 1059-10 일원",
-      "supply": 765,
-      "noticeDate": "2026-11-27",
-      "receiptFrom": "2026-12-03",
-      "receiptTo": "2026-12-04",
-      "specialFrom": "2026-12-02",
-      "rank1From": "2026-12-03",
-      "moveInYm": "2030-02",
-      "announceDate": "2026-12-10",
-      "builder": "두산에너빌리티(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.trivn-doosan-gaheung.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589",
-      "score": 37,
-      "reasons": [
-        "765가구",
-        "오늘 마감"
       ]
     },
     {
@@ -444,7 +510,7 @@
       "score": 36,
       "reasons": [
         "광역시",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
