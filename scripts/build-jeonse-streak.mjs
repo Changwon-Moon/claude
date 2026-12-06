@@ -28,7 +28,7 @@ const weekLabel = (key) => cal.label(key);
 const isoDate = (key) => cal.iso(key);
 
 /* 각 계열의 '마지막 주까지 이어진 연속 상승 run' */
-function currentRun(series) {
+function currentRun(series, { allowEnded = false } = {}) {
   const ks = Object.keys(series).sort();
   const v = ks.map((k) => series[k]);
   const runs = [];
@@ -38,17 +38,26 @@ function currentRun(series) {
     if (pubRate(i) > 0) { const base = i - 1; let j = i; while (j < ks.length && pubRate(j) > 0) j++; runs.push({ base, end: j - 1, weeks: (j - 1) - base }); i = j + 1; } else i++;
   }
   const last = ks.length - 1;
-  const run = runs.find((r) => r.end === last);
+  let run = runs.find((r) => r.end === last);
+  /* 2026-12-07: 매매가 94주에서 멈췄다(202649 −0.01%). 그 뒤엔 '마지막으로 끝난 구간'을 돌려준다 — ended 표시 */
+  const ended = !run && allowEnded;
+  if (ended) run = runs.at(-1);
   if (!run) throw new Error("마지막 주까지 이어진 상승 구간이 없다");
   const cumAt = (k) => (v[run.base + k] / v[run.base] - 1) * 100; // k=1..weeks
-  return { ks, v, run, cumAt, cum: r2(cumAt(run.weeks)) };
+  return { ks, v, run, cumAt, cum: r2(cumAt(run.weeks)), ended, lastK: last - run.base };
 }
 
-const mae = currentRun(d.mae[SEOUL]);
+const mae = currentRun(d.mae[SEOUL], { allowEnded: true });
 const jeon = currentRun(d.jeonse[SEOUL]);
+/* ── 갈림 국면(ENDED): 매매 연속 상승이 끊기고 전세만 이어질 때 ──
+ * 같은 주 바닥에서 출발한 두 계열이 갈라진 것이 이야기다 — '동반' 제목은 더 이상 사실이 아니다.
+ * x축은 전세 주수(N), 매매 곡선은 끊긴 뒤의 주까지 그려 '멈춘 자리'를 보여 준다. */
+const ENDED = mae.ended;
+if (ENDED && mae.ks[mae.run.base] !== jeon.ks[jeon.run.base]) throw new Error("매매가 멈췄는데 두 계열 바닥 주가 달라 갈림 프레임이 안 맞는다");
+const MAE_N = mae.run.weeks;                 // 매매 연속 상승 주수(끝난 기록)
 /* 연속 '주수' = **발표 건수(관측 개수)** — 달력 주수로 세던 2026-09-07 방식은 오판(보도값 초과). */
-const N = mae.run.weeks;
-if (jeon.run.weeks !== N) throw new Error(`매매(${N})·전세(${jeon.run.weeks}) 연속 주수가 달라 '동반' 프레임이 안 맞는다 — 제목을 바꾼다`);
+const N = ENDED ? jeon.run.weeks : mae.run.weeks;
+if (!ENDED && jeon.run.weeks !== N) throw new Error(`매매(${N})·전세(${jeon.run.weeks}) 연속 주수가 달라 '동반' 프레임이 안 맞는다 — 제목을 바꾼다`);
 /* 신선도 경고(비차단) — 최신주가 오래 묵으면 수집이 밀린 것. 확정은 confirm.mjs 게이트가 막는다. */
 { const _latest = mae.ks[mae.ks.length - 1], _age = Math.floor((Date.now() - mondayOf(_latest).getTime()) / 86400000);
   if (_age > 10) console.warn(`⚠️  주간지수가 ${_age}일 묵었다(최신주 ${_latest}) — 수집(reb-weekly-collect)이 밀렸는지 확인. 카드가 옛 주수로 나갈 수 있다.`); }
@@ -64,14 +73,16 @@ const RED = "#e5484d", COBALT = "#2e6bff", INK = "#141821", MUTE = "#9aa3af";
 const AXIS_X = 95, RIGHT = 915, TOP = 70, BASE = 560, VB_H = 625;   // 리드 확대(좌우 꽉참)에 맞춰 그래프 높이 낮춤
 const WMAX = N;
 /* y축 상한은 데이터에 맞춰 여유를 둔다 — 끝점이 천장에 붙지 않게(매매 카드와 동일 교정 2026-09-07) */
-const YMAX = Math.max(17, Math.ceil(Math.max(mae.cum, jeon.cum) + 1.5));
+const maeLastCum = r2(mae.cumAt(ENDED ? Math.min(N, mae.lastK) : mae.run.weeks));
+const YMAX = Math.max(17, Math.ceil(Math.max(mae.cum, maeLastCum, jeon.cum) + 1.5));
 const GRIDS = []; for (let g = 5; g < YMAX; g += 5) GRIDS.push(g);
 const xw = (w) => r1(AXIS_X + ((w - 1) / (WMAX - 1)) * (RIGHT - AXIS_X));
 const yp = (p) => r1(BASE - (p / YMAX) * (BASE - TOP));
 const y0 = yp(0);
 
-const curve = (o) => { const pts = []; for (let k = 1; k <= o.run.weeks; k++) pts.push(`${xw(k)},${yp(o.cumAt(k))}`); return pts; };
-const maeCurve = curve(mae), jeonCurve = curve(jeon);
+const curve = (o, upto = o.run.weeks) => { const pts = []; for (let k = 1; k <= upto; k++) pts.push(`${xw(k)},${yp(o.cumAt(k))}`); return pts; };
+const MAE_UPTO = ENDED ? Math.min(N, mae.lastK) : mae.run.weeks;
+const maeCurve = curve(mae, MAE_UPTO), jeonCurve = curve(jeon);
 
 const grid = GRIDS.map((p) => ({ x1: AXIS_X, x2: RIGHT, y: yp(p) }));
 const ylabels = [0, ...GRIDS].map((p) => ({ x: AXIS_X - 16, y: yp(p) + 9, text: `${p}` }));
@@ -79,20 +90,21 @@ const yunit = { x: AXIS_X - 16, y: TOP - 8, text: "(%)" };
 
 const areas = [
   { points: `${jeonCurve.join(" ")} ${xw(N)},${y0} ${xw(1)},${y0}`, fill: COBALT, opacity: 0.07 },
-  { points: `${maeCurve.join(" ")} ${xw(N)},${y0} ${xw(1)},${y0}`, fill: RED, opacity: 0.09 },
+  { points: `${maeCurve.join(" ")} ${xw(MAE_UPTO)},${y0} ${xw(1)},${y0}`, fill: RED, opacity: 0.09 },
 ];
 const polylines = [
   { points: jeonCurve.join(" "), color: COBALT, width: 7 },
   { points: maeCurve.join(" "), color: RED, width: 8 },
 ];
 const ex = xw(N);
-const mey = yp(mae.cum), jey = yp(jeon.cum);
+const mx = xw(MAE_UPTO);
+const mey = yp(ENDED ? maeLastCum : mae.cum), jey = yp(jeon.cum);
 const dots = [
   { x: ex, y: jey, color: COBALT, r: 16 },
-  { x: ex, y: mey, color: RED, r: 17 },
+  { x: mx, y: mey, color: RED, r: 17 },
 ];
 /* 끝점에서 두 값의 격차를 점선으로 잇는다(매매−전세 갭 = 동반 상승 속 매매 우위) */
-const vmarks = [
+const vmarks = ENDED ? [] : [
   { x: ex, y1: mey, y2: jey, color: MUTE },
 ];
 /* 값은 범례가 든다 — 두 곡선이 같은 x 로 끝나 곡선 위엔 겹치지 않게 띄울 자리가 없다.
@@ -102,9 +114,12 @@ const xlabels = [
   { x: AXIS_X, y: BASE + 46, text: "1주차", fill: MUTE, anchor: "start" }   /* y축 "0" 라벨과 겹침 방지(2026-09-07) */,
   { x: ex, y: BASE + 46, text: `${N}주`, fill: INK, anchor: "end" },
 ];
+const maeEndLabel = weekLabel(mae.ks[mae.run.end]);
 const legend = [
-  { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 156 },
-  { sx1: 118, sx2: 196, sy: 210, color: COBALT, tx: 214, ty: 200, text: `전세 +${jeon.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 246 },
+  ENDED
+    ? { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 ${MAE_N}주 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ ${maeEndLabel} (멈춤)`, sty: 156 }
+    : { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 156 },
+  { sx1: 118, sx2: 196, sy: 210, color: COBALT, tx: 214, ty: 200, text: ENDED ? `전세 ${N}주 +${jeon.cum.toFixed(2)}%` : `전세 +${jeon.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 246 },
 ];
 
 /* 그래프 뒤 서울시 공식 로고(저장소 자산)를 옅게 배경으로 — 매매 카드와 동일 상속 */
@@ -119,10 +134,13 @@ const card = {
   date,
   badge: `오늘의 주요 부동산 이슈 (${date.replace(/-/g, ".")})`,
   // 1째줄 = 리드(본줄의 절반·진회색·가운데, 서울 로고 얹음), 2째줄 = 본 제목(크게).
-  titleLead: { text: "서울 아파트 매매도 전세도", logo: { href: seoulHref } },
-  title: `<span class="tl">나란히 <span class="hi">${N}주 연속</span> 상승</span>`,
+  ...(ENDED
+    ? { titleLead: { text: `서울 아파트 매매는 ${MAE_N}주에서 멈췄다`, logo: { href: seoulHref } },
+        title: `<span class="tl">전세는 <span class="hi">${N}주 연속</span> 상승</span>` }
+    : { titleLead: { text: "서울 아파트 매매도 전세도", logo: { href: seoulHref } },
+        title: `<span class="tl">나란히 <span class="hi">${N}주 연속</span> 상승</span>` }),
   chart: { vb: `0 0 1000 ${VB_H}`, bgImage, wm, base: { y: y0, x1: AXIS_X, x2: RIGHT }, grid, areas, ylabels, yunit, vmarks, polylines, dots, vlabels, xlabels, legend },
-  note: `브레이크 없는 상승세, <b>언제까지</b> 지속될까요?`,
+  note: ENDED ? `매매는 숨 고르기, 전세는 <b>여전히</b> 오릅니다` : `브레이크 없는 상승세, <b>언제까지</b> 지속될까요?`,
   source: { name: "한국부동산원 주간 아파트가격동향" },
 };
 
@@ -131,4 +149,5 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "jeonse-streak.json"), JSON.stringify(card, null, 2) + "\n", "utf8");
 
 console.log(`jeonse-streak (매매·전세 동반) — 원자료 계산 · 기준일 ${date}`);
+if (ENDED) console.log(`   ⚡ 갈림 국면 — 매매 ${MAE_N}주로 멈춤(${maeEndLabel}까지, 최신 누적 +${maeLastCum}%) · 전세 ${N}주째 +${jeon.cum}%`);
 console.log(`   매매 ${N}주(발표 기준) 누적 +${mae.cum}% · 전세 ${N}주 누적 +${jeon.cum}% · 관측 ${mae.run.weeks}건 · 시작 ${startLabel} · 같은주바닥 ${sameBottom}`);
