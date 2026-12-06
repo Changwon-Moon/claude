@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "중구",
+    "lawdCd": "11140",
+    "dealYmd": "202610",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-06",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 261,
+    "jeonse": 108,
+    "wolse": 153,
+    "wolseRatio": 58.6,
+    "newTotal": 161,
+    "newJeonse": 53,
+    "newWolse": 108,
+    "newWolseRatio": 67.1,
+    "renewTotal": 97,
+    "renewJeonse": 54,
+    "renewWolse": 43,
+    "typedTotal": 258,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 108,
+      "depositSum": 7783110,
+      "areaSum": 8213.97,
+      "avgDeposit": 72065.83,
+      "avgArea": 76.06,
+      "perM2": 947.55,
+      "perPyeong": 3132.38,
+      "perPyeongSimple": 3219.07,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 27,
+        "avgDeposit": 81607.41,
+        "avgArea": 84.64
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 32,
+        "avgDeposit": 61441.56,
+        "avgArea": 59.77
+      }
+    }
+  }
+}

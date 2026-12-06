@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "수원시팔달구",
+    "lawdCd": "41115",
+    "dealYmd": "202610",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-06",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 392,
+    "jeonse": 224,
+    "wolse": 168,
+    "wolseRatio": 42.9,
+    "newTotal": 260,
+    "newJeonse": 129,
+    "newWolse": 131,
+    "newWolseRatio": 50.4,
+    "renewTotal": 123,
+    "renewJeonse": 90,
+    "renewWolse": 33,
+    "typedTotal": 383,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 224,
+      "depositSum": 8329683,
+      "areaSum": 14922.65,
+      "avgDeposit": 37186.08,
+      "avgArea": 66.62,
+      "perM2": 558.19,
+      "perPyeong": 1845.26,
+      "perPyeongSimple": 1831.75,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 54,
+        "avgDeposit": 49512.04,
+        "avgArea": 84.83
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 79,
+        "avgDeposit": 34122.78,
+        "avgArea": 59.69
+      }
+    }
+  }
+}

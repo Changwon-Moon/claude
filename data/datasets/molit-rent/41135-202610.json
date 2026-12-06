@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "성남시분당구",
+    "lawdCd": "41135",
+    "dealYmd": "202610",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-06",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 1204,
+    "jeonse": 640,
+    "wolse": 564,
+    "wolseRatio": 46.8,
+    "newTotal": 622,
+    "newJeonse": 324,
+    "newWolse": 298,
+    "newWolseRatio": 47.9,
+    "renewTotal": 557,
+    "renewJeonse": 300,
+    "renewWolse": 257,
+    "typedTotal": 1179,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 640,
+      "depositSum": 43994073,
+      "areaSum": 51422.9,
+      "avgDeposit": 68740.74,
+      "avgArea": 80.35,
+      "perM2": 855.53,
+      "perPyeong": 2828.21,
+      "perPyeongSimple": 2851.43,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 157,
+        "avgDeposit": 77062.18,
+        "avgArea": 84.67
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 78,
+        "avgDeposit": 52836.91,
+        "avgArea": 59.32
+      }
+    }
+  }
+}

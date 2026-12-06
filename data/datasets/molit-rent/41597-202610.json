@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "화성시동탄구",
+    "lawdCd": "41597",
+    "dealYmd": "202610",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-06",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 1686,
+    "jeonse": 625,
+    "wolse": 1061,
+    "wolseRatio": 62.9,
+    "newTotal": 819,
+    "newJeonse": 367,
+    "newWolse": 452,
+    "newWolseRatio": 55.2,
+    "renewTotal": 849,
+    "renewJeonse": 251,
+    "renewWolse": 598,
+    "typedTotal": 1668,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 625,
+      "depositSum": 30409226,
+      "areaSum": 50976.25,
+      "avgDeposit": 48654.76,
+      "avgArea": 81.56,
+      "perM2": 596.54,
+      "perPyeong": 1972.02,
+      "perPyeongSimple": 1985.09,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 265,
+        "avgDeposit": 49298.44,
+        "avgArea": 84.7
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 121,
+        "avgDeposit": 37421.82,
+        "avgArea": 59.66
+      }
+    }
+  }
+}

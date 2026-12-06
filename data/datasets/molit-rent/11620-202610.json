@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "관악구",
+    "lawdCd": "11620",
+    "dealYmd": "202610",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-06",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 428,
+    "jeonse": 148,
+    "wolse": 280,
+    "wolseRatio": 65.4,
+    "newTotal": 213,
+    "newJeonse": 73,
+    "newWolse": 140,
+    "newWolseRatio": 65.7,
+    "renewTotal": 210,
+    "renewJeonse": 75,
+    "renewWolse": 135,
+    "typedTotal": 423,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 148,
+      "depositSum": 8234085,
+      "areaSum": 11218.57,
+      "avgDeposit": 55635.71,
+      "avgArea": 75.8,
+      "perM2": 733.97,
+      "perPyeong": 2426.35,
+      "perPyeongSimple": 2502.85,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 52,
+        "avgDeposit": 61564.81,
+        "avgArea": 84.8
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 56,
+        "avgDeposit": 51659.2,
+        "avgArea": 59.76
+      }
+    }
+  }
+}
