@@ -1,9 +1,33 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1086줄
+- 대기열: 1088줄
 - 결과: **성공**
 
 ```
+
+── 동천디이스트 전용 84타입 (41465)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '동천디이스트' --umd '동천동' --type 84 --from 202001 --force
+
+동천디이스트 · 전용 84타입 · 41465 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41465-동천디이스트-84.json
+거래 있던 달 77/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 13.45억 (2026-11-17 · 전용 84.911㎡ 10층)
+🧹 force=1 을 지웠습니다 — lawd=41465 umd=동천동 type=84 apt="동천디이스트"
+
+── 수원시청역SKVIEW 전용 59타입 (41113)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41113 --apt '수원시청역SKVIEW' --umd '권선동' --type 59 --from 202001 --force
+
+수원시청역SKVIEW · 전용 59타입 · 41113 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41113-수원시청역SKVIEW-59.json
+거래 있던 달 52/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 6.94억 (2026-11-21 · 전용 59.94㎡ 13층)
+🧹 force=1 을 지웠습니다 — lawd=41113 umd=권선동 type=59 apt="수원시청역SKVIEW"
 
 ── 고덕그라시움 전용 59타입 (11740)
 
