@@ -1,9 +1,9 @@
 {
   "meta": {
-    "today": "2026-12-06",
-    "from": "2026-12-06",
+    "today": "2026-12-07",
+    "from": "2026-12-07",
     "days": 1,
-    "weekLabel": "2026-12-06 ~ 2026-12-06",
+    "weekLabel": "2026-12-07 ~ 2026-12-07",
     "note": "foundOn(확인한 날) 기준 주간. milestone 은 일간이 판정 시점의 직전 최고가로 계산한 값을 그대로 옮긴 것 — 여기서 다시 재지 않는다.",
     "baselineLabel": "2020년 이후",
     "types": [
@@ -21,7 +21,58 @@
   },
   "conceptB": {
     "title": "개별 카드 후보",
-    "count": 0,
-    "items": []
+    "count": 2,
+    "items": [
+      {
+        "foundOn": "2026-12-07",
+        "aptNm": "동천디이스트",
+        "umdNm": "동천동",
+        "jibun": "914",
+        "priceWon": 1345000000,
+        "priceManwon": 134500,
+        "area": 84.911,
+        "floor": 10,
+        "buildYear": 2007,
+        "date": "2026-11-17",
+        "dealingGbn": "중개거래",
+        "canceled": false,
+        "sggCd": "41465",
+        "type": "84",
+        "pyeong": "34평",
+        "lawdCd": "41465",
+        "gu": "용인시수지구",
+        "prevPeakManwon": 132500,
+        "prevPeakDate": "2026-11-28",
+        "gainPct": 1.509433962264151,
+        "milestone": null,
+        "hhld": 1334,
+        "kaptCode": "A44812014"
+      },
+      {
+        "foundOn": "2026-12-07",
+        "aptNm": "수원시청역SKVIEW",
+        "umdNm": "권선동",
+        "jibun": "1035",
+        "priceWon": 694000000,
+        "priceManwon": 69400,
+        "area": 59.94,
+        "floor": 13,
+        "buildYear": 2008,
+        "date": "2026-11-21",
+        "dealingGbn": "중개거래",
+        "canceled": false,
+        "sggCd": "41113",
+        "type": "59",
+        "pyeong": "25평",
+        "lawdCd": "41113",
+        "gu": "수원시권선구",
+        "prevPeakManwon": 64500,
+        "prevPeakDate": "2026-11-23",
+        "gainPct": 7.596899224806202,
+        "milestone": null,
+        "hhld": 1018,
+        "kaptCode": "A44182326"
+      }
+    ]
   }
 }
