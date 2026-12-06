@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-05",
+    "collectedFor": "2026-12-06",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2971,
@@ -21,6 +21,34 @@
     }
   },
   "notices": [
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910308",
+      "name": "화성 향남 롯데캐슬 시그니처",
+      "areaName": "경기",
+      "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+      "supply": 37,
+      "noticeDate": "2026-12-02",
+      "receiptFrom": "2026-12-08",
+      "receiptTo": "2026-12-08",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-12",
+      "announceDate": "2026-12-11",
+      "builder": "신영부동산신탁 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.hwaseong-lottecastlesignature.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+      "score": 82,
+      "reasons": [
+        "수도권",
+        "37가구",
+        "무순위",
+        "D-2",
+        "롯데캐슬"
+      ]
+    },
     {
       "kind": "remndr",
       "pblancNo": "2026910313",
@@ -45,7 +73,7 @@
         "수도권",
         "371가구",
         "무순위",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -72,35 +100,7 @@
         "수도권",
         "182가구",
         "무순위",
-        "D-2"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910308",
-      "name": "화성 향남 롯데캐슬 시그니처",
-      "areaName": "경기",
-      "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-      "supply": 37,
-      "noticeDate": "2026-12-02",
-      "receiptFrom": "2026-12-08",
-      "receiptTo": "2026-12-08",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-12",
-      "announceDate": "2026-12-11",
-      "builder": "신영부동산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.hwaseong-lottecastlesignature.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
-      "score": 75,
-      "reasons": [
-        "수도권",
-        "37가구",
-        "무순위",
-        "D-3",
-        "롯데캐슬"
+        "D-1"
       ]
     },
     {
@@ -126,7 +126,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-2",
+        "D-1",
         "e편한세상"
       ]
     },
@@ -159,7 +159,7 @@
         "수도권",
         "366가구",
         "무순위",
-        "D-4",
+        "D-3",
         "2개 블록 합계"
       ]
     },
@@ -212,7 +212,7 @@
       "score": 59,
       "reasons": [
         "1,165가구 대단지",
-        "D-4",
+        "D-3",
         "푸르지오",
         "분양가상한제"
       ]
@@ -240,7 +240,7 @@
       "reasons": [
         "수도권",
         "661가구",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
@@ -267,7 +267,7 @@
       "reasons": [
         "수도권",
         "726가구",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
@@ -294,7 +294,7 @@
       "reasons": [
         "광역시",
         "507가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -321,7 +321,7 @@
       "reasons": [
         "광역시",
         "648가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -348,7 +348,7 @@
       "reasons": [
         "광역시",
         "818가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -433,7 +433,7 @@
       "reasons": [
         "수도권",
         "592가구",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -459,7 +459,7 @@
       "reasons": [
         "광역시",
         "1,968가구 대단지",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -484,7 +484,7 @@
       "score": 42,
       "reasons": [
         "562가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -510,7 +510,7 @@
       "score": 36,
       "reasons": [
         "광역시",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
