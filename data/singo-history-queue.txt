@@ -84,7 +84,7 @@ lawd=11530 umd=구로동 type=84 apt="구로두산"
 lawd=41210 umd=하안동 type=59 apt="주공9"
 lawd=41310 umd=인창동 type=59 apt="주공1"
 lawd=41133 umd=하대원동 type=59 apt="아튼빌"
-lawd=41597 umd=영천동 type=59 apt="동탄역포레너스" force=1
+lawd=41597 umd=영천동 type=59 apt="동탄역포레너스"
 lawd=41360 umd=다산동 type=84 apt="다산리버펠리체1단지" force=1
 lawd=41597 umd=신동 type=56 apt="동탄2디에트르포레"
 
