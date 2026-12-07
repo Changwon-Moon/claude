@@ -77,7 +77,7 @@ lawd=41210 umd=철산동 type=84 apt="철산래미안자이"
 lawd=41597 umd=목동 type=84 apt="힐스테이트동탄"
 lawd=11500 umd=등촌동 type=59 apt="주공5"
 lawd=11230 umd=휘경동 type=84 apt="휘경리오포레아파트(1단지)"
-lawd=41210 umd=광명동 type=59 apt="광명한진타운" force=1
+lawd=41210 umd=광명동 type=59 apt="광명한진타운"
 lawd=41597 umd=석우동 type=88 apt="롯데캐슬"
 lawd=41210 umd=철산동 type=59 apt="도덕파크타운1단지" force=1
 lawd=11530 umd=구로동 type=84 apt="구로두산"
