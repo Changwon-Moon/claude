@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-06",
+    "collectedFor": "2026-12-07",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2971,
@@ -45,7 +45,7 @@
         "수도권",
         "37가구",
         "무순위",
-        "D-2",
+        "D-1",
         "롯데캐슬"
       ]
     },
@@ -73,7 +73,7 @@
         "수도권",
         "371가구",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -100,34 +100,7 @@
         "수도권",
         "182가구",
         "무순위",
-        "D-1"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026930049",
-      "name": "e편한세상 시흥장현 퍼스트베뉴",
-      "areaName": "경기",
-      "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
-      "supply": 1,
-      "noticeDate": "2026-12-02",
-      "receiptFrom": "2026-12-07",
-      "receiptTo": "2026-12-07",
-      "specialFrom": "2026-12-07",
-      "rank1From": null,
-      "moveInYm": "2027-03",
-      "announceDate": "2026-12-10",
-      "builder": "시흥도시공사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": null,
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-      "score": 72,
-      "reasons": [
-        "수도권",
-        "무순위",
-        "D-1",
-        "e편한세상"
+        "오늘 마감"
       ]
     },
     {
@@ -154,13 +127,67 @@
         "계양신도시 카이브 유보라(AC3BL)",
         "계양신도시 카이브 유보라(AC4BL)"
       ],
-      "score": 71,
+      "score": 78,
       "reasons": [
         "수도권",
         "366가구",
         "무순위",
-        "D-3",
+        "D-2",
         "2개 블록 합계"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026930049",
+      "name": "e편한세상 시흥장현 퍼스트베뉴",
+      "areaName": "경기",
+      "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+      "supply": 1,
+      "noticeDate": "2026-12-02",
+      "receiptFrom": "2026-12-07",
+      "receiptTo": "2026-12-07",
+      "specialFrom": "2026-12-07",
+      "rank1From": null,
+      "moveInYm": "2027-03",
+      "announceDate": "2026-12-10",
+      "builder": "시흥도시공사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+      "score": 72,
+      "reasons": [
+        "수도권",
+        "무순위",
+        "오늘 마감",
+        "e편한세상"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000592",
+      "name": "경북도청 푸르지오 퍼스티온",
+      "areaName": "경북",
+      "address": "경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL",
+      "supply": 1165,
+      "noticeDate": "2026-11-27",
+      "receiptFrom": "2026-12-08",
+      "receiptTo": "2026-12-09",
+      "specialFrom": "2026-12-07",
+      "rank1From": "2026-12-08",
+      "moveInYm": "2029-08",
+      "announceDate": "2026-12-15",
+      "builder": "(주)대우건설",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://prugio.com/hb/2026/firstion",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
+      "score": 66,
+      "reasons": [
+        "1,165가구 대단지",
+        "D-2",
+        "푸르지오",
+        "분양가상한제"
       ]
     },
     {
@@ -192,33 +219,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000592",
-      "name": "경북도청 푸르지오 퍼스티온",
-      "areaName": "경북",
-      "address": "경상북도 예천군 호명읍 경북도청신도시 2단계 B-10BL",
-      "supply": 1165,
-      "noticeDate": "2026-11-27",
-      "receiptFrom": "2026-12-08",
-      "receiptTo": "2026-12-09",
-      "specialFrom": "2026-12-07",
-      "rank1From": "2026-12-08",
-      "moveInYm": "2029-08",
-      "announceDate": "2026-12-15",
-      "builder": "(주)대우건설",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://prugio.com/hb/2026/firstion",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
-      "score": 59,
-      "reasons": [
-        "1,165가구 대단지",
-        "D-3",
-        "푸르지오",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000612",
       "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
       "areaName": "경기",
@@ -240,7 +240,7 @@
       "reasons": [
         "수도권",
         "661가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -267,7 +267,7 @@
       "reasons": [
         "수도권",
         "726가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -290,11 +290,11 @@
       "speculative": false,
       "homepage": "https://smartcity-l-sujain.kr/",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000573&pblancNo=2026000573",
-      "score": 48,
+      "score": 55,
       "reasons": [
         "광역시",
         "507가구",
-        "D-3",
+        "D-2",
         "분양가상한제"
       ]
     },
@@ -317,11 +317,11 @@
       "speculative": false,
       "homepage": "https://smartcity-l-sujain.kr/",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000571&pblancNo=2026000571",
-      "score": 48,
+      "score": 55,
       "reasons": [
         "광역시",
         "648가구",
-        "D-3",
+        "D-2",
         "분양가상한제"
       ]
     },
@@ -344,11 +344,89 @@
       "speculative": false,
       "homepage": "https://smartcity-l-sujain.kr/",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000570&pblancNo=2026000570",
-      "score": 48,
+      "score": 55,
       "reasons": [
         "광역시",
         "818가구",
-        "D-3",
+        "D-2",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000574",
+      "name": "송도 대광로제비앙 모아엘가",
+      "areaName": "인천",
+      "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
+      "supply": 592,
+      "noticeDate": "2026-11-27",
+      "receiptFrom": "2026-12-08",
+      "receiptTo": "2026-12-09",
+      "specialFrom": "2026-12-07",
+      "rank1From": "2026-12-08",
+      "moveInYm": "2030-01",
+      "announceDate": "2026-12-15",
+      "builder": "주식회사 대광건영,모아건설산업(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.송도대광로제비앙모아엘가.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
+      "score": 51,
+      "reasons": [
+        "수도권",
+        "592가구",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000588",
+      "name": "일광 THE S",
+      "areaName": "부산",
+      "address": "부산광역시 기장군 일광읍 이천리 345-1번지 일원",
+      "supply": 1968,
+      "noticeDate": "2026-11-27",
+      "receiptFrom": "2026-12-08",
+      "receiptTo": "2026-12-09",
+      "specialFrom": "2026-12-07",
+      "rank1From": "2026-12-08",
+      "moveInYm": "2029-07",
+      "announceDate": "2026-12-15",
+      "builder": "(주)동일스위트",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://일광더에스.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
+      "score": 50,
+      "reasons": [
+        "광역시",
+        "1,968가구 대단지",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000568",
+      "name": "사천선인지구 S4블록(한림풀에버)",
+      "areaName": "경남",
+      "address": "경상남도 사천시 사천선인 공공주택지구 S-4BL",
+      "supply": 562,
+      "noticeDate": "2026-11-26",
+      "receiptFrom": "2026-12-08",
+      "receiptTo": "2026-12-09",
+      "specialFrom": "2026-12-07",
+      "rank1From": "2026-12-08",
+      "moveInYm": "2029-11",
+      "announceDate": "2026-12-15",
+      "builder": "한림건설(주)",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://www.사천선인한림풀에버.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568",
+      "score": 49,
+      "reasons": [
+        "562가구",
+        "D-2",
         "분양가상한제"
       ]
     },
@@ -412,84 +490,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000574",
-      "name": "송도 대광로제비앙 모아엘가",
-      "areaName": "인천",
-      "address": "인천광역시 연수구 송도동 544 (송도국제도시 11공구 RC2BL)",
-      "supply": 592,
-      "noticeDate": "2026-11-27",
-      "receiptFrom": "2026-12-08",
-      "receiptTo": "2026-12-09",
-      "specialFrom": "2026-12-07",
-      "rank1From": "2026-12-08",
-      "moveInYm": "2030-01",
-      "announceDate": "2026-12-15",
-      "builder": "주식회사 대광건영,모아건설산업(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.송도대광로제비앙모아엘가.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574",
-      "score": 44,
-      "reasons": [
-        "수도권",
-        "592가구",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000588",
-      "name": "일광 THE S",
-      "areaName": "부산",
-      "address": "부산광역시 기장군 일광읍 이천리 345-1번지 일원",
-      "supply": 1968,
-      "noticeDate": "2026-11-27",
-      "receiptFrom": "2026-12-08",
-      "receiptTo": "2026-12-09",
-      "specialFrom": "2026-12-07",
-      "rank1From": "2026-12-08",
-      "moveInYm": "2029-07",
-      "announceDate": "2026-12-15",
-      "builder": "(주)동일스위트",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://일광더에스.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588",
-      "score": 43,
-      "reasons": [
-        "광역시",
-        "1,968가구 대단지",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000568",
-      "name": "사천선인지구 S4블록(한림풀에버)",
-      "areaName": "경남",
-      "address": "경상남도 사천시 사천선인 공공주택지구 S-4BL",
-      "supply": 562,
-      "noticeDate": "2026-11-26",
-      "receiptFrom": "2026-12-08",
-      "receiptTo": "2026-12-09",
-      "specialFrom": "2026-12-07",
-      "rank1From": "2026-12-08",
-      "moveInYm": "2029-11",
-      "announceDate": "2026-12-15",
-      "builder": "한림건설(주)",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://www.사천선인한림풀에버.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000568&pblancNo=2026000568",
-      "score": 42,
-      "reasons": [
-        "562가구",
-        "D-3",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000572",
       "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L8블록, 꽃나루마을 26단지)",
       "areaName": "세종",
@@ -507,10 +507,10 @@
       "speculative": false,
       "homepage": "https://smartcity-l-sujain.kr/",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000572&pblancNo=2026000572",
-      "score": 36,
+      "score": 43,
       "reasons": [
         "광역시",
-        "D-3",
+        "D-2",
         "분양가상한제"
       ]
     },
