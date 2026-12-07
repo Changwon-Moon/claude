@@ -1,9 +1,23 @@
 # 단지 가까운 역 — 마지막 실행
 
-- 대기열: 838줄
+- 대기열: 840줄
 - 결과: **실패**
 
 ```
+
+── A44517003
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A44517003
+
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
+
+── A10023650
+
+> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptStationCli.ts -- --kapt A10023650
+
+ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
 ⏭ 이미 있음 — data/datasets/apt-station/A10020950.json (다시 받으려면 force=1)
 
 ── A10024974
