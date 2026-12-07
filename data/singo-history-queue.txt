@@ -71,6 +71,23 @@
 # ⚡ 2026-12-04 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-05 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-07 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+# ⚡ 2026-12-08 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+lawd=41135 umd=판교동 type=84 apt="판교원마을9단지(한림풀에버)" force=1
+lawd=41210 umd=철산동 type=84 apt="철산래미안자이" force=1
+lawd=41597 umd=목동 type=84 apt="힐스테이트동탄" force=1
+lawd=11500 umd=등촌동 type=59 apt="주공5" force=1
+lawd=11230 umd=휘경동 type=84 apt="휘경리오포레아파트(1단지)" force=1
+lawd=41210 umd=광명동 type=59 apt="광명한진타운" force=1
+lawd=41597 umd=석우동 type=88 apt="롯데캐슬"
+lawd=41210 umd=철산동 type=59 apt="도덕파크타운1단지" force=1
+lawd=11530 umd=구로동 type=84 apt="구로두산"
+lawd=41210 umd=하안동 type=59 apt="주공9" force=1
+lawd=41310 umd=인창동 type=59 apt="주공1" force=1
+lawd=41133 umd=하대원동 type=59 apt="아튼빌" force=1
+lawd=41597 umd=영천동 type=59 apt="동탄역포레너스" force=1
+lawd=41360 umd=다산동 type=84 apt="다산리버펠리체1단지" force=1
+lawd=41597 umd=신동 type=56 apt="동탄2디에트르포레"
+
 lawd=41465 umd=동천동 type=84 apt="동천디이스트"
 lawd=41113 umd=권선동 type=59 apt="수원시청역SKVIEW"
 
