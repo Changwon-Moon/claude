@@ -5,13 +5,13 @@
     "aptNm": "힐스테이트동탄",
     "type": "84",
     "from": "202001",
-    "to": "202611",
-    "monthsTried": 83,
+    "to": "202612",
+    "monthsTried": 84,
     "monthsFailed": 0,
-    "monthsTraded": 70,
+    "monthsTraded": 71,
     "peak": {
-      "manwon": 118300,
-      "date": "2026-11-19",
+      "manwon": 126000,
+      "date": "2026-12-02",
       "area": 84.8479,
       "floor": 19
     },
@@ -760,10 +760,19 @@
     {
       "ym": "202611",
       "maxManwon": 118300,
-      "count": 3,
+      "count": 4,
       "area": 84.8479,
       "floor": 19,
       "date": "2026-11-19",
+      "ok": true
+    },
+    {
+      "ym": "202612",
+      "maxManwon": 126000,
+      "count": 2,
+      "area": 84.8479,
+      "floor": 19,
+      "date": "2026-12-02",
       "ok": true
     }
   ]
