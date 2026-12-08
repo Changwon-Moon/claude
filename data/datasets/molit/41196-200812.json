@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "gu": "부천시오정구",
+    "lawdCd": "41196",
+    "dealYmd": "200812",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 5,
+    "rawCount": 5,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "문화목화",
+      "umdNm": "원종동",
+      "jibun": "211",
+      "priceWon": 65000000,
+      "priceManwon": 6500,
+      "area": 40.86,
+      "floor": 2,
+      "buildYear": 1988,
+      "date": "2008-12-02",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41196"
+    },
+    {
+      "aptNm": "태양",
+      "umdNm": "원종동",
+      "jibun": "269-2",
+      "priceWon": 117000000,
+      "priceManwon": 11700,
+      "area": 48.6,
+      "floor": 1,
+      "buildYear": 1987,
+      "date": "2008-12-19",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41196"
+    },
+    {
+      "aptNm": "세창짜임",
+      "umdNm": "원종동",
+      "jibun": "468",
+      "priceWon": 260000000,
+      "priceManwon": 26000,
+      "area": 77.16,
+      "floor": 4,
+      "buildYear": 2004,
+      "date": "2008-12-01",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41196"
+    },
+    {
+      "aptNm": "동문2차",
+      "umdNm": "원종동",
+      "jibun": "67",
+      "priceWon": 232000000,
+      "priceManwon": 23200,
+      "area": 81.28,
+      "floor": 2,
+      "buildYear": 1991,
+      "date": "2008-12-10",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41196"
+    },
+    {
+      "aptNm": "동광모닝스카이1차",
+      "umdNm": "고강동",
+      "jibun": "306",
+      "priceWon": 235000000,
+      "priceManwon": 23500,
+      "area": 84.98,
+      "floor": 3,
+      "buildYear": 2007,
+      "date": "2008-12-05",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41196"
+    }
+  ]
+}
