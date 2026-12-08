@@ -1,9 +1,67 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1103줄
+- 대기열: 1108줄
 - 결과: **성공**
 
 ```
+
+── 푸른마을(신성) 전용 84타입 (41135)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41135 --apt '푸른마을(신성)' --umd '수내동' --type 84 --from 202001
+
+푸른마을(신성) · 전용 84타입 · 41135 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41135-푸른마을신성-84.json
+거래 있던 달 44/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 22억 (2026-12-05 · 전용 84.72㎡ 10층)
+
+── 상록마을(우성)1 전용 59타입 (41135)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41135 --apt '상록마을(우성)1' --umd '정자동' --type 59 --from 202001 --force
+
+상록마을(우성)1 · 전용 59타입 · 41135 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41135-상록마을우성1-59.json
+거래 있던 달 24/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 19.43억 (2026-11-25 · 전용 57.27㎡ 13층)
+🧹 force=1 을 지웠습니다 — lawd=41135 umd=정자동 type=59 apt="상록마을(우성)1"
+
+── 광교더포레스트 전용 84타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '광교더포레스트' --umd '하동' --type 84 --from 202001
+
+광교더포레스트 · 전용 84타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-광교더포레스트-84.json
+거래 있던 달 59/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 10.8억 (2026-11-24 · 전용 84.81㎡ 14층)
+
+── 공작아파트 전용 59타입 (41173)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41173 --apt '공작아파트' --umd '관양동' --type 59 --from 202001 --force
+
+공작아파트 · 전용 59타입 · 41173 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41173-공작아파트-59.json
+거래 있던 달 63/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 9.85억 (2026-11-18 · 전용 60㎡ 17층)
+🧹 force=1 을 지웠습니다 — lawd=41173 umd=관양동 type=59 apt="공작아파트"
+
+── 임광 전용 84타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '임광' --umd '매탄동' --type 84 --from 202001 --force
+
+임광 · 전용 84타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-임광-84.json
+거래 있던 달 71/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 6억 (2026-12-04 · 전용 84.95㎡ 10층)
+🧹 force=1 을 지웠습니다 — lawd=41117 umd=매탄동 type=84 apt="임광"
 
 ── 판교원마을9단지(한림풀에버) 전용 84타입 (41135)
 
