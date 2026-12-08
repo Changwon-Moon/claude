@@ -165,7 +165,7 @@
 | 키 | `ECOS_API_KEY` (Secrets, 이미 있음) |
 | 수집기 | `packages/collectors/src/ecosM2Cli.ts` (`pnpm --filter @wirit/collectors collect-ecos-m2`) |
 | 워크플로 | `.github/workflows/ecos-m2.yml` |
-| 거는 법 | `data/ecos-queue.txt` 에 한 줄 적어 푸시 |
+| 거는 법 | `data/ecos-queue.txt` 에 한 줄 적어 푸시 · **예약 매달 20일 10:13 KST**(2026-12-08 · 라온 앱이 구 M2 말잔 `legacyM2End` 를 받아 감) |
 | 산출 | `data/datasets/m2-monthly.json` · 기록 `data/ecos-m2-probe.md` |
 
 **세션에서는 `ecos.bok.or.kr` 이 egress 허용목록 밖이다.** 직접 부르지 말고 대기열을 쓴다.
