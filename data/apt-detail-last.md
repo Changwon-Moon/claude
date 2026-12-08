@@ -1,10 +1,25 @@
 # 단지 주차대수 — 마지막 실행
 
-- 대기열: 413줄
+- 대기열: 415줄
 - 결과: **성공**
-- ⚠️ 이번 실행은 **국토부에 붙지 않았습니다**(전부 이미 있음) — API 가 살아 있다는 증거로 쓰지 마세요
 
 ```
+
+── A46377908
+
+> @wirit/collectors@0.1.0 collect-apt-detail /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptDetailCli.ts -- --kapt A46377908
+
+/home/runner/work/claude/claude/data/datasets/apt-detail/A46377908.json
+A46377908 주차 지상 1623 + 지하 1541 = **3164대** (오퍼레이션 AptBasisInfoServiceV5/getAphusDtlInfoV5)
+
+── A44328006
+
+> @wirit/collectors@0.1.0 collect-apt-detail /home/runner/work/claude/claude/packages/collectors
+> tsx src/aptDetailCli.ts -- --kapt A44328006
+
+/home/runner/work/claude/claude/data/datasets/apt-detail/A44328006.json
+A44328006 주차 지상 7 + 지하 2617 = **2624대** (오퍼레이션 AptBasisInfoServiceV5/getAphusDtlInfoV5)
 ⏭ 이미 있음 — data/datasets/apt-detail/A44517003.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A10023650.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A47279408.json (다시 받으려면 force=1)
@@ -419,7 +434,6 @@
 ⏭ 이미 있음 — data/datasets/apt-detail/A13613008.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A44072212.json (다시 받으려면 force=1)
 
-실제로 받아 본 단지 0곳 · 이미 있어 건너뛴 것 413곳
-ⓘ 이번 실행은 **국토부에 한 번도 붙지 않았습니다** — 이 초록불은 API 가 살아 있다는 증거가 아닙니다.
+실제로 받아 본 단지 2곳 · 이미 있어 건너뛴 것 413곳
 ✅ 대기열 전 줄 완료
 ```
