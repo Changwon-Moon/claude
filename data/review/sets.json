@@ -5423,6 +5423,29 @@
         "singo-수원시청역SKVIEW-59-1207:ca4fa4a1a65b",
         "singo-동탄2디에트르포레-56:d54c0bb8247e"
       ]
+    },
+    {
+      "label": "singo-daily-2026-12-09",
+      "title": "🔥 12월 9일 신고가 5곳",
+      "cards": [
+        "singo-푸른마을신성-84",
+        "singo-상록마을우성1-59-1209",
+        "singo-광교더포레스트-84",
+        "singo-공작아파트-59-1209",
+        "singo-임광-84-1209"
+      ],
+      "caption": "singo-daily-2026-12-09",
+      "state": "오너 확정",
+      "note": "하루치 신고가를 **캐러셀 한 게시물**로 묶은 세트(오너 2026-08-25 \"하루에 제작되는 카드들은 1개로 묶어서\"). 장 순서는 **거래가 큰 순** — 첫 장이 표지다. 캐러셀 상한 30장. 흡수한 개별 세트 5개의 확정 md5 를 그대로 옮겨 담았다 — 확정 증거는 사라지지 않는다. 개별 캡션 파일은 지우지 않는다(카드별 사실 확인에 쓴다). 정기물이라 픽셀 기준값 미등록. / 오너 2026-12-09 확정 — 5장. 수내 푸른마을신성(이름·신성 신고명 전용) · 리치고 평 푸른마을신성84 31평 · 매탄 임광 가드 이어받음",
+      "pixelPolicy": "정기물 — data/datasets/singo-history/,data/datasets/molit,data/datasets/apt-station/,data/datasets/apt-detail/,data/datasets/apt-supply/ 갱신 시 다시 그려진다. pixel-baselines 에 넣지 않는다(같은 데이터면 같은 픽셀이라는 결정성으로 보증)",
+      "confirmedAt": "2026-12-09",
+      "confirmedMd5": [
+        "singo-푸른마을신성-84:e0842f036d87",
+        "singo-상록마을우성1-59-1209:97db853d9802",
+        "singo-광교더포레스트-84:45814b99f4c9",
+        "singo-공작아파트-59-1209:5b753f14c1ba",
+        "singo-임광-84-1209:31d571c905e6"
+      ]
     }
   ]
 }
