@@ -5,7 +5,7 @@
 
 ## 1. 101(통화/유동성) 하위 통계표
 
-- ❌ 통계표 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticTableList/RZMTHCJATO4KGK00OZBQ/json/kr/1/3000
+- ❌ 통계표 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticTableList/***/json/kr/1/3000
 
 ## 2. 후보 통계표(점수순)
 
@@ -13,10 +13,10 @@
 
 ## 3. 항목 목록 · M2 항목 선택
 
-- `101Y003` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/RZMTHCJATO4KGK00OZBQ/json/kr/1/500/101Y003
-- `101Y004` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/RZMTHCJATO4KGK00OZBQ/json/kr/1/500/101Y004
-- `101Y002` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/RZMTHCJATO4KGK00OZBQ/json/kr/1/500/101Y002
-- `101Y001` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/RZMTHCJATO4KGK00OZBQ/json/kr/1/500/101Y001
+- `101Y003` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/***/json/kr/1/500/101Y003
+- `101Y004` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/***/json/kr/1/500/101Y004
+- `101Y002` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/***/json/kr/1/500/101Y002
+- `101Y001` 항목 목록 실패: ECOS ERROR-602: 과도한 OpenAPI호출 (3분간 300회 이상)로 이용이 제한되었습니다. 30분 후 이용해주시기 바랍니다. — https://ecos.bok.or.kr/api/StatisticItemList/***/json/kr/1/500/101Y001
 
 
 ## 4. 결과

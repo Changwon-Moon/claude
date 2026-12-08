@@ -31,7 +31,11 @@ if (!KEY) {
 const START = "199801";
 
 const log: string[] = [];
+/* 키는 주소 **경로** 안에 들어가서(…/StatisticTableList/{키}/json…) redactUrl 이 못 가린다.
+   2026-12-08 기록 파일·Actions 로그에 키가 그대로 찍혀 공개 저장소에 올라간 것을 발견 — 나가는 글은 전부 여기서 가린다. */
+const hideKey = (s: string) => (KEY ? String(s).split(KEY).join("***") : String(s));
 function say(s: string) {
+  s = hideKey(s);
   console.log(s);
   log.push(s);
 }
@@ -40,7 +44,7 @@ async function getJson(url: string): Promise<any> {
   const text = await fetchText(url, { retries: 3, timeoutMs: 30000 });
   const data = JSON.parse(text);
   if (data?.RESULT?.CODE) {
-    throw new Error(`ECOS ${data.RESULT.CODE}: ${data.RESULT.MESSAGE} — ${redactUrl(url)}`);
+    throw new Error(`ECOS ${data.RESULT.CODE}: ${data.RESULT.MESSAGE} — ${hideKey(redactUrl(url))}`);
   }
   return data;
 }
