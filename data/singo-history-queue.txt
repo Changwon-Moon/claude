@@ -76,7 +76,7 @@
 lawd=41135 umd=수내동 type=84 apt="푸른마을(신성)"
 lawd=41135 umd=정자동 type=59 apt="상록마을(우성)1"
 lawd=41117 umd=하동 type=84 apt="광교더포레스트"
-lawd=41173 umd=관양동 type=59 apt="공작아파트" force=1
+lawd=41173 umd=관양동 type=59 apt="공작아파트"
 lawd=41117 umd=매탄동 type=84 apt="임광" force=1
 
 lawd=41135 umd=판교동 type=84 apt="판교원마을9단지(한림풀에버)"
