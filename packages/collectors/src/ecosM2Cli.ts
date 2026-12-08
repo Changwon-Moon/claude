@@ -367,6 +367,33 @@ async function main() {
   (dataset as any).legacyM2 = legacy;
   say("");
 
+  /* ── 구 M2 **말잔**(월말 잔액) — 라온 앱 「M2 미래가격」이 쓰는 계열 (2026-12-08)
+     라온은 한국은행 `[참고] 구 M2(말잔, 원계열)` BBGA16 을 분기 말 값으로 쓴다(오너가 처음 내려받아 준 파일과 같은 항목).
+     평잔(위 4b)과 다른 숫자다 — 말잔 표(161Y008)에서 이름으로 골라 따로 적는다. */
+  say("## 4c. 구 M2 말잔 — 라온 앱용");
+  say("");
+  const MAL = "161Y008";
+  let malItems = itemDump[MAL];
+  if (!malItems) {
+    try {
+      malItems = await listItems(MAL);
+    } catch (e) {
+      say(`- ❌ \`${MAL}\` 항목 목록 실패: ${(e as Error).message}`);
+      malItems = [];
+    }
+  }
+  const malItem = (malItems ?? []).find((it: any) => /구\s*M2/.test(String(it.name)) && /말잔/.test(String(it.name)) && /원계열/.test(String(it.name)));
+  let legacyEnd: { statCode: string; itemCode: string; itemName: string; series: Array<{ ym: string; value: number }> } | null = null;
+  if (!malItem) {
+    say(`- ⚠️ \`${MAL}\` 에서 \`[참고] 구 M2(말잔, 원계열)\` 항목을 못 찾았다`);
+  } else {
+    const r = await fetchSeries(MAL, malItem.code, end, "200301");
+    legacyEnd = { statCode: MAL, itemCode: malItem.code, itemName: malItem.name, series: r.points.map((p) => ({ ym: p.time, value: p.value })) };
+    say(`- \`${MAL}\`/\`${malItem.code}\` ${malItem.name} — ${r.points.length}개월 (${r.points[0]?.time}~${r.points[r.points.length - 1]?.time})`);
+  }
+  (dataset as any).legacyM2End = legacyEnd;
+  say("");
+
   say("## 5. 다른 표(구계열 포함)도 함께 받는다");
   say("");
   for (const f of found) {
