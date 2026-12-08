@@ -1,11 +1,25 @@
 # 단지 공급면적 — 마지막 실행
 
-- 성공 2건 · 실패 114건 · 미룸 0줄
+- 성공 0건 · 실패 114건 · 미룸 0줄
 - 결과는 Actions 로그가 아니라 이 파일과 data/datasets/apt-supply/ 에서 본다
-- 미리 채우기 오늘 몫 104/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
+- 미리 채우기 오늘 몫 207/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
 
 ```
-collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10024071 --area 84.8441`
+es/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10023196 --area 59.98
+
+::error::A10023196 의 지번 후보를 못 찾았습니다 — --jibun 으로 직접 주세요
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023196 --area 59.98`
+Exit status 1
+── A10024071 전용 84.8441
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10024071 --area 84.8441
+
+::error::A10024071 의 지번 후보를 못 찾았습니다 — --jibun 으로 직접 주세요
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10024071 --area 84.8441`
 Exit status 1
 ── A10024484 전용 59.8696
 
@@ -193,20 +207,6 @@ Exit status 1
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A46382916 --area 59.535`
 Exit status 1
-── A46377908 전용 59.78
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A46377908 --area 59.78
-
-▶ 수내푸른마을신성벽산쌍용 (A46377908) · 전용 59.78㎡ · 41135-10200 · 지번 후보 64, 271-3, 807, 73, 71
-   지번 64 (0064-0000) · 대지 → 줄 0개
-   지번 271-3 (0271-0003) · 대지 → 줄 0개
-   지번 807 (0807-0000) · 대지 → 줄 0개
-   지번 73 (0073-0000) · 대지 → 줄 3000개
-✅ /home/runner/work/claude/claude/data/datasets/apt-supply/A46377908-59.json
-   전유 59.78 + 주거공용 6.76 = 공급 66.54㎡ = 20.13평 → **20평**
-   표본: 316동 103호 (같은 전용 호 124개) · 전용률 89.8%
-     · 부대시설 / 계단.현관 [] 6.76
 ── A10026318 전용 59.32
 
 > @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
