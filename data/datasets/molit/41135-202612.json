@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "성남시분당구",
+    "lawdCd": "41135",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "매화마을(주공4)",
+      "umdNm": "야탑동",
+      "jibun": "211",
+      "priceWon": 770000000,
+      "priceManwon": 77000,
+      "area": 35.28,
+      "floor": 2,
+      "buildYear": 1993,
+      "date": "2026-12-04",
+      "dealingGbn": "직거래",
+      "canceled": false,
+      "sggCd": "41135"
+    },
+    {
+      "aptNm": "현대I-PARK1",
+      "umdNm": "정자동",
+      "jibun": "9",
+      "priceWon": 2550000000,
+      "priceManwon": 255000,
+      "area": 172.67,
+      "floor": 7,
+      "buildYear": 2003,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41135"
+    },
+    {
+      "aptNm": "파크타운(삼익)",
+      "umdNm": "수내동",
+      "jibun": "54",
+      "priceWon": 2370000000,
+      "priceManwon": 237000,
+      "area": 101.835,
+      "floor": 8,
+      "buildYear": 1993,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41135"
+    },
+    {
+      "aptNm": "한솔마을(4단지)(주공)",
+      "umdNm": "정자동",
+      "jibun": "102",
+      "priceWon": 1230000000,
+      "priceManwon": 123000,
+      "area": 41.85,
+      "floor": 3,
+      "buildYear": 1994,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41135"
+    }
+  ]
+}

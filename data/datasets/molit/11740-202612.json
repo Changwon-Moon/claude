@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "gu": "강동구",
+    "lawdCd": "11740",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 2,
+    "rawCount": 2,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "광남캐스빌(448-5)",
+      "umdNm": "성내동",
+      "jibun": "448-5",
+      "priceWon": 845000000,
+      "priceManwon": 84500,
+      "area": 84.39,
+      "floor": 4,
+      "buildYear": 2001,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11740"
+    },
+    {
+      "aptNm": "하이브2",
+      "umdNm": "천호동",
+      "jibun": "164-70",
+      "priceWon": 160000000,
+      "priceManwon": 16000,
+      "area": 15.3,
+      "floor": 16,
+      "buildYear": 2013,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11740"
+    }
+  ]
+}

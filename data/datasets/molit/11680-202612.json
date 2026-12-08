@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "gu": "강남구",
+    "lawdCd": "11680",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 5,
+    "rawCount": 5,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "은마",
+      "umdNm": "대치동",
+      "jibun": "316",
+      "priceWon": 3320000000,
+      "priceManwon": 332000,
+      "area": 84.43,
+      "floor": 8,
+      "buildYear": 1979,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11680"
+    },
+    {
+      "aptNm": "신현대9차",
+      "umdNm": "압구정동",
+      "jibun": "426",
+      "priceWon": 6600000000,
+      "priceManwon": 660000,
+      "area": 111.38,
+      "floor": 4,
+      "buildYear": 1982,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11680"
+    },
+    {
+      "aptNm": "신동아(22)",
+      "umdNm": "논현동",
+      "jibun": "22",
+      "priceWon": 2320000000,
+      "priceManwon": 232000,
+      "area": 84.52,
+      "floor": 2,
+      "buildYear": 1997,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11680"
+    },
+    {
+      "aptNm": "대우디오빌",
+      "umdNm": "역삼동",
+      "jibun": "720-25",
+      "priceWon": 745000000,
+      "priceManwon": 74500,
+      "area": 59.145,
+      "floor": 17,
+      "buildYear": 2002,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11680"
+    },
+    {
+      "aptNm": "강남상가",
+      "umdNm": "신사동",
+      "jibun": "510-11",
+      "priceWon": 1480000000,
+      "priceManwon": 148000,
+      "area": 150.45,
+      "floor": 5,
+      "buildYear": 1974,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11680"
+    }
+  ]
+}

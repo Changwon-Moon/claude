@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "gu": "성남시중원구",
+    "lawdCd": "41133",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 3,
+    "rawCount": 3,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "신흥역하늘채랜더스원3단지",
+      "umdNm": "중앙동",
+      "jibun": "3007",
+      "priceWon": 1390000000,
+      "priceManwon": 139000,
+      "area": 59.88,
+      "floor": 13,
+      "buildYear": 2022,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "선경2차",
+      "umdNm": "상대원동",
+      "jibun": "279-1",
+      "priceWon": 598000000,
+      "priceManwon": 59800,
+      "area": 49.98,
+      "floor": 11,
+      "buildYear": 1994,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "선경2차",
+      "umdNm": "상대원동",
+      "jibun": "279-1",
+      "priceWon": 595000000,
+      "priceManwon": 59500,
+      "area": 49.98,
+      "floor": 8,
+      "buildYear": 1994,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    }
+  ]
+}

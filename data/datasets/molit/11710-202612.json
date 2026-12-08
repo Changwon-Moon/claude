@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "송파구",
+    "lawdCd": "11710",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "더원센트럴",
+      "umdNm": "방이동",
+      "jibun": "48-3",
+      "priceWon": 250000000,
+      "priceManwon": 25000,
+      "area": 17.58,
+      "floor": 12,
+      "buildYear": 2020,
+      "date": "2026-12-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11710"
+    },
+    {
+      "aptNm": "에이메스더리버송파",
+      "umdNm": "삼전동",
+      "jibun": "38-11",
+      "priceWon": 805000000,
+      "priceManwon": 80500,
+      "area": 48.34,
+      "floor": 2,
+      "buildYear": 2018,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11710"
+    },
+    {
+      "aptNm": "송파파인타운7단지",
+      "umdNm": "장지동",
+      "jibun": "844",
+      "priceWon": 1950000000,
+      "priceManwon": 195000,
+      "area": 84.94,
+      "floor": 8,
+      "buildYear": 2007,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11710"
+    },
+    {
+      "aptNm": "송파시그니처롯데캐슬",
+      "umdNm": "거여동",
+      "jibun": "697",
+      "priceWon": 1860000000,
+      "priceManwon": 186000,
+      "area": 59.98,
+      "floor": 25,
+      "buildYear": 2021,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11710"
+    }
+  ]
+}

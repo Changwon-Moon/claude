@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "gu": "서대문구",
+    "lawdCd": "11410",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 2,
+    "rawCount": 2,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "천연뜨란채",
+      "umdNm": "천연동",
+      "jibun": "145",
+      "priceWon": 1230000000,
+      "priceManwon": 123000,
+      "area": 57.78,
+      "floor": 12,
+      "buildYear": 2006,
+      "date": "2026-12-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11410"
+    },
+    {
+      "aptNm": "유원하나",
+      "umdNm": "홍제동",
+      "jibun": "454",
+      "priceWon": 710000000,
+      "priceManwon": 71000,
+      "area": 82.35,
+      "floor": 10,
+      "buildYear": 1996,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11410"
+    }
+  ]
+}

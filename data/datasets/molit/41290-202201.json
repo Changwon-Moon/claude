@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "gu": "과천시",
+    "lawdCd": "41290",
+    "dealYmd": "202201",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 3,
+    "rawCount": 3,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "주공9",
+      "umdNm": "부림동",
+      "jibun": "41",
+      "priceWon": 1230000000,
+      "priceManwon": 123000,
+      "area": 47.3,
+      "floor": 1,
+      "buildYear": 1982,
+      "date": "2022-01-17",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    },
+    {
+      "aptNm": "래미안슈르",
+      "umdNm": "원문동",
+      "jibun": "4",
+      "priceWon": 1720000000,
+      "priceManwon": 172000,
+      "area": 84.964,
+      "floor": 9,
+      "buildYear": 2008,
+      "date": "2022-01-15",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    },
+    {
+      "aptNm": "래미안슈르",
+      "umdNm": "원문동",
+      "jibun": "4",
+      "priceWon": 1620000000,
+      "priceManwon": 162000,
+      "area": 84.946,
+      "floor": 16,
+      "buildYear": 2008,
+      "date": "2022-01-19",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "gu": "의왕시",
+    "lawdCd": "41430",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 6,
+    "rawCount": 6,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "의왕백운 해링턴 플레이스 2단지",
+      "umdNm": "학의동",
+      "jibun": "1107",
+      "priceWon": 910000000,
+      "priceManwon": 91000,
+      "area": 84.9404,
+      "floor": 5,
+      "buildYear": 2019,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    },
+    {
+      "aptNm": "반도보라빌리지2",
+      "umdNm": "내손동",
+      "jibun": "774",
+      "priceWon": 740000000,
+      "priceManwon": 74000,
+      "area": 84.805,
+      "floor": 8,
+      "buildYear": 2002,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    },
+    {
+      "aptNm": "의왕푸르지오포레움2블럭",
+      "umdNm": "삼동",
+      "jibun": "607",
+      "priceWon": 682000000,
+      "priceManwon": 68200,
+      "area": 59.9813,
+      "floor": 17,
+      "buildYear": 2020,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    },
+    {
+      "aptNm": "무궁화선경",
+      "umdNm": "오전동",
+      "jibun": "854",
+      "priceWon": 408000000,
+      "priceManwon": 40800,
+      "area": 84.985,
+      "floor": 1,
+      "buildYear": 1995,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    },
+    {
+      "aptNm": "백운밸리레이크포레4단지",
+      "umdNm": "학의동",
+      "jibun": "1152",
+      "priceWon": 640000000,
+      "priceManwon": 64000,
+      "area": 59.995,
+      "floor": 4,
+      "buildYear": 2020,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    },
+    {
+      "aptNm": "의왕백운 해링턴 플레이스 2단지",
+      "umdNm": "학의동",
+      "jibun": "1107",
+      "priceWon": 850000000,
+      "priceManwon": 85000,
+      "area": 84.9923,
+      "floor": 7,
+      "buildYear": 2019,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41430"
+    }
+  ]
+}

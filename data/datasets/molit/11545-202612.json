@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "gu": "금천구",
+    "lawdCd": "11545",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 3,
+    "rawCount": 3,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "덕산",
+      "umdNm": "가산동",
+      "jibun": "148-1",
+      "priceWon": 420000000,
+      "priceManwon": 42000,
+      "area": 59.97,
+      "floor": 4,
+      "buildYear": 1995,
+      "date": "2026-12-05",
+      "dealingGbn": "직거래",
+      "canceled": false,
+      "sggCd": "11545"
+    },
+    {
+      "aptNm": "탑스빌",
+      "umdNm": "시흥동",
+      "jibun": "268-46",
+      "priceWon": 447000000,
+      "priceManwon": 44700,
+      "area": 54.96,
+      "floor": 10,
+      "buildYear": 2002,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11545"
+    },
+    {
+      "aptNm": "우방",
+      "umdNm": "시흥동",
+      "jibun": "1011",
+      "priceWon": 500000000,
+      "priceManwon": 50000,
+      "area": 59.91,
+      "floor": 22,
+      "buildYear": 2002,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11545"
+    }
+  ]
+}

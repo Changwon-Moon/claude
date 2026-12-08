@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "gu": "과천시",
+    "lawdCd": "41290",
+    "dealYmd": "202202",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 1,
+    "rawCount": 1,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "래미안슈르",
+      "umdNm": "원문동",
+      "jibun": "4",
+      "priceWon": 1395000000,
+      "priceManwon": 139500,
+      "area": 59.973,
+      "floor": 6,
+      "buildYear": 2008,
+      "date": "2022-02-12",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    }
+  ]
+}

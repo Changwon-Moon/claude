@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "gu": "안양시만안구",
+    "lawdCd": "41171",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 6,
+    "rawCount": 6,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "성원1",
+      "umdNm": "안양동",
+      "jibun": "767",
+      "priceWon": 458000000,
+      "priceManwon": 45800,
+      "area": 59.73,
+      "floor": 8,
+      "buildYear": 1995,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    },
+    {
+      "aptNm": "대림한숲타운",
+      "umdNm": "박달동",
+      "jibun": "616-9",
+      "priceWon": 470000000,
+      "priceManwon": 47000,
+      "area": 84.988,
+      "floor": 5,
+      "buildYear": 2001,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    },
+    {
+      "aptNm": "관악산현대홈타운",
+      "umdNm": "석수동",
+      "jibun": "166",
+      "priceWon": 700000000,
+      "priceManwon": 70000,
+      "area": 84.404,
+      "floor": 1,
+      "buildYear": 2001,
+      "date": "2026-12-01",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    },
+    {
+      "aptNm": "코오롱하늘채",
+      "umdNm": "석수동",
+      "jibun": "786",
+      "priceWon": 740000000,
+      "priceManwon": 74000,
+      "area": 131.757,
+      "floor": 10,
+      "buildYear": 2010,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    },
+    {
+      "aptNm": "래미안안양메가트리아",
+      "umdNm": "안양동",
+      "jibun": "1393",
+      "priceWon": 1170000000,
+      "priceManwon": 117000,
+      "area": 84.7,
+      "floor": 8,
+      "buildYear": 2016,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    },
+    {
+      "aptNm": "진흥",
+      "umdNm": "안양동",
+      "jibun": "908-4",
+      "priceWon": 310000000,
+      "priceManwon": 31000,
+      "area": 67.68,
+      "floor": 4,
+      "buildYear": 1987,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41171"
+    }
+  ]
+}

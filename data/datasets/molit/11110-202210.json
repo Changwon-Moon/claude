@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "종로구",
+    "lawdCd": "11110",
+    "dealYmd": "202210",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "삼전솔하임2차",
+      "umdNm": "숭인동",
+      "jibun": "296-19",
+      "priceWon": 135000000,
+      "priceManwon": 13500,
+      "area": 16.67,
+      "floor": 5,
+      "buildYear": 2012,
+      "date": "2022-10-13",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11110"
+    },
+    {
+      "aptNm": "삼전솔하임4차",
+      "umdNm": "숭인동",
+      "jibun": "318-2",
+      "priceWon": 123500000,
+      "priceManwon": 12350,
+      "area": 15.09,
+      "floor": 17,
+      "buildYear": 2014,
+      "date": "2022-10-10",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11110"
+    },
+    {
+      "aptNm": "종로중흥S클래스",
+      "umdNm": "숭인동",
+      "jibun": "202-3",
+      "priceWon": 134000000,
+      "priceManwon": 13400,
+      "area": 17.811,
+      "floor": 14,
+      "buildYear": 2013,
+      "date": "2022-10-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11110"
+    },
+    {
+      "aptNm": "삼전솔하임4차",
+      "umdNm": "숭인동",
+      "jibun": "318-2",
+      "priceWon": 125000000,
+      "priceManwon": 12500,
+      "area": 15.09,
+      "floor": 17,
+      "buildYear": 2014,
+      "date": "2022-10-13",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11110"
+    }
+  ]
+}

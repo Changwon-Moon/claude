@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "gu": "과천시",
+    "lawdCd": "41290",
+    "dealYmd": "200707",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 1,
+    "rawCount": 1,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "주공8",
+      "umdNm": "부림동",
+      "jibun": "41",
+      "priceWon": 695000000,
+      "priceManwon": 69500,
+      "area": 73.02,
+      "floor": 7,
+      "buildYear": 1983,
+      "date": "2007-07-21",
+      "dealingGbn": "",
+      "canceled": false,
+      "sggCd": "41290"
+    }
+  ]
+}

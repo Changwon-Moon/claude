@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "gu": "성남시중원구",
+    "lawdCd": "41133",
+    "dealYmd": "202209",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 5,
+    "rawCount": 6,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "보미리전빌3",
+      "umdNm": "성남동",
+      "jibun": "2508",
+      "priceWon": 150000000,
+      "priceManwon": 15000,
+      "area": 34.1,
+      "floor": 12,
+      "buildYear": 2003,
+      "date": "2022-09-28",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "아튼빌",
+      "umdNm": "하대원동",
+      "jibun": "249",
+      "priceWon": 750000000,
+      "priceManwon": 75000,
+      "area": 84.99,
+      "floor": 16,
+      "buildYear": 2003,
+      "date": "2022-09-15",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "황송마을",
+      "umdNm": "금광동",
+      "jibun": "2450-1",
+      "priceWon": 500000000,
+      "priceManwon": 50000,
+      "area": 49.98,
+      "floor": 11,
+      "buildYear": 1993,
+      "date": "2022-09-14",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "황송마을",
+      "umdNm": "금광동",
+      "jibun": "2450-1",
+      "priceWon": 500000000,
+      "priceManwon": 50000,
+      "area": 49.98,
+      "floor": 11,
+      "buildYear": 1993,
+      "date": "2022-09-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    },
+    {
+      "aptNm": "중앙동힐스테이트2차",
+      "umdNm": "중앙동",
+      "jibun": "577",
+      "priceWon": 945000000,
+      "priceManwon": 94500,
+      "area": 120.6,
+      "floor": 6,
+      "buildYear": 2014,
+      "date": "2022-09-08",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41133"
+    }
+  ]
+}

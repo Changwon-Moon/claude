@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "과천시",
+    "lawdCd": "41290",
+    "dealYmd": "202208",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "주공4",
+      "umdNm": "별양동",
+      "jibun": "7",
+      "priceWon": 886800000,
+      "priceManwon": 88680,
+      "area": 60.83,
+      "floor": 10,
+      "buildYear": 1983,
+      "date": "2022-08-30",
+      "dealingGbn": "직거래",
+      "canceled": false,
+      "sggCd": "41290"
+    },
+    {
+      "aptNm": "래미안슈르",
+      "umdNm": "원문동",
+      "jibun": "4",
+      "priceWon": 1700000000,
+      "priceManwon": 170000,
+      "area": 116.99,
+      "floor": 11,
+      "buildYear": 2008,
+      "date": "2022-08-20",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    },
+    {
+      "aptNm": "래미안슈르",
+      "umdNm": "원문동",
+      "jibun": "4",
+      "priceWon": 1380000000,
+      "priceManwon": 138000,
+      "area": 84.961,
+      "floor": 18,
+      "buildYear": 2008,
+      "date": "2022-08-20",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    },
+    {
+      "aptNm": "과천위버필드",
+      "umdNm": "원문동",
+      "jibun": "10",
+      "priceWon": 1190000000,
+      "priceManwon": 119000,
+      "area": 46.01,
+      "floor": 2,
+      "buildYear": 2021,
+      "date": "2022-08-17",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41290"
+    }
+  ]
+}

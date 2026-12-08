@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "중랑구",
+    "lawdCd": "11260",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "용마금호타운",
+      "umdNm": "면목동",
+      "jibun": "494",
+      "priceWon": 551000000,
+      "priceManwon": 55100,
+      "area": 84.9,
+      "floor": 15,
+      "buildYear": 1992,
+      "date": "2026-12-02",
+      "dealingGbn": "직거래",
+      "canceled": false,
+      "sggCd": "11260"
+    },
+    {
+      "aptNm": "신내우디안1단지",
+      "umdNm": "신내동",
+      "jibun": "816",
+      "priceWon": 920000000,
+      "priceManwon": 92000,
+      "area": 101.65,
+      "floor": 4,
+      "buildYear": 2014,
+      "date": "2026-12-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11260"
+    },
+    {
+      "aptNm": "현대",
+      "umdNm": "면목동",
+      "jibun": "1502",
+      "priceWon": 830000000,
+      "priceManwon": 83000,
+      "area": 72.63,
+      "floor": 2,
+      "buildYear": 1994,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11260"
+    },
+    {
+      "aptNm": "사가정센트럴아이파크",
+      "umdNm": "면목동",
+      "jibun": "1545",
+      "priceWon": 1540000000,
+      "priceManwon": 154000,
+      "area": 84.87,
+      "floor": 22,
+      "buildYear": 2020,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11260"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "gu": "도봉구",
+    "lawdCd": "11320",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 4,
+    "rawCount": 4,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "동익미라벨",
+      "umdNm": "쌍문동",
+      "jibun": "285-5",
+      "priceWon": 410000000,
+      "priceManwon": 41000,
+      "area": 65.42,
+      "floor": 12,
+      "buildYear": 1987,
+      "date": "2026-12-05",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11320"
+    },
+    {
+      "aptNm": "청구아파트",
+      "umdNm": "방학동",
+      "jibun": "734",
+      "priceWon": 590000000,
+      "priceManwon": 59000,
+      "area": 84.97,
+      "floor": 5,
+      "buildYear": 1994,
+      "date": "2026-12-03",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11320"
+    },
+    {
+      "aptNm": "수산트리플",
+      "umdNm": "창동",
+      "jibun": "817",
+      "priceWon": 595000000,
+      "priceManwon": 59500,
+      "area": 59.86,
+      "floor": 5,
+      "buildYear": 2004,
+      "date": "2026-12-04",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11320"
+    },
+    {
+      "aptNm": "대우",
+      "umdNm": "창동",
+      "jibun": "804",
+      "priceWon": 680000000,
+      "priceManwon": 68000,
+      "area": 59.86,
+      "floor": 4,
+      "buildYear": 1995,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "11320"
+    }
+  ]
+}
