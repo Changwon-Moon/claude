@@ -23,6 +23,8 @@ const REGION_FILES: Record<string, string> = {
   // 지방은 2026-09-01 에 붙였다(학군지 카드의 『대한민국 학군지도』 지방 10곳).
   // 코드는 data/geo/korea-sgg-2026.geojson 의 lawd 를 코드가 그대로 옮긴 값이다.
   jibang: "lawd-jibang.json",
+  // 옛·통합 코드(부천시 41190, 2016년 전 부천 구 코드 등) — 과거 자료 전용. region=all 에서 빠진다(2026-12-08).
+  history: "lawd-history.json",
 };
 const loadCodes = (f: string) =>
   JSON.parse(readFileSync(join(HERE, "data", f), "utf8")).codes as Record<string, string>;
@@ -39,11 +41,11 @@ async function main() {
     process.exit(1);
   }
   const regionArg = arg("region") ?? "seoul";
-  const regions = regionArg === "all" ? Object.keys(REGION_FILES) : regionArg.split(",").map((s) => s.trim());
+  const regions = regionArg === "all" ? Object.keys(REGION_FILES).filter((r) => r !== "history") : regionArg.split(",").map((s) => s.trim());
   const LAWD: Record<string, string> = {};
   for (const r of regions) {
     const f = REGION_FILES[r];
-    if (!f) { console.error(`알 수 없는 region: ${r} (seoul|gyeonggi|incheon|jibang|all)`); process.exit(1); }
+    if (!f) { console.error(`알 수 없는 region: ${r} (seoul|gyeonggi|incheon|jibang|history|all)`); process.exit(1); }
     Object.assign(LAWD, loadCodes(f));
   }
   const guArg = arg("gu") ?? "강남구";
