@@ -59,7 +59,11 @@ async function main() {
   mkdirSync(outDir, { recursive: true });
 
   let ok = 0, skip = 0, failed = 0, totalTx = 0;
-  for (const gu of guList) {
+  /* 일일 호출 한도에 걸리면 **그 자리에서 접는다**(2026-12-08 · 백필 수집기와 같은 규칙).
+     전 기간 일괄 수집(구 × 252개월)은 하루 한도를 넘는다. 접지 않으면 남은 달마다 두 엔드포인트를
+     두드려 거절만 수천 번 쌓는다. 받은 달은 캐시로 남으니 **다음 날 같은 줄을 다시 밀면 이어 받는다.** */
+  let quotaHit = false;
+  outer: for (const gu of guList) {
     const code = LAWD[gu];
     if (!code) { console.warn(`⚠️ 알 수 없는 구: ${gu}`); failed++; continue; }
     for (const ym of months) {
@@ -90,12 +94,19 @@ async function main() {
         console.log(`✅ ${gu} ${ym} — 유효 ${trades.length}건 (원본 ${raw.length}) → ${code}-${ym}.json`);
         ok++; totalTx += trades.length;
       } catch (e) {
-        console.error(`❌ ${gu} ${ym}: ${e instanceof Error ? e.message : e}`);
+        const msg = e instanceof Error ? e.message : String(e);
+        console.error(`❌ ${gu} ${ym}: ${msg}`);
         failed++;
+        // 문구는 「등록되지 않은 서비스키」로 나오지만 실은 일일 한도다(2026-08-16d 실측 · DATA_REFRESH.md)
+        if (/SERVICE_KEY_IS_NOT_REGISTERED|LIMITED_NUMBER_OF_SERVICE_REQUESTS|rate limit exceeded|HTTP 429/i.test(msg)) {
+          quotaHit = true;
+          console.error(`⛔ 일일 호출 한도에 걸려 접습니다(키 문제 아님) — 받은 달은 캐시에 남았고, 내일 같은 줄을 다시 밀면 이어 받습니다.`);
+          break outer;
+        }
       }
     }
   }
-  console.log(`\n요약: 수집 ${ok} · 스킵 ${skip} · 실패 ${failed} · 거래 ${totalTx.toLocaleString()}건`);
+  console.log(`\n요약: 수집 ${ok} · 스킵 ${skip} · 실패 ${failed} · 거래 ${totalTx.toLocaleString()}건${quotaHit ? " · ⛔ 일일 한도로 중간에 접음" : ""}`);
   if (ok === 0 && failed > 0) process.exit(1);
 }
 
