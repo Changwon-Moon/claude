@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:49:09.653Z",
+  "generatedAt": "2026-12-08T23:36:43.599Z",
   "windowDays": 30,
   "scheduled": [
     {
@@ -8,12 +8,6 @@
       "cron": "55 16 * * *",
       "dueKst": "01:55",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "ok",
-          "at": "12:01",
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "ok",
@@ -88,6 +82,12 @@
         },
         {
           "day": "12-08",
+          "state": "ok",
+          "at": "15:25",
+          "delay": null
+        },
+        {
+          "day": "12-09",
           "state": "none",
           "at": null,
           "delay": null
@@ -95,8 +95,8 @@
       ],
       "medianDelay": null,
       "maxDelay": null,
-      "lastRun": "2026-12-08",
-      "lastOk": "2026-12-08",
+      "lastRun": "2026-12-09",
+      "lastOk": "2026-12-09",
       "okDaysAgo": 0
     },
     {
@@ -105,12 +105,6 @@
       "cron": "10 20 8 * *",
       "dueKst": "05:10",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "none",
-          "at": null,
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "none",
@@ -188,6 +182,12 @@
           "state": "none",
           "at": null,
           "delay": null
+        },
+        {
+          "day": "12-09",
+          "state": "none",
+          "at": null,
+          "delay": null
         }
       ],
       "medianDelay": null,
@@ -202,12 +202,6 @@
       "cron": "10 22 * * *",
       "dueKst": "07:10",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "ok",
-          "at": "18:42",
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "ok",
@@ -282,6 +276,12 @@
         },
         {
           "day": "12-08",
+          "state": "ok",
+          "at": "20:46",
+          "delay": null
+        },
+        {
+          "day": "12-09",
           "state": "none",
           "at": null,
           "delay": null
@@ -289,8 +289,105 @@
       ],
       "medianDelay": null,
       "maxDelay": null,
-      "lastRun": "2026-12-07",
-      "lastOk": "2026-12-07",
+      "lastRun": "2026-12-08",
+      "lastOk": "2026-12-08",
+      "okDaysAgo": 0
+    },
+    {
+      "file": "ecos-m2.yml",
+      "name": "ECOS M2 수집 (probe+collect)",
+      "cron": "13 1 20 * *",
+      "dueKst": "10:13",
+      "dots": [
+        {
+          "day": "11-26",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "11-27",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "11-28",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "11-29",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "11-30",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-01",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-02",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-03",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-04",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-05",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-06",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-07",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-08",
+          "state": "none",
+          "at": null,
+          "delay": null
+        },
+        {
+          "day": "12-09",
+          "state": "none",
+          "at": null,
+          "delay": null
+        }
+      ],
+      "medianDelay": null,
+      "maxDelay": null,
+      "lastRun": "2026-12-09",
+      "lastOk": "2026-12-09",
       "okDaysAgo": 0
     },
     {
@@ -299,12 +396,6 @@
       "cron": "20 1 1 * *",
       "dueKst": "10:20",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "none",
-          "at": null,
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "none",
@@ -382,13 +473,19 @@
           "state": "none",
           "at": null,
           "delay": null
+        },
+        {
+          "day": "12-09",
+          "state": "none",
+          "at": null,
+          "delay": null
         }
       ],
       "medianDelay": null,
       "maxDelay": null,
       "lastRun": "2026-12-02",
       "lastOk": "2026-12-02",
-      "okDaysAgo": 6
+      "okDaysAgo": 7
     },
     {
       "file": "reb-weekly-collect.yml",
@@ -396,12 +493,6 @@
       "cron": "37 1 * * 5",
       "dueKst": "10:37",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "none",
-          "at": null,
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "none",
@@ -479,13 +570,19 @@
           "state": "none",
           "at": null,
           "delay": null
+        },
+        {
+          "day": "12-09",
+          "state": "none",
+          "at": null,
+          "delay": null
         }
       ],
       "medianDelay": null,
       "maxDelay": null,
       "lastRun": "2026-12-04",
       "lastOk": "2026-12-04",
-      "okDaysAgo": 3
+      "okDaysAgo": 4
     },
     {
       "file": "month-backfill.yml",
@@ -493,12 +590,6 @@
       "cron": "40 1 * * *",
       "dueKst": "10:40",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "ok",
-          "at": "19:22",
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "ok",
@@ -573,6 +664,12 @@
         },
         {
           "day": "12-08",
+          "state": "ok",
+          "at": "21:19",
+          "delay": null
+        },
+        {
+          "day": "12-09",
           "state": "none",
           "at": null,
           "delay": null
@@ -580,8 +677,8 @@
       ],
       "medianDelay": null,
       "maxDelay": null,
-      "lastRun": "2026-12-07",
-      "lastOk": "2026-12-07",
+      "lastRun": "2026-12-08",
+      "lastOk": "2026-12-08",
       "okDaysAgo": 0
     },
     {
@@ -590,12 +687,6 @@
       "cron": "0 2 * * *",
       "dueKst": "11:00",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "ok",
-          "at": "19:56",
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "ok",
@@ -670,6 +761,12 @@
         },
         {
           "day": "12-08",
+          "state": "ok",
+          "at": "21:54",
+          "delay": null
+        },
+        {
+          "day": "12-09",
           "state": "none",
           "at": null,
           "delay": null
@@ -677,8 +774,8 @@
       ],
       "medianDelay": null,
       "maxDelay": null,
-      "lastRun": "2026-12-07",
-      "lastOk": "2026-12-07",
+      "lastRun": "2026-12-08",
+      "lastOk": "2026-12-08",
       "okDaysAgo": 0
     },
     {
@@ -687,12 +784,6 @@
       "cron": "23 2 12 1,4,7,10 *",
       "dueKst": "11:23",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "none",
-          "at": null,
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "none",
@@ -770,6 +861,12 @@
           "state": "none",
           "at": null,
           "delay": null
+        },
+        {
+          "day": "12-09",
+          "state": "none",
+          "at": null,
+          "delay": null
         }
       ],
       "medianDelay": null,
@@ -784,12 +881,6 @@
       "cron": "37 2 17 1,7 *",
       "dueKst": "11:37",
       "dots": [
-        {
-          "day": "11-25",
-          "state": "ok",
-          "at": "18:49",
-          "delay": null
-        },
         {
           "day": "11-26",
           "state": "ok",
@@ -864,15 +955,21 @@
         },
         {
           "day": "12-08",
+          "state": "ok",
+          "at": "13:19",
+          "delay": null
+        },
+        {
+          "day": "12-09",
           "state": "late",
-          "at": "00:11",
-          "delay": 754
+          "at": "01:38",
+          "delay": 841
         }
       ],
-      "medianDelay": 754,
-      "maxDelay": 754,
-      "lastRun": "2026-12-08",
-      "lastOk": "2026-12-08",
+      "medianDelay": 841,
+      "maxDelay": 841,
+      "lastRun": "2026-12-09",
+      "lastOk": "2026-12-09",
       "okDaysAgo": 0
     }
   ],
@@ -980,16 +1077,6 @@
     {
       "file": "kr-market.yml",
       "name": "국내 증시 수집 (코스피·코스닥)",
-      "lastRun": null,
-      "daysAgo": null,
-      "lastOk": null,
-      "okDaysAgo": null,
-      "fails30": 0,
-      "runs30": 0
-    },
-    {
-      "file": "molit-collect.yml",
-      "name": "실거래 수집 (국토부)",
       "lastRun": null,
       "daysAgo": null,
       "lastOk": null,
@@ -1178,22 +1265,12 @@
       "runs30": 0
     },
     {
-      "file": "ecos-m2.yml",
-      "name": "ECOS M2 수집 (probe+collect)",
-      "lastRun": "2026-11-17",
-      "daysAgo": 20,
-      "lastOk": "2026-11-17",
-      "okDaysAgo": 20,
-      "fails30": 0,
-      "runs30": 2
-    },
-    {
       "file": "reb-collect.yml",
       "name": "전세·월세 지수 수집 (한국부동산원)",
       "lastRun": "2026-11-17",
-      "daysAgo": 20,
+      "daysAgo": 21,
       "lastOk": "2026-11-17",
-      "okDaysAgo": 20,
+      "okDaysAgo": 21,
       "fails30": 0,
       "runs30": 2
     },
@@ -1201,9 +1278,9 @@
       "file": "silv-collect.yml",
       "name": "분양권전매 실거래 수집 (국토부)",
       "lastRun": "2026-11-23",
-      "daysAgo": 15,
+      "daysAgo": 16,
       "lastOk": "2026-11-23",
-      "okDaysAgo": 15,
+      "okDaysAgo": 16,
       "fails30": 0,
       "runs30": 1
     },
@@ -1211,9 +1288,9 @@
       "file": "apt-area-probe.yml",
       "name": "공급면적 탐침 (K-apt 전용률 · 건축물대장 실측)",
       "lastRun": "2026-11-28",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "lastOk": "2026-11-28",
-      "okDaysAgo": 9,
+      "okDaysAgo": 10,
       "fails30": 0,
       "runs30": 1
     },
@@ -1231,7 +1308,7 @@
       "file": "apt-supply-area.yml",
       "name": "단지 공급면적 (카드 평 표기용)",
       "lastRun": "2026-12-03",
-      "daysAgo": 4,
+      "daysAgo": 5,
       "lastOk": null,
       "okDaysAgo": null,
       "fails30": 1,
@@ -1241,7 +1318,7 @@
       "file": "apt-supply-retry.yml",
       "name": "공급면적 — 자동 재시도",
       "lastRun": "2026-12-03",
-      "daysAgo": 4,
+      "daysAgo": 5,
       "lastOk": null,
       "okDaysAgo": null,
       "fails30": 1,
@@ -1251,9 +1328,9 @@
       "file": "auto-produce.yml",
       "name": "데이터 바뀌면 카드 자동 재생산",
       "lastRun": "2026-12-03",
-      "daysAgo": 4,
+      "daysAgo": 5,
       "lastOk": "2026-12-03",
-      "okDaysAgo": 4,
+      "okDaysAgo": 5,
       "fails30": 2,
       "runs30": 5
     },
@@ -1261,9 +1338,9 @@
       "file": "main-type-census.yml",
       "name": "주력 타입 정하기 (59·84 없는 단지 · 거래량 최다)",
       "lastRun": "2026-12-03",
-      "daysAgo": 4,
+      "daysAgo": 5,
       "lastOk": "2026-12-03",
-      "okDaysAgo": 4,
+      "okDaysAgo": 5,
       "fails30": 1,
       "runs30": 3
     },
@@ -1271,9 +1348,9 @@
       "file": "apt-station.yml",
       "name": "단지 가까운 역 (카드 뱃지용)",
       "lastRun": "2026-12-05",
-      "daysAgo": 3,
+      "daysAgo": 4,
       "lastOk": "2026-12-04",
-      "okDaysAgo": 3,
+      "okDaysAgo": 4,
       "fails30": 10,
       "runs30": 12
     },
@@ -1281,36 +1358,46 @@
       "file": "molit-rent-collect.yml",
       "name": "전월세 실거래 수집 (국토부)",
       "lastRun": "2026-12-07",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "lastOk": "2026-12-07",
-      "okDaysAgo": 1,
+      "okDaysAgo": 2,
       "fails30": 0,
       "runs30": 1
     },
     {
       "file": "guard.yml",
       "name": "문지기 (guard)",
+      "lastRun": "2026-12-09",
+      "daysAgo": 0,
+      "lastOk": "2026-12-09",
+      "okDaysAgo": 0,
+      "fails30": 0,
+      "runs30": 71
+    },
+    {
+      "file": "molit-collect.yml",
+      "name": "실거래 수집 (국토부)",
       "lastRun": "2026-12-08",
       "daysAgo": 0,
       "lastOk": "2026-12-08",
       "okDaysAgo": 0,
       "fails30": 0,
-      "runs30": 64
+      "runs30": 3
     },
     {
       "file": "singo-prep.yml",
       "name": "신고가 재료 미리 걸기 (아침 판정 직후)",
-      "lastRun": "2026-12-08",
+      "lastRun": "2026-12-09",
       "daysAgo": 0,
       "lastOk": "2026-11-30",
       "okDaysAgo": 8,
-      "fails30": 67,
+      "fails30": 75,
       "runs30": 100
     },
     {
       "file": "singo-retry.yml",
       "name": "오늘의 신고가 — 자동 재시도",
-      "lastRun": "2026-12-08",
+      "lastRun": "2026-12-09",
       "daysAgo": 0,
       "lastOk": null,
       "okDaysAgo": null,
@@ -1320,12 +1407,12 @@
     {
       "file": "tower-deploy.yml",
       "name": "관제탑 배포 (Cloudflare)",
-      "lastRun": "2026-12-08",
+      "lastRun": "2026-12-09",
       "daysAgo": 0,
       "lastOk": null,
       "okDaysAgo": null,
-      "fails30": 44,
-      "runs30": 60
+      "fails30": 45,
+      "runs30": 61
     }
   ]
 }
