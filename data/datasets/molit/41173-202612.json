@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "gu": "안양시동안구",
+    "lawdCd": "41173",
+    "dealYmd": "202612",
+    "source": "국토교통부 아파트 매매 실거래가 상세자료 (getRTMSDataSvcAptTradeDev)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-08",
+    "count": 2,
+    "rawCount": 2,
+    "verified": true,
+    "note": "API 응답 원본을 코드로 정규화(해제 거래 제외). 1차 출처."
+  },
+  "trades": [
+    {
+      "aptNm": "정화",
+      "umdNm": "호계동",
+      "jibun": "970-21",
+      "priceWon": 227000000,
+      "priceManwon": 22700,
+      "area": 36.72,
+      "floor": 5,
+      "buildYear": 1983,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41173"
+    },
+    {
+      "aptNm": "대림e-편한세상",
+      "umdNm": "호계동",
+      "jibun": "813",
+      "priceWon": 825000000,
+      "priceManwon": 82500,
+      "area": 84.846,
+      "floor": 19,
+      "buildYear": 2003,
+      "date": "2026-12-02",
+      "dealingGbn": "중개거래",
+      "canceled": false,
+      "sggCd": "41173"
+    }
+  ]
+}
