@@ -69,13 +69,21 @@ for (const c of cand.values()) {
   const lat = +doc.y, lng = +doc.x;
   const st = stations.map((s) => ({ ...s, d: hav(lat, lng, s.lat, s.lng) })).sort((a, b) => a.d - b.d)[0];
   // 급지 = 반경 안에서 가장 가까운 「역 라평이 있는 역」(역 라평 표의 좌표 — 역 목록 csv 에 없는 새 역도 있다: 다산·강일·하남시청 …)
-  const lvSt = Object.entries(LEVEL).map(([name, v]) => ({ name, level: v.level, d: hav(lat, lng, v.lat, v.lng) }))
-    .sort((a, b) => a.d - b.d)[0];
+  const lvAll = Object.entries(LEVEL).map(([name, v]) => ({ name, level: v.level, d: hav(lat, lng, v.lat, v.lng) }))
+    .sort((a, b) => a.d - b.d);
+  const lvSt = lvAll[0];
   c.geo = { lat, lng, b_code: doc.address.b_code, bun: doc.address.main_address_no, ji: doc.address.sub_address_no || "0",
             mountain: doc.address.mountain_yn === "Y", address: doc.address.address_name, road: doc.road_address?.address_name ?? null };
   c.station = { name: lvSt.name, dist: Math.round(lvSt.d), level: lvSt.level,
                 nearest: { name: st.name, line: st.line, dist: Math.round(Math.min(st.d, lvSt.d)) } };
   if (lvSt.d <= MAX_DIST && lvSt.level >= MIN_LEVEL) near.push(c);
+  else if (st.d <= MAX_DIST && lvSt.d > MAX_DIST && lvSt.d <= 1500 && lvSt.level >= MIN_LEVEL) {
+    // 역은 반경 안에 있는데 그 역에 역 라평이 없다(마곡나루·역삼·문정처럼 아파트가 적은 업무지구 역).
+    // 빼지 않고, 1.5km 안 가장 가까운 「역 라평 있는 역」을 급지 참고로 붙여 표시한다(오너 확인용).
+    c.station = { name: st.name, dist: Math.round(st.d), level: null, noLevel: true,
+                  ref: { name: lvSt.name, dist: Math.round(lvSt.d), level: lvSt.level } };
+    near.push(c);
+  }
   if (i % 100 === 0) console.log(`  좌표 ${i}/${cand.size} · 역 ${MAX_DIST}m 안 ${near.length}곳`);
 }
 console.log(`좌표 못 찾음 ${miss}곳 · 역 ${MAX_DIST}m 안 · 역 라평 ${MIN_LEVEL} 이상 ${near.length}곳`);
