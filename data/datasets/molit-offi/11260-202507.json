@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11260",
+  "dealYmd": "202507",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "성진쉐르빌",
+   "umdNm": "면목동",
+   "jibun": "634-43",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 38.75,
+   "priceManwon": 29000,
+   "floor": 5,
+   "buildYear": 2020,
+   "date": "2025-07-28",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "미소플러스",
+   "umdNm": "면목동",
+   "jibun": "131-39",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 82.03,
+   "priceManwon": 57900,
+   "floor": 6,
+   "buildYear": 2023,
+   "date": "2025-07-25",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "디아뜨갤러리",
+   "umdNm": "신내동",
+   "jibun": "648",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 35.1,
+   "priceManwon": 15000,
+   "floor": 4,
+   "buildYear": 2003,
+   "date": "2025-07-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "대종 팰리스",
+   "umdNm": "망우동",
+   "jibun": "518-35",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 63.97,
+   "priceManwon": 41000,
+   "floor": 4,
+   "buildYear": 2021,
+   "date": "2025-07-05",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "엘리어트하우스",
+   "umdNm": "신내동",
+   "jibun": "644",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 29.69,
+   "priceManwon": 9000,
+   "floor": 4,
+   "buildYear": 2003,
+   "date": "2025-07-07",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "신내역 프라디움 더 테라스",
+   "umdNm": "망우동",
+   "jibun": "584",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 84.3218,
+   "priceManwon": 61000,
+   "floor": 21,
+   "buildYear": 2023,
+   "date": "2025-07-07",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

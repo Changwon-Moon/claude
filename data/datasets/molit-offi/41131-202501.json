@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "41131",
+  "dealYmd": "202501",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "더하우스 스테이션Ⅱ",
+   "umdNm": "신흥동",
+   "jibun": "2563",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 68.72,
+   "priceManwon": 36000,
+   "floor": 6,
+   "buildYear": 2020,
+   "date": "2025-01-21",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "위례 한화 오벨리스크 센트럴스퀘어",
+   "umdNm": "창곡동",
+   "jibun": "505",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 44.46,
+   "priceManwon": 45000,
+   "floor": 16,
+   "buildYear": 2017,
+   "date": "2025-01-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "남위례역 푸르지오 시티",
+   "umdNm": "창곡동",
+   "jibun": "560-1",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 35.433,
+   "priceManwon": 34600,
+   "floor": 14,
+   "buildYear": 2018,
+   "date": "2025-01-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "비앤비그라티아",
+   "umdNm": "신흥동",
+   "jibun": "3438",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 52.984,
+   "priceManwon": 28500,
+   "floor": 9,
+   "buildYear": 2019,
+   "date": "2025-01-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "지앤수아파트",
+   "umdNm": "신흥동",
+   "jibun": "5182",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 82.124,
+   "priceManwon": 35000,
+   "floor": 2,
+   "buildYear": 2018,
+   "date": "2025-01-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "남위례역 푸르지오 시티",
+   "umdNm": "창곡동",
+   "jibun": "560-1",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 38.909,
+   "priceManwon": 38500,
+   "floor": 18,
+   "buildYear": 2018,
+   "date": "2025-01-24",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "위례엘포트한라비발디",
+   "umdNm": "창곡동",
+   "jibun": "559-10",
+   "sggCd": "41131",
+   "sggNm": "성남시 수정구",
+   "area": 23.58,
+   "priceManwon": 20800,
+   "floor": 14,
+   "buildYear": 2020,
+   "date": "2025-01-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

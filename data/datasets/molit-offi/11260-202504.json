@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11260",
+  "dealYmd": "202504",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "한일써너스빌리젠시 2단지",
+   "umdNm": "망우동",
+   "jibun": "495",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 59.61,
+   "priceManwon": 35800,
+   "floor": 5,
+   "buildYear": 2008,
+   "date": "2025-04-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "한일써너스빌",
+   "umdNm": "상봉동",
+   "jibun": "81-5",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 32.48,
+   "priceManwon": 17000,
+   "floor": 24,
+   "buildYear": 2003,
+   "date": "2025-04-30",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "한일써너스빌",
+   "umdNm": "상봉동",
+   "jibun": "81-5",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 42.04,
+   "priceManwon": 22000,
+   "floor": 9,
+   "buildYear": 2003,
+   "date": "2025-04-16",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "효성 써너스빌 에코",
+   "umdNm": "망우동",
+   "jibun": "508-2",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 18.5,
+   "priceManwon": 11000,
+   "floor": 16,
+   "buildYear": 2016,
+   "date": "2025-04-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "금강리빙스텔",
+   "umdNm": "신내동",
+   "jibun": "646",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 38.7,
+   "priceManwon": 15300,
+   "floor": 5,
+   "buildYear": 2003,
+   "date": "2025-04-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 써너스빌 에코",
+   "umdNm": "망우동",
+   "jibun": "508-2",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 18.5,
+   "priceManwon": 10550,
+   "floor": 12,
+   "buildYear": 2016,
+   "date": "2025-04-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "11260",
+  "dealYmd": "202509",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "센트럴파크55",
+   "umdNm": "상봉동",
+   "jibun": "87-27",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 73.75,
+   "priceManwon": 66000,
+   "floor": 13,
+   "buildYear": 2019,
+   "date": "2025-09-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "한일써너스빌",
+   "umdNm": "상봉동",
+   "jibun": "81-5",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 37.56,
+   "priceManwon": 17900,
+   "floor": 10,
+   "buildYear": 2003,
+   "date": "2025-09-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "중화동 범양프레체",
+   "umdNm": "중화동",
+   "jibun": "208-4",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 22.21,
+   "priceManwon": 11500,
+   "floor": 7,
+   "buildYear": 2012,
+   "date": "2025-09-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "한일써너스빌",
+   "umdNm": "상봉동",
+   "jibun": "81-5",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 37.56,
+   "priceManwon": 17000,
+   "floor": 9,
+   "buildYear": 2003,
+   "date": "2025-09-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "신내역 프라디움 더 테라스",
+   "umdNm": "망우동",
+   "jibun": "584",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 84.9351,
+   "priceManwon": 68500,
+   "floor": 23,
+   "buildYear": 2023,
+   "date": "2025-09-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "신내역 프라디움 더 테라스",
+   "umdNm": "망우동",
+   "jibun": "584",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 59.0917,
+   "priceManwon": 48800,
+   "floor": 18,
+   "buildYear": 2023,
+   "date": "2025-09-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "디아뜨갤러리",
+   "umdNm": "신내동",
+   "jibun": "648",
+   "sggCd": "11260",
+   "sggNm": "중랑구",
+   "area": 35.1,
+   "priceManwon": 14800,
+   "floor": 2,
+   "buildYear": 2003,
+   "date": "2025-09-08",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "lawdCd": "11530",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 3,
+  "count": 3,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "한라빌리언스 오피스텔",
+   "umdNm": "구로동",
+   "jibun": "182-6",
+   "sggCd": "11530",
+   "sggNm": "구로구",
+   "area": 25.99,
+   "priceManwon": 13500,
+   "floor": 6,
+   "buildYear": 2003,
+   "date": "2026-12-04",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "신도림월드메르디앙오피스텔",
+   "umdNm": "신도림동",
+   "jibun": "387-3",
+   "sggCd": "11530",
+   "sggNm": "구로구",
+   "area": 62.473,
+   "priceManwon": 43300,
+   "floor": 5,
+   "buildYear": 2005,
+   "date": "2026-12-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "아델리아",
+   "umdNm": "오류동",
+   "jibun": "55-19",
+   "sggCd": "11530",
+   "sggNm": "구로구",
+   "area": 21,
+   "priceManwon": 13400,
+   "floor": 16,
+   "buildYear": 2019,
+   "date": "2026-12-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

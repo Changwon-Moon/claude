@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202607",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 24.1329,
+   "priceManwon": 24500,
+   "floor": 14,
+   "buildYear": 2020,
+   "date": "2026-07-25",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "디앤씨타워",
+   "umdNm": "신대방동",
+   "jibun": "342-15",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 35.02,
+   "priceManwon": 31000,
+   "floor": 4,
+   "buildYear": 2020,
+   "date": "2026-07-21",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 61.37,
+   "priceManwon": 43000,
+   "floor": 9,
+   "buildYear": 2006,
+   "date": "2026-07-06",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 86.39,
+   "priceManwon": 61000,
+   "floor": 10,
+   "buildYear": 2006,
+   "date": "2026-07-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

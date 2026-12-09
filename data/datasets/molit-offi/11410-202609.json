@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11410",
+  "dealYmd": "202609",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "아남오피스텔",
+   "umdNm": "창천동",
+   "jibun": "20-41",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 28.08,
+   "priceManwon": 17500,
+   "floor": 7,
+   "buildYear": 2004,
+   "date": "2026-09-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "이대프리젠#1",
+   "umdNm": "대현동",
+   "jibun": "37-30",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 16.03,
+   "priceManwon": 15800,
+   "floor": 5,
+   "buildYear": 2017,
+   "date": "2026-09-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "충정로대우디오빌",
+   "umdNm": "합동",
+   "jibun": "117",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 29.26,
+   "priceManwon": 20700,
+   "floor": 6,
+   "buildYear": 2006,
+   "date": "2026-09-17",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "정연지오빌ll",
+   "umdNm": "연희동",
+   "jibun": "88-11",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 20.28,
+   "priceManwon": 13400,
+   "floor": 5,
+   "buildYear": 2003,
+   "date": "2026-09-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "더이음",
+   "umdNm": "창천동",
+   "jibun": "72-22",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 20.24,
+   "priceManwon": 23500,
+   "floor": 8,
+   "buildYear": 2021,
+   "date": "2026-09-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "파라타워",
+   "umdNm": "대현동",
+   "jibun": "90-70",
+   "sggCd": "11410",
+   "sggNm": "서대문구",
+   "area": 19.9578,
+   "priceManwon": 27000,
+   "floor": 15,
+   "buildYear": 2020,
+   "date": "2026-09-07",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

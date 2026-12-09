@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "41430",
+  "dealYmd": "202507",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "미원파크빌(101동)",
+   "umdNm": "내손동",
+   "jibun": "757-2",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 18.64,
+   "priceManwon": 6700,
+   "floor": 8,
+   "buildYear": 2002,
+   "date": "2025-07-21",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 21.295,
+   "priceManwon": 10000,
+   "floor": 6,
+   "buildYear": 2015,
+   "date": "2025-07-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "(739-1)",
+   "umdNm": "내손동",
+   "jibun": "739-1",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 23.7125,
+   "priceManwon": 7000,
+   "floor": 6,
+   "buildYear": 2002,
+   "date": "2025-07-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "미원파크빌(301동)",
+   "umdNm": "내손동",
+   "jibun": "739-5",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 22.59,
+   "priceManwon": 8000,
+   "floor": 14,
+   "buildYear": 2003,
+   "date": "2025-07-04",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

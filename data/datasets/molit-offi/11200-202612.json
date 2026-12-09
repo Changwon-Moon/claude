@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "11200",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "한성아펠타워",
+   "umdNm": "도선동",
+   "jibun": "53",
+   "sggCd": "11200",
+   "sggNm": "성동구",
+   "area": 23.58,
+   "priceManwon": 23000,
+   "floor": 10,
+   "buildYear": 2017,
+   "date": "2026-12-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

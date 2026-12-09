@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "41196",
+  "dealYmd": "202601",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "DS타워",
+   "umdNm": "여월동",
+   "jibun": "333",
+   "sggCd": "41196",
+   "sggNm": "부천시 오정구",
+   "area": 40.44,
+   "priceManwon": 18400,
+   "floor": 2,
+   "buildYear": 2015,
+   "date": "2026-01-29",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

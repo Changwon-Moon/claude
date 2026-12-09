@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "41410",
+  "dealYmd": "202510",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "이스트힐",
+   "umdNm": "당동",
+   "jibun": "747-19",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 51.05,
+   "priceManwon": 24000,
+   "floor": 14,
+   "buildYear": 2019,
+   "date": "2025-10-23",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "인베스텔",
+   "umdNm": "산본동",
+   "jibun": "1123-2",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 31.19,
+   "priceManwon": 10500,
+   "floor": 12,
+   "buildYear": 2003,
+   "date": "2025-10-31",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "한림씨티빌",
+   "umdNm": "부곡동",
+   "jibun": "1218-4",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 59.1225,
+   "priceManwon": 17000,
+   "floor": 2,
+   "buildYear": 2017,
+   "date": "2025-10-01",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 금정역",
+   "umdNm": "금정동",
+   "jibun": "916",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 84.9599,
+   "priceManwon": 65000,
+   "floor": 19,
+   "buildYear": 2022,
+   "date": "2025-10-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "군포 벤처텔",
+   "umdNm": "당동",
+   "jibun": "904-3",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 32.8,
+   "priceManwon": 10000,
+   "floor": 7,
+   "buildYear": 2004,
+   "date": "2025-10-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 금정역",
+   "umdNm": "금정동",
+   "jibun": "916",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 24.1016,
+   "priceManwon": 20000,
+   "floor": 9,
+   "buildYear": 2022,
+   "date": "2025-10-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "센트로 601 오피스텔",
+   "umdNm": "산본동",
+   "jibun": "1123-3",
+   "sggCd": "41410",
+   "sggNm": "군포시",
+   "area": 24.4,
+   "priceManwon": 14650,
+   "floor": 12,
+   "buildYear": 0,
+   "date": "2025-10-15",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "11380",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "아이파크 포레스트 게이트",
+   "umdNm": "진관동",
+   "jibun": "100-3",
+   "sggCd": "11380",
+   "sggNm": "은평구",
+   "area": 24.91,
+   "priceManwon": 12300,
+   "floor": 9,
+   "buildYear": 2013,
+   "date": "2026-12-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "연신내역마에스트로",
+   "umdNm": "대조동",
+   "jibun": "186-25",
+   "sggCd": "11380",
+   "sggNm": "은평구",
+   "area": 24.54,
+   "priceManwon": 14500,
+   "floor": 13,
+   "buildYear": 2013,
+   "date": "2026-12-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

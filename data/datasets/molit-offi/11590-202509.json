@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202509",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "백명트렌디타워",
+   "umdNm": "노량진동",
+   "jibun": "194-3",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 28.39,
+   "priceManwon": 20000,
+   "floor": 14,
+   "buildYear": 2004,
+   "date": "2025-09-12",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "(336-6)",
+   "umdNm": "대방동",
+   "jibun": "336-6",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 27.3,
+   "priceManwon": 16300,
+   "floor": 6,
+   "buildYear": 2003,
+   "date": "2025-09-12",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "메가스터디타워",
+   "umdNm": "노량진동",
+   "jibun": "57-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 19.277,
+   "priceManwon": 19000,
+   "floor": 16,
+   "buildYear": 2015,
+   "date": "2025-09-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "더원캐슬",
+   "umdNm": "사당동",
+   "jibun": "1049-8",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 23.65,
+   "priceManwon": 24000,
+   "floor": 5,
+   "buildYear": 2020,
+   "date": "2025-09-15",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 26.0588,
+   "priceManwon": 21250,
+   "floor": 8,
+   "buildYear": 2020,
+   "date": "2025-09-08",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 26.0588,
+   "priceManwon": 21250,
+   "floor": 8,
+   "buildYear": 2020,
+   "date": "2025-09-08",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  }
+ ]
+}

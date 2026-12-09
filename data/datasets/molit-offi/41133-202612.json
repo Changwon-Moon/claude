@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "41133",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "성남 여수 오렌지카운티",
+   "umdNm": "여수동",
+   "jibun": "183",
+   "sggCd": "41133",
+   "sggNm": "성남시 중원구",
+   "area": 62.89,
+   "priceManwon": 51127,
+   "floor": 10,
+   "buildYear": 2019,
+   "date": "2026-12-03",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "성남 여수 오렌지카운티",
+   "umdNm": "여수동",
+   "jibun": "183",
+   "sggCd": "41133",
+   "sggNm": "성남시 중원구",
+   "area": 68.77,
+   "priceManwon": 50675,
+   "floor": 10,
+   "buildYear": 2019,
+   "date": "2026-12-03",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

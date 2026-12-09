@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 65.53,
+   "priceManwon": 42800,
+   "floor": 8,
+   "buildYear": 2006,
+   "date": "2026-12-06",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

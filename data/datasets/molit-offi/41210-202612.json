@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "lawdCd": "41210",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 3,
+  "count": 3,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "광명역 효성해링턴 타워 The First",
+   "umdNm": "일직동",
+   "jibun": "509-1",
+   "sggCd": "41210",
+   "sggNm": "광명시",
+   "area": 23.8032,
+   "priceManwon": 12800,
+   "floor": 14,
+   "buildYear": 2017,
+   "date": "2026-12-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "광명역파크자이",
+   "umdNm": "일직동",
+   "jibun": "518",
+   "sggCd": "41210",
+   "sggNm": "광명시",
+   "area": 24.9948,
+   "priceManwon": 13150,
+   "floor": 12,
+   "buildYear": 0,
+   "date": "2026-12-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "광명역 써밋플레이스",
+   "umdNm": "일직동",
+   "jibun": "513",
+   "sggCd": "41210",
+   "sggNm": "광명시",
+   "area": 29.6823,
+   "priceManwon": 17000,
+   "floor": 5,
+   "buildYear": 2018,
+   "date": "2026-12-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

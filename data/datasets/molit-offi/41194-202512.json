@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "41194",
+  "dealYmd": "202512",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "부천옥길자이",
+   "umdNm": "옥길동",
+   "jibun": "776-1",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 78.9559,
+   "priceManwon": 42000,
+   "floor": 18,
+   "buildYear": 2018,
+   "date": "2025-12-29",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "케이씨씨엠파이어타워",
+   "umdNm": "심곡본동",
+   "jibun": "527",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 74.44,
+   "priceManwon": 28000,
+   "floor": 21,
+   "buildYear": 2006,
+   "date": "2025-12-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "(212-1)",
+   "umdNm": "범박동",
+   "jibun": "212-1",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 58.06,
+   "priceManwon": 20000,
+   "floor": 7,
+   "buildYear": 2016,
+   "date": "2025-12-31",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "Shc타워",
+   "umdNm": "소사본동",
+   "jibun": "75",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 67.587,
+   "priceManwon": 32000,
+   "floor": 10,
+   "buildYear": 0,
+   "date": "2025-12-08",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "케이씨씨엠파이어타워",
+   "umdNm": "심곡본동",
+   "jibun": "527",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 74.44,
+   "priceManwon": 23800,
+   "floor": 18,
+   "buildYear": 2006,
+   "date": "2025-12-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "소사역 힐스센텀",
+   "umdNm": "소사본동",
+   "jibun": "65-6",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 57.07,
+   "priceManwon": 27000,
+   "floor": 13,
+   "buildYear": 2017,
+   "date": "2025-12-06",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "이테크 에비뉴스타",
+   "umdNm": "심곡본동",
+   "jibun": "671-1",
+   "sggCd": "41194",
+   "sggNm": "부천시 소사구",
+   "area": 36.3743,
+   "priceManwon": 18500,
+   "floor": 16,
+   "buildYear": 2019,
+   "date": "2025-12-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

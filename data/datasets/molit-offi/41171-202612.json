@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "41171",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "마인빌",
+   "umdNm": "안양동",
+   "jibun": "861-32",
+   "sggCd": "41171",
+   "sggNm": "안양시 만안구",
+   "area": 25.07,
+   "priceManwon": 9800,
+   "floor": 4,
+   "buildYear": 2005,
+   "date": "2026-12-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "안양 센트럴 헤센",
+   "umdNm": "안양동",
+   "jibun": "433-2",
+   "sggCd": "41171",
+   "sggNm": "안양시 만안구",
+   "area": 29.37,
+   "priceManwon": 16500,
+   "floor": 14,
+   "buildYear": 2020,
+   "date": "2026-12-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

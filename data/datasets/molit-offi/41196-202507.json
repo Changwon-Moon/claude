@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "41196",
+  "dealYmd": "202507",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "한울팰리스",
+   "umdNm": "원종동",
+   "jibun": "275-2",
+   "sggCd": "41196",
+   "sggNm": "부천시 오정구",
+   "area": 74.19,
+   "priceManwon": 33000,
+   "floor": 5,
+   "buildYear": 2016,
+   "date": "2025-07-03",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

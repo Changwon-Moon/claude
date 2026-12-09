@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11305",
+  "dealYmd": "202602",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "제네스타워",
+   "umdNm": "수유동",
+   "jibun": "48-1",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 33.73,
+   "priceManwon": 11000,
+   "floor": 17,
+   "buildYear": 2012,
+   "date": "2026-02-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유역푸르지오시티",
+   "umdNm": "미아동",
+   "jibun": "160-3",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 22.4269,
+   "priceManwon": 13400,
+   "floor": 5,
+   "buildYear": 2014,
+   "date": "2026-02-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유동이테크밸리오피스텔",
+   "umdNm": "수유동",
+   "jibun": "95-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 40.15,
+   "priceManwon": 13700,
+   "floor": 16,
+   "buildYear": 2005,
+   "date": "2026-02-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 35.1,
+   "priceManwon": 14200,
+   "floor": 11,
+   "buildYear": 1991,
+   "date": "2026-02-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 40.02,
+   "priceManwon": 16380,
+   "floor": 9,
+   "buildYear": 1991,
+   "date": "2026-02-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 34.51,
+   "priceManwon": 14100,
+   "floor": 6,
+   "buildYear": 2005,
+   "date": "2026-02-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

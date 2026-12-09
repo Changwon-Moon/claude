@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "11305",
+  "dealYmd": "202504",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "수유역투웨니퍼스트",
+   "umdNm": "번동",
+   "jibun": "449-3",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 29.22,
+   "priceManwon": 33900,
+   "floor": 4,
+   "buildYear": 2022,
+   "date": "2025-04-12",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 36.9,
+   "priceManwon": 14800,
+   "floor": 9,
+   "buildYear": 1991,
+   "date": "2025-04-29",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 40.02,
+   "priceManwon": 16200,
+   "floor": 14,
+   "buildYear": 1991,
+   "date": "2025-04-30",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 28.82,
+   "priceManwon": 13000,
+   "floor": 18,
+   "buildYear": 2005,
+   "date": "2025-04-28",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 30.49,
+   "priceManwon": 12100,
+   "floor": 13,
+   "buildYear": 2005,
+   "date": "2025-04-01",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 28.82,
+   "priceManwon": 11500,
+   "floor": 10,
+   "buildYear": 2005,
+   "date": "2025-04-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 34.95,
+   "priceManwon": 14200,
+   "floor": 13,
+   "buildYear": 2005,
+   "date": "2025-04-15",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

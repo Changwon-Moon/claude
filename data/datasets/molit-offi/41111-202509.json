@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "lawdCd": "41111",
+  "dealYmd": "202509",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 3,
+  "count": 3,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "화서역 파크 푸르지오",
+   "umdNm": "정자동",
+   "jibun": "950",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 23.41,
+   "priceManwon": 21000,
+   "floor": 19,
+   "buildYear": 2021,
+   "date": "2025-09-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "SK HUB BLUE",
+   "umdNm": "율전동",
+   "jibun": "285-2",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 75.49,
+   "priceManwon": 23000,
+   "floor": 13,
+   "buildYear": 2005,
+   "date": "2025-09-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 파크 푸르지오",
+   "umdNm": "정자동",
+   "jibun": "950",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 49.14,
+   "priceManwon": 32500,
+   "floor": 16,
+   "buildYear": 2021,
+   "date": "2025-09-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

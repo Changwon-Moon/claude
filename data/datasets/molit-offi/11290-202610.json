@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "11290",
+  "dealYmd": "202610",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "HK팰리스",
+   "umdNm": "하월곡동",
+   "jibun": "90-1261",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 65.59,
+   "priceManwon": 34900,
+   "floor": 5,
+   "buildYear": 2017,
+   "date": "2026-10-24",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "신앤김",
+   "umdNm": "하월곡동",
+   "jibun": "90-1815",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 74.6,
+   "priceManwon": 43200,
+   "floor": 2,
+   "buildYear": 2022,
+   "date": "2026-10-29",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "HK팰리스",
+   "umdNm": "하월곡동",
+   "jibun": "90-1261",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 65.59,
+   "priceManwon": 33750,
+   "floor": 4,
+   "buildYear": 2017,
+   "date": "2026-10-24",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "명남더블레스",
+   "umdNm": "하월곡동",
+   "jibun": "90-1817",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 43.47,
+   "priceManwon": 25800,
+   "floor": 4,
+   "buildYear": 2019,
+   "date": "2026-10-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

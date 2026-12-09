@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202503",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 5,
+  "count": 5,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 24.1329,
+   "priceManwon": 22000,
+   "floor": 13,
+   "buildYear": 2020,
+   "date": "2025-03-28",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 24.1329,
+   "priceManwon": 22000,
+   "floor": 8,
+   "buildYear": 2020,
+   "date": "2025-03-26",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "리안",
+   "umdNm": "대방동",
+   "jibun": "394-26",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 17.9,
+   "priceManwon": 13300,
+   "floor": 5,
+   "buildYear": 0,
+   "date": "2025-03-28",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "노량진 드림스퀘어 복합빌딩",
+   "umdNm": "노량진동",
+   "jibun": "16-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 26.0588,
+   "priceManwon": 32500,
+   "floor": 17,
+   "buildYear": 2020,
+   "date": "2025-03-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "메가스터디타워",
+   "umdNm": "노량진동",
+   "jibun": "57-1",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 19.277,
+   "priceManwon": 18500,
+   "floor": 12,
+   "buildYear": 2015,
+   "date": "2025-03-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

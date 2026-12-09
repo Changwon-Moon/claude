@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "11305",
+  "dealYmd": "202611",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 34.13,
+   "priceManwon": 14500,
+   "floor": 15,
+   "buildYear": 2005,
+   "date": "2026-11-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 30.49,
+   "priceManwon": 13500,
+   "floor": 11,
+   "buildYear": 2005,
+   "date": "2026-11-02",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

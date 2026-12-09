@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "11290",
+  "dealYmd": "202507",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "스위트빌3차",
+   "umdNm": "석관동",
+   "jibun": "226-3",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 59.11,
+   "priceManwon": 35000,
+   "floor": 4,
+   "buildYear": 2019,
+   "date": "2025-07-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "석계역 한일노벨리아시티",
+   "umdNm": "장위동",
+   "jibun": "8-2",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 18.0315,
+   "priceManwon": 11500,
+   "floor": 9,
+   "buildYear": 2019,
+   "date": "2025-07-31",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "벨라미아 오피스텔",
+   "umdNm": "동선동4가",
+   "jibun": "295-4",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 21.05,
+   "priceManwon": 13000,
+   "floor": 7,
+   "buildYear": 2011,
+   "date": "2025-07-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "하월곡동 46-73 판매시설 (코웨이주식회사)",
+   "umdNm": "하월곡동",
+   "jibun": "46-73",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 97.44,
+   "priceManwon": 58500,
+   "floor": 6,
+   "buildYear": 2010,
+   "date": "2025-07-15",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "11305",
+  "dealYmd": "202511",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "한일그랑빌",
+   "umdNm": "수유동",
+   "jibun": "252-143",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 57.4,
+   "priceManwon": 21500,
+   "floor": 2,
+   "buildYear": 2010,
+   "date": "2025-11-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 28.82,
+   "priceManwon": 13200,
+   "floor": 12,
+   "buildYear": 2005,
+   "date": "2025-11-17",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유역푸르지오시티",
+   "umdNm": "미아동",
+   "jibun": "160-3",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 22.4269,
+   "priceManwon": 13450,
+   "floor": 15,
+   "buildYear": 2014,
+   "date": "2025-11-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "(274-5)",
+   "umdNm": "수유동",
+   "jibun": "274-5",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 19.17,
+   "priceManwon": 12400,
+   "floor": 6,
+   "buildYear": 2017,
+   "date": "2025-11-29",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 30.49,
+   "priceManwon": 12100,
+   "floor": 13,
+   "buildYear": 2005,
+   "date": "2025-11-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유역푸르지오시티",
+   "umdNm": "미아동",
+   "jibun": "160-3",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 22.4269,
+   "priceManwon": 13700,
+   "floor": 12,
+   "buildYear": 2014,
+   "date": "2025-11-12",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

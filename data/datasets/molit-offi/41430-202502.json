@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "41430",
+  "dealYmd": "202502",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 21.295,
+   "priceManwon": 10800,
+   "floor": 6,
+   "buildYear": 2015,
+   "date": "2025-02-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "파레사타워",
+   "umdNm": "포일동",
+   "jibun": "662",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 23.187,
+   "priceManwon": 10900,
+   "floor": 7,
+   "buildYear": 2013,
+   "date": "2025-02-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "뮤즈빌",
+   "umdNm": "내손동",
+   "jibun": "739",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 32.4,
+   "priceManwon": 10500,
+   "floor": 13,
+   "buildYear": 2003,
+   "date": "2025-02-24",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 20.645,
+   "priceManwon": 10800,
+   "floor": 4,
+   "buildYear": 2015,
+   "date": "2025-02-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 24.175,
+   "priceManwon": 10900,
+   "floor": 7,
+   "buildYear": 2015,
+   "date": "2025-02-15",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일디오네",
+   "umdNm": "포일동",
+   "jibun": "663-1",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 24.39,
+   "priceManwon": 11000,
+   "floor": 7,
+   "buildYear": 2015,
+   "date": "2025-02-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

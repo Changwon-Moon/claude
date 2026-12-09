@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "41111",
+  "dealYmd": "202503",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "The 좋은세상",
+   "umdNm": "연무동",
+   "jibun": "212-35",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 70.52,
+   "priceManwon": 30300,
+   "floor": 12,
+   "buildYear": 2023,
+   "date": "2025-03-24",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 파크 푸르지오",
+   "umdNm": "정자동",
+   "jibun": "950",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 23.41,
+   "priceManwon": 21000,
+   "floor": 23,
+   "buildYear": 2021,
+   "date": "2025-03-12",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

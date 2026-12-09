@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "41430",
+  "dealYmd": "202508",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "빌리브561",
+   "umdNm": "삼동",
+   "jibun": "561-9",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 64.0075,
+   "priceManwon": 25500,
+   "floor": 8,
+   "buildYear": 0,
+   "date": "2025-08-08",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 24.175,
+   "priceManwon": 11150,
+   "floor": 7,
+   "buildYear": 2015,
+   "date": "2025-08-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

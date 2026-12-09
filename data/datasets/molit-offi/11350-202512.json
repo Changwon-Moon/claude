@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "lawdCd": "11350",
+  "dealYmd": "202512",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 8,
+  "count": 8,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "오피앙",
+   "umdNm": "상계동",
+   "jibun": "1258",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 23.37,
+   "priceManwon": 10000,
+   "floor": 11,
+   "buildYear": 2004,
+   "date": "2025-12-11",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "(506)",
+   "umdNm": "중계동",
+   "jibun": "506",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 51.3,
+   "priceManwon": 35500,
+   "floor": 6,
+   "buildYear": 2005,
+   "date": "2025-12-07",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "씨앤미",
+   "umdNm": "중계동",
+   "jibun": "509-1",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 50.35,
+   "priceManwon": 24000,
+   "floor": 6,
+   "buildYear": 2004,
+   "date": "2025-12-06",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "토마토파르코",
+   "umdNm": "상계동",
+   "jibun": "1267",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 36.767,
+   "priceManwon": 15500,
+   "floor": 4,
+   "buildYear": 2005,
+   "date": "2025-12-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "오피앙",
+   "umdNm": "상계동",
+   "jibun": "1258",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 23.37,
+   "priceManwon": 9200,
+   "floor": 7,
+   "buildYear": 2004,
+   "date": "2025-12-12",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "새롬스타빌",
+   "umdNm": "중계동",
+   "jibun": "360-12",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 28.2,
+   "priceManwon": 14000,
+   "floor": 6,
+   "buildYear": 2002,
+   "date": "2025-12-12",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "하이베라스",
+   "umdNm": "상계동",
+   "jibun": "1262",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 39.29,
+   "priceManwon": 15300,
+   "floor": 6,
+   "buildYear": 2003,
+   "date": "2025-12-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "오피앙",
+   "umdNm": "상계동",
+   "jibun": "1258",
+   "sggCd": "11350",
+   "sggNm": "노원구",
+   "area": 23.37,
+   "priceManwon": 9700,
+   "floor": 6,
+   "buildYear": 2004,
+   "date": "2025-12-04",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

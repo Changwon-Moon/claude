@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "41192",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "신중동역 헤리움 메트로타워",
+   "umdNm": "중동",
+   "jibun": "1141-3",
+   "sggCd": "41192",
+   "sggNm": "부천시 원미구",
+   "area": 31.0668,
+   "priceManwon": 23000,
+   "floor": 14,
+   "buildYear": 2018,
+   "date": "2026-12-06",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "베네피아오피스텔",
+   "umdNm": "중동",
+   "jibun": "1168-2",
+   "sggCd": "41192",
+   "sggNm": "부천시 원미구",
+   "area": 34.39,
+   "priceManwon": 9700,
+   "floor": 13,
+   "buildYear": 2004,
+   "date": "2026-12-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

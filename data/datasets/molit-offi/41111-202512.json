@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "41111",
+  "dealYmd": "202512",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.6483,
+   "priceManwon": 65500,
+   "floor": 32,
+   "buildYear": 2023,
+   "date": "2025-12-12",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "어울림",
+   "umdNm": "정자동",
+   "jibun": "36-30",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 78.9808,
+   "priceManwon": 39000,
+   "floor": 6,
+   "buildYear": 2023,
+   "date": "2025-12-05",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.6483,
+   "priceManwon": 65000,
+   "floor": 31,
+   "buildYear": 2023,
+   "date": "2025-12-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "일호골든타워",
+   "umdNm": "조원동",
+   "jibun": "894",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 34,
+   "priceManwon": 10800,
+   "floor": 7,
+   "buildYear": 2003,
+   "date": "2025-12-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

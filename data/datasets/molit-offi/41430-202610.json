@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "lawdCd": "41430",
+  "dealYmd": "202610",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 7,
+  "count": 7,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "백운호수 푸르지오 숲속의 아침 2단지",
+   "umdNm": "학의동",
+   "jibun": "1193",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 119.7364,
+   "priceManwon": 162390,
+   "floor": 15,
+   "buildYear": 2025,
+   "date": "2026-10-29",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "미원파크빌(301동)",
+   "umdNm": "내손동",
+   "jibun": "739-5",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 22.59,
+   "priceManwon": 7000,
+   "floor": 14,
+   "buildYear": 2003,
+   "date": "2026-10-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "이룸렉스힐",
+   "umdNm": "삼동",
+   "jibun": "460-39",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 66.6,
+   "priceManwon": 30000,
+   "floor": 11,
+   "buildYear": 2019,
+   "date": "2026-10-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "뮤즈빌",
+   "umdNm": "내손동",
+   "jibun": "739",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 28.32,
+   "priceManwon": 7000,
+   "floor": 5,
+   "buildYear": 2003,
+   "date": "2026-10-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "풍경채",
+   "umdNm": "삼동",
+   "jibun": "166-31",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 72.06,
+   "priceManwon": 29900,
+   "floor": 6,
+   "buildYear": 2021,
+   "date": "2026-10-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "테라팰리스 2차",
+   "umdNm": "내손동",
+   "jibun": "739-3",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 79.98,
+   "priceManwon": 65500,
+   "floor": 6,
+   "buildYear": 2024,
+   "date": "2026-10-03",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "테라팰리스 2차",
+   "umdNm": "내손동",
+   "jibun": "739-3",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 79.98,
+   "priceManwon": 65500,
+   "floor": 4,
+   "buildYear": 2024,
+   "date": "2026-10-05",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

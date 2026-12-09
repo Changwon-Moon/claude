@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "11290",
+  "dealYmd": "202607",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "성북웅진베어스빌",
+   "umdNm": "하월곡동",
+   "jibun": "90-211",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 33.65,
+   "priceManwon": 31000,
+   "floor": 4,
+   "buildYear": 2021,
+   "date": "2026-07-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "테라팰리스",
+   "umdNm": "동선동3가",
+   "jibun": "41-1",
+   "sggCd": "11290",
+   "sggNm": "성북구",
+   "area": 22.89,
+   "priceManwon": 23000,
+   "floor": 12,
+   "buildYear": 2021,
+   "date": "2026-07-08",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "lawdCd": "41111",
+  "dealYmd": "202501",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 3,
+  "count": 3,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "일호골든타워",
+   "umdNm": "조원동",
+   "jibun": "894",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 34,
+   "priceManwon": 11000,
+   "floor": 10,
+   "buildYear": 2003,
+   "date": "2025-01-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 파크 푸르지오",
+   "umdNm": "정자동",
+   "jibun": "950",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 49.14,
+   "priceManwon": 32000,
+   "floor": 19,
+   "buildYear": 2021,
+   "date": "2025-01-31",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 파크 푸르지오",
+   "umdNm": "정자동",
+   "jibun": "950",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 49.14,
+   "priceManwon": 33000,
+   "floor": 17,
+   "buildYear": 2021,
+   "date": "2025-01-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

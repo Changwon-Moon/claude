@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202508",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 4,
+  "count": 4,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "리안",
+   "umdNm": "대방동",
+   "jibun": "394-26",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 19.13,
+   "priceManwon": 13800,
+   "floor": 6,
+   "buildYear": 0,
+   "date": "2025-08-30",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "대방주상복합빌딩",
+   "umdNm": "대방동",
+   "jibun": "394-11",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 39.64,
+   "priceManwon": 26400,
+   "floor": 4,
+   "buildYear": 2016,
+   "date": "2025-08-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "상도 프라이드 522",
+   "umdNm": "상도1동",
+   "jibun": "522",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 21.72,
+   "priceManwon": 24750,
+   "floor": 6,
+   "buildYear": 2020,
+   "date": "2025-08-25",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "태영 오피스텔",
+   "umdNm": "노량진동",
+   "jibun": "56-11",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 14.447,
+   "priceManwon": 11000,
+   "floor": 7,
+   "buildYear": 2015,
+   "date": "2025-08-11",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "lawdCd": "11305",
+  "dealYmd": "202506",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 8,
+  "count": 8,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "어반레프대원",
+   "umdNm": "수유동",
+   "jibun": "50-24",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 44.89,
+   "priceManwon": 27000,
+   "floor": 5,
+   "buildYear": 2023,
+   "date": "2025-06-25",
+   "dealingGbn": "직거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 36.9,
+   "priceManwon": 15000,
+   "floor": 11,
+   "buildYear": 1991,
+   "date": "2025-06-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "제네스타워",
+   "umdNm": "수유동",
+   "jibun": "48-1",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 29.25,
+   "priceManwon": 12900,
+   "floor": 18,
+   "buildYear": 2012,
+   "date": "2025-06-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유프리미어엠",
+   "umdNm": "수유동",
+   "jibun": "48-8",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 22.28,
+   "priceManwon": 11500,
+   "floor": 14,
+   "buildYear": 2016,
+   "date": "2025-06-17",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "효성 인텔리안 오피스텔",
+   "umdNm": "수유동",
+   "jibun": "230-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 30.49,
+   "priceManwon": 11900,
+   "floor": 5,
+   "buildYear": 2005,
+   "date": "2025-06-26",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유동이테크밸리오피스텔",
+   "umdNm": "수유동",
+   "jibun": "95-7",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 27.81,
+   "priceManwon": 10000,
+   "floor": 8,
+   "buildYear": 2005,
+   "date": "2025-06-20",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "가든타워오피스텔",
+   "umdNm": "번동",
+   "jibun": "446-13",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 40.02,
+   "priceManwon": 16250,
+   "floor": 8,
+   "buildYear": 1991,
+   "date": "2025-06-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "수유역투웨니퍼스트",
+   "umdNm": "번동",
+   "jibun": "449-3",
+   "sggCd": "11305",
+   "sggNm": "강북구",
+   "area": 29.22,
+   "priceManwon": 32900,
+   "floor": 4,
+   "buildYear": 2022,
+   "date": "2025-06-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

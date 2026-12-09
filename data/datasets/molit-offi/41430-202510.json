@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "lawdCd": "41430",
+  "dealYmd": "202510",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 5,
+  "count": 5,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "빌리브561",
+   "umdNm": "삼동",
+   "jibun": "561-9",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 64.0075,
+   "priceManwon": 25500,
+   "floor": 8,
+   "buildYear": 0,
+   "date": "2025-10-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "미원파크빌(101동)",
+   "umdNm": "내손동",
+   "jibun": "757-2",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 23.12,
+   "priceManwon": 8000,
+   "floor": 12,
+   "buildYear": 2002,
+   "date": "2025-10-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일디오네",
+   "umdNm": "포일동",
+   "jibun": "663-1",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 24.39,
+   "priceManwon": 11400,
+   "floor": 6,
+   "buildYear": 2015,
+   "date": "2025-10-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "파레사타워",
+   "umdNm": "포일동",
+   "jibun": "662",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 23.187,
+   "priceManwon": 10900,
+   "floor": 7,
+   "buildYear": 2013,
+   "date": "2025-10-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "포일프라임",
+   "umdNm": "포일동",
+   "jibun": "660",
+   "sggCd": "41430",
+   "sggNm": "의왕시",
+   "area": 24.175,
+   "priceManwon": 12300,
+   "floor": 5,
+   "buildYear": 2015,
+   "date": "2025-10-17",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "lawdCd": "11590",
+  "dealYmd": "202606",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 5,
+  "count": 5,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 41.48,
+   "priceManwon": 27000,
+   "floor": 5,
+   "buildYear": 2006,
+   "date": "2026-06-17",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 86.39,
+   "priceManwon": 54500,
+   "floor": 6,
+   "buildYear": 2006,
+   "date": "2026-06-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "대방팰리스",
+   "umdNm": "대방동",
+   "jibun": "20-7",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 84.5,
+   "priceManwon": 52000,
+   "floor": 5,
+   "buildYear": 0,
+   "date": "2026-06-11",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "동작상떼빌",
+   "umdNm": "신대방동",
+   "jibun": "719",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 90.63,
+   "priceManwon": 56000,
+   "floor": 16,
+   "buildYear": 2006,
+   "date": "2026-06-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "더원캐슬",
+   "umdNm": "사당동",
+   "jibun": "1049-8",
+   "sggCd": "11590",
+   "sggNm": "동작구",
+   "area": 23.65,
+   "priceManwon": 24000,
+   "floor": 3,
+   "buildYear": 2020,
+   "date": "2026-06-04",
+   "dealingGbn": "직거래",
+   "canceled": false
+  }
+ ]
+}

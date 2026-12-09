@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "lawdCd": "41111",
+  "dealYmd": "202604",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 5,
+  "count": 5,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.6483,
+   "priceManwon": 62500,
+   "floor": 5,
+   "buildYear": 2023,
+   "date": "2026-04-18",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.8498,
+   "priceManwon": 71300,
+   "floor": 31,
+   "buildYear": 2023,
+   "date": "2026-04-25",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.6483,
+   "priceManwon": 65000,
+   "floor": 37,
+   "buildYear": 2023,
+   "date": "2026-04-21",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.6483,
+   "priceManwon": 62500,
+   "floor": 5,
+   "buildYear": 2023,
+   "date": "2026-04-18",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "화서역 푸르지오 브리시엘",
+   "umdNm": "정자동",
+   "jibun": "961",
+   "sggCd": "41111",
+   "sggNm": "수원시 장안구",
+   "area": 84.9337,
+   "priceManwon": 62500,
+   "floor": 7,
+   "buildYear": 2023,
+   "date": "2026-04-02",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

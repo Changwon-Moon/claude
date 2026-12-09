@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "lawdCd": "11215",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 2,
+  "count": 2,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "베스트 트레드빌",
+   "umdNm": "구의동",
+   "jibun": "243-2",
+   "sggCd": "11215",
+   "sggNm": "광진구",
+   "area": 26.84,
+   "priceManwon": 14700,
+   "floor": 10,
+   "buildYear": 2004,
+   "date": "2026-12-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "건대입구역자이엘라",
+   "umdNm": "자양동",
+   "jibun": "2-2",
+   "sggCd": "11215",
+   "sggNm": "광진구",
+   "area": 39.4095,
+   "priceManwon": 59000,
+   "floor": 20,
+   "buildYear": 2022,
+   "date": "2026-12-03",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

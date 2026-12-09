@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "11470",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "하이베라스",
+   "umdNm": "목동",
+   "jibun": "908-29",
+   "sggCd": "11470",
+   "sggNm": "양천구",
+   "area": 35.39,
+   "priceManwon": 14500,
+   "floor": 12,
+   "buildYear": 2003,
+   "date": "2026-12-04",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}
