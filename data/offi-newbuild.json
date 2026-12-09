@@ -117833,6 +117833,36 @@
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0
+  },
+  {
+   "sggCd": "41117",
+   "sggNm": "수원시 영통구",
+   "umdNm": "이의동",
+   "jibun": "1352",
+   "names": {
+    "에듀하임1309오피스텔": 1
+   },
+   "build": 2014,
+   "n": 0,
+   "areas": {},
+   "last": "",
+   "geo": {
+    "lat": 37.2896,
+    "lng": 127.0448,
+    "b_code": "",
+    "bun": "1352",
+    "ji": "0",
+    "mountain": false,
+    "address": "경기 수원시 영통구 이의동 1352",
+    "road": "경기 수원시 영통구 에듀타운로 101"
+   },
+   "station": {
+    "name": "광교중앙",
+    "dist": 627,
+    "level": 6205
+   },
+   "title": [],
+   "note": "오너 지정 추가(627m) — 표제부만 보려고 넣음"
   }
  ],
  "titleRetry": {
