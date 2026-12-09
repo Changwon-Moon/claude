@@ -38,11 +38,12 @@ const stations = readFileSync("data/geo/raon-subway-stations.csv", "utf8").trim(
 const cand = new Map();
 for (const f of readdirSync(DIR).filter((x) => x.endsWith(".json"))) {
   for (const t of JSON.parse(readFileSync(join(DIR, f), "utf8")).trades) {
-    if (t.canceled || !t.jibun || !t.buildYear || t.buildYear < MIN_YEAR) continue;
+    // 준공연도가 비어 오는 단지가 있다(송파 파크하비오 318건 전부 0) — 빼지 않고 건축물대장 사용승인일로 판정한다
+    if (t.canceled || !t.jibun || (t.buildYear && t.buildYear < MIN_YEAR)) continue;
     const k = `${t.sggCd}|${t.umdNm}|${t.jibun}`;
     const c = cand.get(k) ?? { sggCd: t.sggCd, sggNm: t.sggNm, umdNm: t.umdNm, jibun: t.jibun, names: {}, build: 0, n: 0, areas: {}, last: "" };
     c.names[t.offiNm] = (c.names[t.offiNm] ?? 0) + 1;
-    c.build = Math.max(c.build, t.buildYear);
+    c.build = Math.max(c.build, t.buildYear || 0);
     c.n++;
     const a = Math.round(t.area);
     (c.areas[a] ??= []).push([t.date, t.priceManwon, t.floor]);
@@ -67,10 +68,14 @@ for (const c of cand.values()) {
   if (!doc) { miss++; continue; }
   const lat = +doc.y, lng = +doc.x;
   const st = stations.map((s) => ({ ...s, d: hav(lat, lng, s.lat, s.lng) })).sort((a, b) => a.d - b.d)[0];
+  // 급지 = 반경 안에서 가장 가까운 「역 라평이 있는 역」(역 라평 표의 좌표 — 역 목록 csv 에 없는 새 역도 있다: 다산·강일·하남시청 …)
+  const lvSt = Object.entries(LEVEL).map(([name, v]) => ({ name, level: v.level, d: hav(lat, lng, v.lat, v.lng) }))
+    .sort((a, b) => a.d - b.d)[0];
   c.geo = { lat, lng, b_code: doc.address.b_code, bun: doc.address.main_address_no, ji: doc.address.sub_address_no || "0",
             mountain: doc.address.mountain_yn === "Y", address: doc.address.address_name, road: doc.road_address?.address_name ?? null };
-  c.station = { name: st.name, line: st.line, dist: Math.round(st.d), level: LEVEL[st.name] ?? null };
-  if (st.d <= MAX_DIST && (c.station.level ?? 0) >= MIN_LEVEL) near.push(c);
+  c.station = { name: lvSt.name, dist: Math.round(lvSt.d), level: lvSt.level,
+                nearest: { name: st.name, line: st.line, dist: Math.round(Math.min(st.d, lvSt.d)) } };
+  if (lvSt.d <= MAX_DIST && lvSt.level >= MIN_LEVEL) near.push(c);
   if (i % 100 === 0) console.log(`  좌표 ${i}/${cand.size} · 역 ${MAX_DIST}m 안 ${near.length}곳`);
 }
 console.log(`좌표 못 찾음 ${miss}곳 · 역 ${MAX_DIST}m 안 · 역 라평 ${MIN_LEVEL} 이상 ${near.length}곳`);
@@ -104,6 +109,10 @@ for (const c of near) {
       hh: Number(r.hhldCnt || 0), apr: String(r.useAprDay || ""), floors: Number(r.grndFlrCnt || 0), regstr: r.regstrKindCdNm }));
     const offiTitle = title.filter((r) => /오피스텔/.test(`${r.main} ${r.etc}`));
     const hoSum = title.reduce((s, r) => s + r.ho, 0);
+    const aprYears = (offiTitle.length ? offiTitle : title).map((r) => Number(r.apr.slice(0, 4))).filter((y) => y > 1900);
+    const aprYear = aprYears.length ? Math.max(...aprYears) : null;
+    if (!c.build && aprYear) c.build = aprYear;
+    if (c.build && c.build < MIN_YEAR) continue;   // 실거래에 준공연도가 없던 단지 — 대장 사용승인일로 거른다
     let units = null;
     let rowsGot = 0, rowsTotal = 0;
     // 실 수는 단지 개요(네이버)에 이미 있다 — 오너가 거기서 확인한다(2026-12-09). 표제부 호 합계로 넉넉하게만 거른다.
