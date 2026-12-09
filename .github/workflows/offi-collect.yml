@@ -40,6 +40,7 @@ jobs:
           echo "FORCE=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^force=//p')" >> "$GITHUB_ENV"
           echo "NAMES=$(echo "$LINE" | sed -n 's/.*names=\(.*\)$/\1/p' | sed 's/ force=.*$//')" >> "$GITHUB_ENV"
           echo "SCAN=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^scan=//p')" >> "$GITHUB_ENV"
+          echo "MIN_LEVEL=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^min_level=//p')" >> "$GITHUB_ENV"
 
       - name: 오피스텔 매매 실거래 수집
         if: env.CODES != ''
@@ -64,6 +65,7 @@ jobs:
         env:
           KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
           DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          MIN_LEVEL: ${{ env.MIN_LEVEL }}
         run: node scripts/offi-newbuild-scan.mjs
 
       - name: 커밋

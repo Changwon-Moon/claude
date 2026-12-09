@@ -16,6 +16,9 @@ import { kakaoKey, reportMissingKey, searchAddr, sleep } from "./lib/kakao-geo.m
 
 const MIN_YEAR = Number(process.env.MIN_YEAR || 2011);
 const MAX_DIST = Number(process.env.MAX_DIST || 300);
+// 걸러낼 급지 — 그 역 아파트 역 라평(라온평당가 실거래 참고값)이 이 값 이상인 역만(오너 2026-12-09: 4,500)
+const MIN_LEVEL = Number(process.env.MIN_LEVEL || 0);
+const LEVEL = JSON.parse(readFileSync("data/geo/raon-station-level.json", "utf8"));
 const DIR = "data/datasets/molit-offi";
 const KEY = process.env.DATA_GO_KR_API_KEY || "";
 const KK = kakaoKey();
@@ -66,11 +69,11 @@ for (const c of cand.values()) {
   const st = stations.map((s) => ({ ...s, d: hav(lat, lng, s.lat, s.lng) })).sort((a, b) => a.d - b.d)[0];
   c.geo = { lat, lng, b_code: doc.address.b_code, bun: doc.address.main_address_no, ji: doc.address.sub_address_no || "0",
             mountain: doc.address.mountain_yn === "Y", address: doc.address.address_name, road: doc.road_address?.address_name ?? null };
-  c.station = { name: st.name, line: st.line, dist: Math.round(st.d) };
-  if (st.d <= MAX_DIST) near.push(c);
+  c.station = { name: st.name, line: st.line, dist: Math.round(st.d), level: LEVEL[st.name] ?? null };
+  if (st.d <= MAX_DIST && (c.station.level ?? 0) >= MIN_LEVEL) near.push(c);
   if (i % 100 === 0) console.log(`  좌표 ${i}/${cand.size} · 역 ${MAX_DIST}m 안 ${near.length}곳`);
 }
-console.log(`좌표 못 찾음 ${miss}곳 · 역 ${MAX_DIST}m 안 ${near.length}곳`);
+console.log(`좌표 못 찾음 ${miss}곳 · 역 ${MAX_DIST}m 안 · 역 라평 ${MIN_LEVEL} 이상 ${near.length}곳`);
 
 // ④ 건축물대장
 const pad4 = (s) => String(s || "0").padStart(4, "0");
@@ -102,22 +105,24 @@ for (const c of near) {
     const offiTitle = title.filter((r) => /오피스텔/.test(`${r.main} ${r.etc}`));
     const hoSum = title.reduce((s, r) => s + r.ho, 0);
     let units = null;
-    if (offiTitle.length && hoSum >= 300) {
+    let rowsGot = 0, rowsTotal = 0;
+    if (offiTitle.length && hoSum >= 400) {
       const seen = new Set();
-      let total = Infinity;
-      for (let p = 1; p <= 40 && (p - 1) * 1000 < total; p++) {
+      // ⚠️ 한 쪽에 몇 줄이 오는지는 API 가 정한다(1000을 청해도 100이 올 때가 있다) — 받은 줄 수로 끝을 판단한다.
+      //    (2026-12-09 첫 실행: 쪽 수를 1000줄 기준으로 셈해 마곡나루역보타닉 1,547호를 148호로 셌다)
+      for (let p = 1; p <= 400; p++) {
         const res = await bld("getBrExposPubuseAreaInfo", c, p);
-        total = res.total;
+        rowsTotal = res.total; rowsGot += res.rows.length;
         for (const r of res.rows) {
           if (!String(r.exposPubuseGbCdNm || "").includes("전유")) continue;
           if (!/오피스텔/.test(`${r.mainPurpsCdNm || ""} ${r.etcPurps || ""}`)) continue;
           seen.add(`${r.dongNm || ""}|${r.hoNm || ""}`);
         }
-        if (!res.rows.length) break;
+        if (!res.rows.length || rowsGot >= rowsTotal) break;
       }
       units = seen.size;
     }
-    out.push({ ...c, title, offiTitle: offiTitle.length, hoSum, units });
+    out.push({ ...c, title, offiTitle: offiTitle.length, hoSum, units, rowsGot, rowsTotal });
     console.log(`🏢 ${Object.keys(c.names)[0]} · ${c.station.name} ${c.station.dist}m · 표제부 호 ${hoSum} · 오피스텔 호 ${units ?? "-"}`);
   } catch (e) {
     out.push({ ...c, error: String(e.message || e).slice(0, 120) });
@@ -127,7 +132,7 @@ for (const c of near) {
 }
 writeFileSync("data/offi-newbuild.json", JSON.stringify({
   made: new Date().toISOString().slice(0, 10),
-  rule: { minYear: MIN_YEAR, maxDistM: MAX_DIST },
+  rule: { minYear: MIN_YEAR, maxDistM: MAX_DIST, minStationLevel: MIN_LEVEL },
   source: "국토부 오피스텔 매매 실거래(후보) · 카카오 주소 좌표 · 건축물대장 표제부·전유공용면적(오피스텔 호 수)",
   candidates: cand.size, geocodeMiss: miss, nearCount: near.length,
   items: out,
