@@ -5,13 +5,13 @@
     "aptNm": "삼성래미안",
     "type": "84",
     "from": "202001",
-    "to": "202611",
-    "monthsTried": 83,
+    "to": "202612",
+    "monthsTried": 84,
     "monthsFailed": 0,
-    "monthsTraded": 78,
+    "monthsTraded": 79,
     "peak": {
-      "manwon": 101800,
-      "date": "2026-10-26",
+      "manwon": 103000,
+      "date": "2026-11-27",
       "area": 84.918,
       "floor": 19
     },
@@ -759,6 +759,15 @@
     },
     {
       "ym": "202611",
+      "maxManwon": 103000,
+      "count": 5,
+      "area": 84.918,
+      "floor": 19,
+      "date": "2026-11-27",
+      "ok": true
+    },
+    {
+      "ym": "202612",
       "maxManwon": null,
       "count": 0,
       "area": null,
