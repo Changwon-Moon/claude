@@ -82,7 +82,7 @@ lawd=11350 umd=하계동 type=84 apt="학여울청구"
 lawd=41173 umd=비산동 type=84 apt="삼성래미안"
 lawd=41595 umd=반월동 type=59 apt="신동탄포레자이"
 lawd=11290 umd=돈암동 type=59 apt="한진(609-1)"
-lawd=41115 umd=매교동 type=59 apt="힐스테이트푸르지오수원" force=1
+lawd=41115 umd=매교동 type=59 apt="힐스테이트푸르지오수원"
 lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아" force=1
 lawd=11350 umd=하계동 type=59 apt="학여울청구" force=1
 lawd=41113 umd=권선동 type=84 apt="수원아이파크시티2단지"

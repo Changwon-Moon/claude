@@ -5,15 +5,15 @@
     "aptNm": "힐스테이트푸르지오수원",
     "type": "59",
     "from": "202001",
-    "to": "202611",
-    "monthsTried": 83,
+    "to": "202612",
+    "monthsTried": 84,
     "monthsFailed": 0,
-    "monthsTraded": 35,
+    "monthsTraded": 37,
     "peak": {
-      "manwon": 91000,
-      "date": "2026-10-31",
+      "manwon": 92000,
+      "date": "2026-11-27",
       "area": 59.88,
-      "floor": 10
+      "floor": 12
     },
     "source": "국토교통부 아파트 매매 실거래가 상세자료",
     "note": "월별 최고가. maxManwon=null 은 그달 거래가 없었다는 뜻이고, ok=false 면 수집을 못 한 달이라 **거래 유무를 모른다** — 곡선에서 이 둘을 같게 그리지 않는다. 직거래 제외. 단지 판정은 sameApt(괄호 안까지 대조)."
@@ -751,7 +751,7 @@
     {
       "ym": "202610",
       "maxManwon": 91000,
-      "count": 8,
+      "count": 9,
       "area": 59.88,
       "floor": 10,
       "date": "2026-10-31",
@@ -759,11 +759,20 @@
     },
     {
       "ym": "202611",
-      "maxManwon": null,
-      "count": 0,
-      "area": null,
-      "floor": null,
-      "date": null,
+      "maxManwon": 92000,
+      "count": 5,
+      "area": 59.88,
+      "floor": 12,
+      "date": "2026-11-27",
+      "ok": true
+    },
+    {
+      "ym": "202612",
+      "maxManwon": 89200,
+      "count": 1,
+      "area": 59.88,
+      "floor": 6,
+      "date": "2026-12-02",
       "ok": true
     }
   ]
