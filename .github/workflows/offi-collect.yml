@@ -42,9 +42,10 @@ jobs:
           echo "SCAN=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^scan=//p')" >> "$GITHUB_ENV"
           echo "MIN_LEVEL=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^min_level=//p')" >> "$GITHUB_ENV"
           echo "MAX_DIST=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^max_dist=//p')" >> "$GITHUB_ENV"
+          echo "RETRY=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^retry=//p')" >> "$GITHUB_ENV"
 
       - name: 오피스텔 매매 실거래 수집
-        if: env.CODES != ''
+        if: env.CODES != '' 
         env:
           MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
         run: |
@@ -70,8 +71,18 @@ jobs:
           MAX_DIST: ${{ env.MAX_DIST }}
         run: node scripts/offi-newbuild-scan.mjs
 
+      - name: 대장 0줄 단지 다시 찾기
+        if: always() && env.RETRY == 'true'
+        env:
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+        run: |
+          # 바로 앞 스캔 결과가 이 커밋보다 나중에 올라왔을 수 있다 — 최신을 받아 그 위에서 보완한다
+          git pull --rebase --autostash origin ${GITHUB_REF_NAME} || true
+          node scripts/offi-title-retry.mjs
+
       - name: 커밋
-        if: always() && env.CODES != ''
+        if: always() && (env.CODES != '' || env.RETRY == 'true')
         run: |
           {
             echo "# 오피스텔 매매 실거래 — 마지막 실행"
