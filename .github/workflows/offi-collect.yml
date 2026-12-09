@@ -33,7 +33,7 @@ jobs:
 
       - name: 대기열 읽기
         run: |
-          LINE=$(grep -v '^[[:space:]]*#' data/offi-queue.txt | grep -v '^[[:space:]]*$' | tail -1)
+          LINE=$(grep -v '^[[:space:]]*#' data/offi-queue.txt | grep -v '^[[:space:]]*$' | tail -1 || true)
           echo "대기열: $LINE"
           echo "CODES=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^codes=//p')" >> "$GITHUB_ENV"
           echo "MONTHS=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^months=//p')" >> "$GITHUB_ENV"
@@ -41,6 +41,7 @@ jobs:
           echo "NAMES=$(echo "$LINE" | sed -n 's/.*names=\(.*\)$/\1/p' | sed 's/ force=.*$//')" >> "$GITHUB_ENV"
 
       - name: 오피스텔 매매 실거래 수집
+        if: env.CODES != ''
         env:
           MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
         run: |
@@ -50,14 +51,14 @@ jobs:
             --out "$GITHUB_WORKSPACE/data/datasets/molit-offi" --probe "$GITHUB_WORKSPACE/data/offi-probe.md" $F
 
       - name: 단지 좌표 (카카오)
-        if: always()
+        if: always() && env.CODES != ''
         env:
           KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
         run: |
           [ -n "$NAMES" ] && node scripts/offi-geo.mjs "$NAMES" --out data/offi-geo.json || echo "이름 없음"
 
       - name: 커밋
-        if: always()
+        if: always() && env.CODES != ''
         run: |
           {
             echo "# 오피스텔 매매 실거래 — 마지막 실행"
