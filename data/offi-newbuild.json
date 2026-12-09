@@ -1521,7 +1521,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11110",
@@ -1564,12 +1565,25 @@
      "level": 4816
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "에비뉴 청계 Ⅰ",
+     "main": "공동주택",
+     "etc": "주상복합",
+     "ho": 68,
+     "hh": 99,
+     "apr": "20231030",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 68,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 종로구 숭인동 1419-2"
   },
   {
    "sggCd": "11110",
@@ -1619,12 +1633,25 @@
      "level": 4816
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "주건축물제1동",
+     "name": "숭인한성아펠시티",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 158,
+     "hh": 0,
+     "apr": "20210830",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 158,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 종로구 숭인동 1368"
   },
   {
    "sggCd": "11110",
@@ -1846,12 +1873,25 @@
      "level": 4816
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마실더퍼스트",
+     "main": "업무시설",
+     "etc": "주거형오피스텔, 휴게음식점",
+     "ho": 36,
+     "hh": 0,
+     "apr": "20230913",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 36,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 종로구 숭인동 241-19"
   },
   {
    "sggCd": "11110",
@@ -2031,12 +2071,25 @@
      "level": 4816
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "더 카르페디엠 종로 오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 제1근린생활시설(휴게음식점)",
+     "ho": 72,
+     "hh": 0,
+     "apr": "20220328",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 72,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 종로구 숭인동 201-25"
   },
   {
    "sggCd": "11110",
@@ -7135,12 +7188,25 @@
      "level": 8476
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "엘루이 일루프",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 96,
+     "hh": 0,
+     "apr": "20230127",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 96,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 중구 을지로5가 272-17"
   },
   {
    "sggCd": "11140",
@@ -7670,12 +7736,25 @@
      "level": 7675
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": " ",
+     "main": "업무시설",
+     "etc": "오피스텔(15호) 및 다세대주택(12세대)",
+     "ho": 12,
+     "hh": 15,
+     "apr": "20150909",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 12,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 중구 황학동 1546"
   },
   {
    "sggCd": "11140",
@@ -7685,7 +7764,7 @@
    "names": {
     "밸류 에스엘": 1
    },
-   "build": 0,
+   "build": 2017,
    "n": 1,
    "areas": {
     "43": [
@@ -7718,12 +7797,25 @@
      "level": 7675
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "밸류 에스엘",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 15,
+     "hh": 12,
+     "apr": "20170602",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 15,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "부번 0"
   },
   {
    "sggCd": "11140",
@@ -7778,12 +7870,25 @@
      "level": 7675
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "블루카운티Ⅱ",
+     "main": "업무시설",
+     "etc": "오피스텔,도시형생활주택",
+     "ho": 35,
+     "hh": 12,
+     "apr": "20140522",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 35,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 중구 황학동 1628"
   },
   {
    "sggCd": "11140",
@@ -7891,12 +7996,25 @@
      "level": 8476
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "오장동 오팰리오",
+     "name": "오장동 오팰리오",
+     "main": "업무시설",
+     "etc": "업무시설(주거용오피스텔),도시형생활주택(원룸형)",
+     "ho": 48,
+     "hh": 27,
+     "apr": "20210105",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 48,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 중구 오장동 139-7"
   },
   {
    "sggCd": "11140",
@@ -11716,12 +11834,25 @@
      "dist": 252
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "왕십리 큐브스테이트",
+     "main": "업무시설",
+     "etc": "업무시설,도시형생활주택,근린생활시설",
+     "ho": 58,
+     "hh": 27,
+     "apr": "20180921",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 58,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 성동구 행당동 286-25"
   },
   {
    "sggCd": "11200",
@@ -11809,12 +11940,25 @@
      "level": 6292
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "동우리즈힐스",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔 182실), 근린생활시설(7실)",
+     "ho": 189,
+     "hh": 0,
+     "apr": "20221004",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 189,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 성동구 용답동 229-1"
   },
   {
    "sggCd": "11200",
@@ -11896,12 +12040,25 @@
      "dist": 290
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "한성아펠타워",
+     "main": "업무시설",
+     "etc": "오피스텔,다세대주택,제1,2종근린생활시설",
+     "ho": 130,
+     "hh": 20,
+     "apr": "20170125",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 130,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 성동구 도선동 53"
   },
   {
    "sggCd": "11200",
@@ -11951,12 +12108,25 @@
      "level": 7675
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "센트럴큐브",
+     "main": "공동주택",
+     "etc": "도시형생활주택",
+     "ho": 19,
+     "hh": 75,
+     "apr": "20190404",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 19,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 성동구 상왕십리동 12-47"
   },
   {
    "sggCd": "11200",
@@ -12163,12 +12333,25 @@
      "dist": 345
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "왕십리렉스프리미엄오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 231,
+     "hh": 0,
+     "apr": "20200602",
+     "floors": 18,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 231,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 성동구 도선동 257"
   },
   {
    "sggCd": "11200",
@@ -17027,12 +17210,25 @@
      "level": 9107
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "리버 비스타 구의",
+     "main": "업무시설",
+     "etc": "오피스텔(107실),근린생활시설",
+     "ho": 107,
+     "hh": 0,
+     "apr": "20190516",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 107,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 광진구 구의동 243-13"
   },
   {
    "sggCd": "11215",
@@ -17157,12 +17353,25 @@
      "level": 9378
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "신원리브웰 화양동 주상복합",
+     "main": "제2종근린생활시설",
+     "etc": "업무시설(오피스텔 36호),아파트(도시형생활주택원룸형 28호),근린생활시설",
+     "ho": 36,
+     "hh": 28,
+     "apr": "20190725",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 36,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 광진구 화양동 111-88"
   },
   {
    "sggCd": "11215",
@@ -17438,12 +17647,25 @@
      "level": 9107
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "구의 에코하임",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔-6호), 도시형생활주택(단지형다세대-8세대)",
+     "ho": 6,
+     "hh": 8,
+     "apr": "20250520",
+     "floors": 8,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 6,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 광진구 구의동 251-171"
   },
   {
    "sggCd": "11215",
@@ -17496,12 +17718,25 @@
      "level": 9107
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "솔렌시아",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔 (23실)),공동주택(도시형생활주택(원룸형 29세대))",
+     "ho": 30,
+     "hh": 29,
+     "apr": "20150122",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 30,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 광진구 구의동 251-177"
   },
   {
    "sggCd": "11215",
@@ -22865,12 +23100,25 @@
      "level": 7291
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "동대문한양아이클래스",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)외 2",
+     "ho": 131,
+     "hh": 60,
+     "apr": "20140113",
+     "floors": 19,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 131,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 동대문구 용두동 112-8"
   },
   {
    "sggCd": "11230",
@@ -23893,12 +24141,25 @@
      "dist": 454
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "디크라쎄",
+     "main": "업무시설",
+     "etc": "업무시설, 근린생활시설",
+     "ho": 99,
+     "hh": 0,
+     "apr": "20190906",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 99,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 동대문구 이문동 255-192"
   },
   {
    "sggCd": "11230",
@@ -24095,12 +24356,25 @@
      "dist": 109
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "청량리 창보리버리치Ⅲ",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 54,
+     "hh": 0,
+     "apr": "20220622",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 54,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 동대문구 전농동 620-20"
   },
   {
    "sggCd": "11230",
@@ -24155,12 +24429,25 @@
      "level": 6292
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "양지 쉐르빌아파트",
+     "main": "공동주택",
+     "etc": "아파트, 오피스텔",
+     "ho": 8,
+     "hh": 28,
+     "apr": "20160901",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 8,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 동대문구 장안동 415-1"
   },
   {
    "sggCd": "11230",
@@ -24202,12 +24489,25 @@
      "dist": 305
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "청량리역 해링턴플레이스",
+     "main": "공동주택",
+     "etc": "공동주택(아파트),업무시설(오피스텔,사무소),판매시설,운동시설,근린생활시설",
+     "ho": 246,
+     "hh": 220,
+     "apr": "20230130",
+     "floors": 40,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 246,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 동대문구 용두동 797"
   },
   {
    "sggCd": "11230",
@@ -29524,12 +29824,25 @@
      "dist": 97
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "두진 아이브",
+     "main": "업무시설",
+     "etc": "다세대주택(도시형생활주택/원룸형),업무시설(오피스텔)",
+     "ho": 8,
+     "hh": 8,
+     "apr": "20150924",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 8,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 은평구 불광동 281-141"
   },
   {
    "sggCd": "11380",
@@ -29700,12 +30013,25 @@
      "dist": 272
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "동건타워",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 근린생활시설(3호)",
+     "ho": 92,
+     "hh": 0,
+     "apr": "20220414",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 92,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 은평구 응암동 599-1"
   },
   {
    "sggCd": "11380",
@@ -29757,12 +30083,25 @@
      "dist": 190
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "디앤제이하우징",
+     "main": "업무시설",
+     "etc": "공동주택(다세대주택),업무시설(오피스텔),근린생활시설",
+     "ho": 9,
+     "hh": 7,
+     "apr": "20190711",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 9,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 은평구 불광동 281-23"
   },
   {
    "sggCd": "11380",
@@ -29816,7 +30155,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11380",
@@ -29885,7 +30225,7 @@
    "names": {
     "CS아르체": 2
    },
-   "build": 0,
+   "build": 2017,
    "n": 2,
    "areas": {
     "45": [
@@ -29923,7 +30263,44 @@
      "level": 4982
     }
    },
-   "error": "Unexpected end of JSON input"
+   "title": [
+    {
+     "dong": "101동",
+     "name": "CS아르체",
+     "main": "업무시설",
+     "etc": "다세대주택(도시형생활주택/단지형다세대),업무시설(오피스텔),근린생활시설",
+     "ho": 27,
+     "hh": 12,
+     "apr": "20170619",
+     "floors": 11,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "103동",
+     "name": "CS아르체",
+     "main": "공동주택",
+     "etc": "다세대주택(도시형생활주택/단지형다세대)",
+     "ho": 0,
+     "hh": 19,
+     "apr": "20170619",
+     "floors": 6,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "102동",
+     "name": "CS아르체",
+     "main": "공동주택",
+     "etc": "다세대주택(도시형생활주택/단지형다세대)",
+     "ho": 0,
+     "hh": 18,
+     "apr": "20170619",
+     "floors": 6,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 27,
+   "titleVia": "도로명→서울 은평구 녹번동 81-17"
   },
   {
    "sggCd": "11380",
@@ -30027,7 +30404,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11380",
@@ -36508,12 +36886,25 @@
      "level": 6453
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "태림센트윈상암",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 근린생활시설",
+     "ho": 134,
+     "hh": 0,
+     "apr": "20191111",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 134,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 마포구 성산동 593-10"
   },
   {
    "sggCd": "11440",
@@ -36597,12 +36988,25 @@
      "level": 6453
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "상암 카리스 다올림 오피스텔",
+     "main": "업무시설",
+     "etc": "오피스텔,근린생활시설",
+     "ho": 152,
+     "hh": 0,
+     "apr": "20180928",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 152,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 마포구 성산동 593-11"
   },
   {
    "sggCd": "11440",
@@ -36854,12 +37258,25 @@
      "level": 6453
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "동우 자인채 스토리 상암",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 근린생활시설",
+     "ho": 253,
+     "hh": 0,
+     "apr": "20180720",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 253,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 마포구 성산동 593-3"
   },
   {
    "sggCd": "11440",
@@ -37286,12 +37703,25 @@
      "level": 9050
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "노벨리아 서교",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 115,
+     "hh": 0,
+     "apr": "20180328",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 115,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 마포구 서교동 354-9"
   },
   {
    "sggCd": "11440",
@@ -37427,12 +37857,25 @@
      "level": 6453
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "태림센트윈Ⅱ",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 근린생활시설",
+     "ho": 181,
+     "hh": 0,
+     "apr": "20211005",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 181,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 마포구 성산동 592-2"
   },
   {
    "sggCd": "11440",
@@ -41629,12 +42072,25 @@
      "level": 6518
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마곡헤리움2차",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 322,
+     "hh": 0,
+     "apr": "20160426",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 322,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 마곡동 758-3"
   },
   {
    "sggCd": "11500",
@@ -41890,12 +42346,36 @@
      "dist": 101
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "102동",
+     "name": "루나클래식",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 51,
+     "hh": 0,
+     "apr": "20211029",
+     "floors": 14,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "101동",
+     "name": "루나클래식",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 공동주택(다세대주택), 근린생활시설",
+     "ho": 28,
+     "hh": 12,
+     "apr": "20211029",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 2,
+   "hoSum": 79,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 등촌동 630-4"
   },
   {
    "sggCd": "11500",
@@ -42054,12 +42534,25 @@
      "dist": 309
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마곡역센트럴푸르지오시티",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 551,
+     "hh": 0,
+     "apr": "20160603",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 551,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 마곡동 773-1"
   },
   {
    "sggCd": "11500",
@@ -42293,12 +42786,25 @@
      "dist": 250
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "힐스테이트 에코 마곡역",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 615,
+     "hh": 0,
+     "apr": "20171213",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 615,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 마곡동 773"
   },
   {
    "sggCd": "11500",
@@ -42752,12 +43258,25 @@
      "dist": 150
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마곡센트럴대방디엠시티오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 1403,
+     "hh": 0,
+     "apr": "20170104",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 1403,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 마곡동 776-2"
   },
   {
    "sggCd": "11500",
@@ -47724,7 +48243,7 @@
    "names": {
     "제니스알앤씨": 1
    },
-   "build": 0,
+   "build": 2017,
    "n": 1,
    "areas": {
     "41": [
@@ -47756,12 +48275,25 @@
      "dist": 335
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "제니스알앤씨",
+     "main": "공동주택",
+     "etc": "업무시설(오피스텔),도시형생활주택",
+     "ho": 4,
+     "hh": 20,
+     "apr": "20170710",
+     "floors": 7,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 4,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 염창동 252-2"
   },
   {
    "sggCd": "11500",
@@ -47898,12 +48430,25 @@
      "dist": 198
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "목동더채움",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 공동주택(다세대-도시형생활주택)",
+     "ho": 28,
+     "hh": 10,
+     "apr": "20230731",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 28,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 염창동 262-5"
   },
   {
    "sggCd": "11500",
@@ -47952,12 +48497,25 @@
      "dist": 359
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "더 자하",
+     "name": "더 자하",
+     "main": "업무시설",
+     "etc": "오피스텔, 도시형생활주택(단지형 다세대), 근린생활시설",
+     "ho": 79,
+     "hh": 22,
+     "apr": "20220722",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 79,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 내발산동 702-4"
   },
   {
    "sggCd": "11500",
@@ -48340,12 +48898,25 @@
      "level": 5898
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "한양 더챔버",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),제1,2종근린생활시설",
+     "ho": 241,
+     "hh": 0,
+     "apr": "20241128",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 241,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 화곡동 1064"
   },
   {
    "sggCd": "11500",
@@ -48387,12 +48958,25 @@
      "dist": 319
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "메종드NK",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 31,
+     "hh": 17,
+     "apr": "20211201",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 31,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강서구 등촌동 649-13"
   },
   {
    "sggCd": "11500",
@@ -53337,12 +53921,25 @@
      "dist": 216
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "당산역해링턴타워",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 734,
+     "hh": 0,
+     "apr": "20151022",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 734,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 당산동5가 9-3"
   },
   {
    "sggCd": "11560",
@@ -53394,12 +53991,25 @@
      "dist": 325
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "미라클시티",
+     "main": "업무시설",
+     "etc": "업무시설, 제2종근린생활시설",
+     "ho": 94,
+     "hh": 0,
+     "apr": "20220105",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 94,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 당산동2가 12-2"
   },
   {
    "sggCd": "11560",
@@ -53481,7 +54091,55 @@
      "dist": 287
     }
    },
-   "error": "Unexpected end of JSON input"
+   "title": [
+    {
+     "dong": "103동",
+     "name": "에듀시티에비앙",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 48,
+     "hh": 0,
+     "apr": "20171204",
+     "floors": 13,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "102동",
+     "name": "에듀시티에비앙",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 48,
+     "hh": 0,
+     "apr": "20171204",
+     "floors": 13,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "104동",
+     "name": "에듀시티에비앙",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 48,
+     "hh": 0,
+     "apr": "20171204",
+     "floors": 13,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "101동",
+     "name": "에듀시티에비앙",
+     "main": "업무시설",
+     "etc": "업무시설 및 제1종근린생활시설",
+     "ho": 51,
+     "hh": 0,
+     "apr": "20171204",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 0,
+   "hoSum": 195,
+   "titleVia": "도로명→서울 영등포구 양평동5가 51"
   },
   {
    "sggCd": "11560",
@@ -53658,12 +54316,36 @@
      "dist": 488
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "101동",
+     "name": "문래투웨니퍼스트",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 64,
+     "hh": 0,
+     "apr": "20181102",
+     "floors": 17,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "102동",
+     "name": "문래투웨니퍼스트",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 64,
+     "hh": 0,
+     "apr": "20181102",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 2,
+   "hoSum": 128,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 문래동6가 29-1"
   },
   {
    "sggCd": "11560",
@@ -53784,12 +54466,25 @@
      "dist": 383
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": "당산역 리버리치 오피스텔",
+     "name": "당산역 리버리치 오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 173,
+     "hh": 0,
+     "apr": "20160816",
+     "floors": 19,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 173,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 영등포동8가 86"
   },
   {
    "sggCd": "11560",
@@ -53854,12 +54549,25 @@
      "level": 7726
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "여의도 해피트리",
+     "name": "여의도 해피트리",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 168,
+     "hh": 0,
+     "apr": "20240311",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 168,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 영등포동2가 330"
   },
   {
    "sggCd": "11560",
@@ -58533,12 +59241,25 @@
      "level": 13212
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "소담더블린",
+     "main": "업무시설",
+     "etc": "업무시설, 제1종근린생활시설",
+     "ho": 169,
+     "hh": 0,
+     "apr": "20180328",
+     "floors": 19,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 169,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 영등포동3가 1-9"
   },
   {
    "sggCd": "11560",
@@ -58630,12 +59351,36 @@
      "dist": 269
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "102동",
+     "name": "소미 더클래스 한강",
+     "main": "업무시설",
+     "etc": "오피스텔,근린생활시설,단지형연립주택",
+     "ho": 37,
+     "hh": 26,
+     "apr": "20231208",
+     "floors": 12,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "101동",
+     "name": "소미 더클래스 한강",
+     "main": "업무시설",
+     "etc": "오피스텔,근린생활시설,단지형연립주택",
+     "ho": 36,
+     "hh": 25,
+     "apr": "20231208",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 2,
+   "hoSum": 73,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 당산동6가 341-1"
   },
   {
    "sggCd": "11560",
@@ -58645,7 +59390,7 @@
    "names": {
     "콘펠리체": 6
    },
-   "build": 0,
+   "build": 2018,
    "n": 6,
    "areas": {
     "15": [
@@ -58704,12 +59449,25 @@
      "dist": 337
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "콘펠리체",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 113,
+     "hh": 0,
+     "apr": "20180810",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 113,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 신길동 449-20"
   },
   {
    "sggCd": "11560",
@@ -58929,12 +59687,25 @@
      "dist": 210
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "성운쉐르빌",
+     "main": "공동주택",
+     "etc": "오피스텔 및 다세대주택",
+     "ho": 2,
+     "hh": 8,
+     "apr": "20180104",
+     "floors": 6,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 2,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 양평동1가 222-8"
   },
   {
    "sggCd": "11560",
@@ -58983,12 +59754,25 @@
      "dist": 388
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "펫앤스테이",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 근린생활시설",
+     "ho": 149,
+     "hh": 0,
+     "apr": "20160729",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 149,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 양평동6가 8"
   },
   {
    "sggCd": "11560",
@@ -59120,12 +59904,25 @@
      "dist": 374
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "J.W 카리스",
+     "main": "업무시설",
+     "etc": "오피스텔 및 다세대주택",
+     "ho": 14,
+     "hh": 16,
+     "apr": "20180927",
+     "floors": 9,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 14,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 당산동1가 185-22"
   },
   {
    "sggCd": "11560",
@@ -63080,12 +63877,25 @@
      "level": 13212
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "리치팰리스",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 56,
+     "hh": 0,
+     "apr": "20211229",
+     "floors": 9,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 56,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 영등포동2가 94-307"
   },
   {
    "sggCd": "11560",
@@ -63128,12 +63938,25 @@
      "level": 13212
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "현대팰리스",
+     "main": "공동주택",
+     "etc": "공동주택, 오피스텔",
+     "ho": 16,
+     "hh": 29,
+     "apr": "20161020",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 16,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 영등포구 영등포동2가 28-138"
   },
   {
    "sggCd": "11560",
@@ -63239,7 +64062,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11560",
@@ -63287,7 +64111,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11560",
@@ -63542,7 +64367,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11560",
@@ -67513,7 +68339,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "11620",
@@ -67572,12 +68399,25 @@
      "dist": 454
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "신대방 노블루체",
+     "main": "업무시설",
+     "etc": "업무시설 외 3",
+     "ho": 104,
+     "hh": 24,
+     "apr": "20190628",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 104,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 관악구 신림동 530-1"
   },
   {
    "sggCd": "11620",
@@ -67707,12 +68547,25 @@
      "dist": 182
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "서울대역 마에스트로",
+     "main": "업무시설",
+     "etc": "업무시설외3",
+     "ho": 213,
+     "hh": 84,
+     "apr": "20120423",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 213,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 관악구 봉천동 869-6"
   },
   {
    "sggCd": "11620",
@@ -68163,12 +69016,25 @@
      "dist": 270
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "리치타워",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 82,
+     "hh": 0,
+     "apr": "20180328",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 82,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 관악구 봉천동 1598-7"
   },
   {
    "sggCd": "11620",
@@ -68534,12 +69400,25 @@
      "dist": 419
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "더울림메트로타워",
+     "main": "업무시설",
+     "etc": "업무시설 외2",
+     "ho": 99,
+     "hh": 28,
+     "apr": "20220216",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 99,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 관악구 봉천동 32-1"
   },
   {
    "sggCd": "11620",
@@ -73363,12 +74242,25 @@
      "dist": 220
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": "한라비발디스튜디오193",
+     "name": "한라비발디스튜디오193",
+     "main": "공동주택",
+     "etc": "공동주택,업무시설,근린생활시설",
+     "ho": 65,
+     "hh": 149,
+     "apr": "20130708",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 65,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 서초구 서초동 1363-25"
   },
   {
    "sggCd": "11650",
@@ -73411,12 +74303,25 @@
      "level": 13745
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "블루힐65",
+     "name": "블루힐65",
+     "main": "업무시설",
+     "etc": "주거용 오피스텔",
+     "ho": 54,
+     "hh": 11,
+     "apr": "20130903",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 54,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 서초구 서초동 1553-15"
   },
   {
    "sggCd": "11650",
@@ -73470,12 +74375,36 @@
      "dist": 181
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "102동",
+     "name": "방배 노블루체 서리풀",
+     "main": "업무시설",
+     "etc": "오피스텔(주거용)",
+     "ho": 18,
+     "hh": 12,
+     "apr": "20200316",
+     "floors": 11,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "101동",
+     "name": "방배 노블루체 서리풀",
+     "main": "업무시설",
+     "etc": "오피스텔(주거용)",
+     "ho": 33,
+     "hh": 16,
+     "apr": "20200316",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 2,
+   "hoSum": 51,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 서초구 방배동 426-1"
   },
   {
    "sggCd": "11650",
@@ -73839,12 +74768,25 @@
      "dist": 260
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "월드메르디앙 서초",
+     "name": "월드메르디앙 서초",
+     "main": "공동주택",
+     "etc": "공동주택(아파트),업무시설(오피스텔),제1종근린생활시설(소매점,의원)",
+     "ho": 32,
+     "hh": 28,
+     "apr": "20260604",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 32,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 서초구 방배동 422-1"
   },
   {
    "sggCd": "11650",
@@ -73947,12 +74889,25 @@
      "level": 13745
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "디오페라 서초 해링턴타워",
+     "name": "디오페라 서초 해링턴타워",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 266,
+     "hh": 0,
+     "apr": "20260424",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 266,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 서초구 서초동 1593-1"
   },
   {
    "sggCd": "11680",
@@ -80621,12 +81576,25 @@
      "level": 8681
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "문정 아이파크",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 743,
+     "hh": 0,
+     "apr": "20171129",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 743,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 문정동 652-5"
   },
   {
    "sggCd": "11710",
@@ -81315,12 +82283,25 @@
      "dist": 413
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "송파 아이파크",
+     "name": "송파 아이파크",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),판매시설",
+     "ho": 1384,
+     "hh": 0,
+     "apr": "20150720",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 1384,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 문정동 624"
   },
   {
    "sggCd": "11710",
@@ -81635,12 +82616,25 @@
      "dist": 72
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "현진타워",
+     "name": "현진타워",
+     "main": "업무시설",
+     "etc": "오피스텔,다세대주택,제1종근린생활시설(소매점)",
+     "ho": 19,
+     "hh": 15,
+     "apr": "20150508",
+     "floors": 8,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 19,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 가락동 171"
   },
   {
    "sggCd": "11710",
@@ -81807,12 +82801,25 @@
      "level": 8681
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "힐스테이트에코문정",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 643,
+     "hh": 0,
+     "apr": "20180320",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 643,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 문정동 652-4"
   },
   {
    "sggCd": "11710",
@@ -82295,12 +83302,25 @@
      "level": 11429
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "올림픽파크리움",
+     "main": "업무시설",
+     "etc": "도시형생활주택,업무시설,근린생활시설",
+     "ho": 70,
+     "hh": 51,
+     "apr": "20161102",
+     "floors": 19,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 70,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 방이동 51"
   },
   {
    "sggCd": "11710",
@@ -86359,12 +87379,25 @@
      "level": 13751
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "엘루이시티",
+     "name": "엘루이시티",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 288,
+     "hh": 0,
+     "apr": "20191127",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 288,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 방이동 28-2"
   },
   {
    "sggCd": "11710",
@@ -86452,12 +87485,25 @@
      "level": 14517
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "잠실 M타워",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 255,
+     "hh": 0,
+     "apr": "20181214",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 255,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "같은 지번 다시"
   },
   {
    "sggCd": "11710",
@@ -86514,12 +87560,25 @@
      "dist": 248
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "NS파인트리",
+     "main": "업무시설",
+     "etc": "업무시설,도시형생활주택,근린생활시설",
+     "ho": 109,
+     "hh": 48,
+     "apr": "20210303",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 109,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 잠실동 183-12"
   },
   {
    "sggCd": "11710",
@@ -86618,12 +87677,25 @@
      "level": 14517
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "잠실 포레디움",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 125,
+     "hh": 0,
+     "apr": "20190110",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 125,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 잠실동 176"
   },
   {
    "sggCd": "11710",
@@ -86817,12 +87889,25 @@
      "level": 11429
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "테라412",
+     "main": "업무시설",
+     "etc": "주거형오피스텔,근린생활시설",
+     "ho": 99,
+     "hh": 0,
+     "apr": "20241114",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 99,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 송파구 방이동 41-2"
   },
   {
    "sggCd": "11710",
@@ -91609,12 +92694,25 @@
      "level": 7013
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "힐스테이트 천호역 젠트리스",
+     "name": "힐스테이트 천호역 젠트리스",
+     "main": "공동주택",
+     "etc": "공동주택(아파트),업무시설(오피스텔),업무시설,근린생활시설,판매시설",
+     "ho": 548,
+     "hh": 160,
+     "apr": "20240530",
+     "floors": 45,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 548,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강동구 성내동 610"
   },
   {
    "sggCd": "11740",
@@ -91799,12 +92897,25 @@
      "dist": 354
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "청광플러스원큐브3차",
+     "main": "공동주택",
+     "etc": "공동주택,업무시설,제1,2종근린생활시설",
+     "ho": 84,
+     "hh": 207,
+     "apr": "20141006",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 84,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강동구 길동 415-16"
   },
   {
    "sggCd": "11740",
@@ -91851,12 +92962,25 @@
      "dist": 427
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "더힐스빌",
+     "main": "업무시설",
+     "etc": "업무시설,공동주택,제1종근린생활시설",
+     "ho": 18,
+     "hh": 16,
+     "apr": "20200406",
+     "floors": 9,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 18,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강동구 길동 350-3"
   },
   {
    "sggCd": "11740",
@@ -91905,12 +93029,25 @@
      "dist": 240
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "현일 디와이디",
+     "main": "업무시설",
+     "etc": "도시형생활주택,업무시설",
+     "ho": 24,
+     "hh": 20,
+     "apr": "20190830",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 24,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강동구 천호동 163-7"
   },
   {
    "sggCd": "11740",
@@ -92078,12 +93215,25 @@
      "dist": 310
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "성우스타팰리스",
+     "main": "업무시설",
+     "etc": "다세대주택,업무시설,제1종근린생활시설",
+     "ho": 28,
+     "hh": 20,
+     "apr": "20190503",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 28,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→서울 강동구 천호동 169-12"
   },
   {
    "sggCd": "11740",
@@ -96604,7 +97754,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "41131",
@@ -96698,7 +97849,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "41131",
@@ -96757,7 +97909,8 @@
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleMissing": true
   },
   {
    "sggCd": "41131",
@@ -96767,7 +97920,7 @@
    "names": {
     "이한팔라티움B": 1
    },
-   "build": 0,
+   "build": 2017,
    "n": 1,
    "areas": {
     "80": [
@@ -96799,12 +97952,25 @@
      "dist": 237
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": "주건축물제1동",
+     "name": "이한팔라티움B",
+     "main": "업무시설",
+     "etc": "업무시설, 공동주택(다세대주택)",
+     "ho": 12,
+     "hh": 4,
+     "apr": "20170629",
+     "floors": 9,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 12,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 성남시 수정구 신흥동 4206"
   },
   {
    "sggCd": "41131",
@@ -96865,12 +98031,25 @@
      "dist": 327
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "주건축물제1동",
+     "name": "더 하우스 스테이션",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 26,
+     "hh": 0,
+     "apr": "20180105",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 26,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 성남시 수정구 신흥동 2555"
   },
   {
    "sggCd": "41131",
@@ -96912,12 +98091,25 @@
      "dist": 452
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "1동",
+     "name": "네이처빌",
+     "main": "공동주택",
+     "etc": "공동주택(다세대주택),제2종근린생활시설,업무시설(오피스텔)",
+     "ho": 8,
+     "hh": 8,
+     "apr": "20170918",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 8,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 성남시 수정구 신흥동 3443"
   },
   {
    "sggCd": "41131",
@@ -102750,12 +103942,25 @@
      "dist": 464
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "정자역 엠코헤리츠 3단지",
+     "name": "정자역 엠코헤리츠 3단지",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),제1,2종근린생활시설",
+     "ho": 236,
+     "hh": 0,
+     "apr": "20141028",
+     "floors": 12,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 236,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 성남시 분당구 정자동 166-2"
   },
   {
    "sggCd": "41135",
@@ -102807,12 +104012,25 @@
      "dist": 243
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "SG타워",
+     "name": "SG타워",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔,업무시설),제1종근린생활시설",
+     "ho": 126,
+     "hh": 0,
+     "apr": "20140820",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 126,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 성남시 분당구 삼평동 655"
   },
   {
    "sggCd": "41135",
@@ -104137,12 +105355,25 @@
      "dist": 238
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": "세기파크뷰",
+     "name": "세기파크뷰",
+     "main": "업무시설",
+     "etc": "공동주택,업무시설,근린생활시설",
+     "ho": 32,
+     "hh": 28,
+     "apr": "20160621",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 32,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 안양시 동안구 관양동 1506-3"
   },
   {
    "sggCd": "41173",
@@ -104680,12 +105911,25 @@
      "dist": 357
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "미래센트럴타워",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 43,
+     "hh": 15,
+     "apr": "20221007",
+     "floors": 22,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 43,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 안양시 동안구 관양동 1507-22"
   },
   {
    "sggCd": "41173",
@@ -104916,12 +106160,25 @@
      "dist": 465
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "평촌푸르지오센트럴파크",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),숙박시설(생활숙박시설),제1,2종근린생활시설",
+     "ho": 765,
+     "hh": 0,
+     "apr": "20240430",
+     "floors": 48,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 765,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 안양시 동안구 관양동 1591-6"
   },
   {
    "sggCd": "41173",
@@ -110116,12 +111373,25 @@
      "dist": 147
     }
    },
-   "title": [],
-   "offiTitle": 0,
+   "title": [
+    {
+     "dong": "하남미사 롯데캐슬 스타",
+     "name": "하남미사롯데캐슬스타 하남미사롯데캐슬스타",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 0,
+     "hh": 0,
+     "apr": "20191206",
+     "floors": 29,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
    "hoSum": 0,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "부번 0"
   },
   {
    "sggCd": "41450",
@@ -112212,12 +113482,25 @@
      "dist": 320
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마들렌",
+     "main": "업무시설",
+     "etc": "오피스텔 및 제1,2종 근린생활시설",
+     "ho": 187,
+     "hh": 0,
+     "apr": "20180403",
+     "floors": 13,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 187,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 하남시 망월동 1087"
   },
   {
    "sggCd": "41450",
@@ -112336,7 +113619,7 @@
    "names": {
     "스타파크": 10
    },
-   "build": 0,
+   "build": 2018,
    "n": 10,
    "areas": {
     "19": [
@@ -112415,12 +113698,25 @@
      "dist": 287
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "스타파크",
+     "name": "스타파크",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔), 업무시설(사무소), 근린생활시설",
+     "ho": 141,
+     "hh": 0,
+     "apr": "20180806",
+     "floors": 17,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 141,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 하남시 망월동 1119"
   },
   {
    "sggCd": "41450",
@@ -112568,12 +113864,25 @@
      "dist": 227
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": "미사랑데르Ⅲ",
+     "name": "미사랑데르Ⅲ",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 123,
+     "hh": 0,
+     "apr": "20180525",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 123,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 하남시 망월동 1121-2"
   },
   {
    "sggCd": "41450",
@@ -112809,12 +114118,25 @@
      "dist": 110
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "미사 아넬로 스위첸",
+     "name": "미사 아넬로 스위첸",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 497,
+     "hh": 0,
+     "apr": "20251103",
+     "floors": 22,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 497,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 하남시 망월동 1129"
   },
   {
    "sggCd": "41465",
@@ -113765,12 +115087,25 @@
      "dist": 62
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "광교2차 푸르지오시티 C동",
+     "name": "광교2차 푸르지오시티 C동",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설",
+     "ho": 287,
+     "hh": 0,
+     "apr": "20140603",
+     "floors": 10,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 287,
    "units": null,
    "rowsGot": 0,
-   "rowsTotal": 0
+   "rowsTotal": 0,
+   "titleVia": "도로명→경기 용인시 수지구 상현동 1117-5"
   },
   {
    "sggCd": "41465",
@@ -116499,5 +117834,10 @@
    "rowsGot": 0,
    "rowsTotal": 0
   }
- ]
+ ],
+ "titleRetry": {
+  "fixed": 94,
+  "still": 10,
+  "at": "2026-12-09"
+ }
 }
