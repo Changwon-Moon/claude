@@ -1516,13 +1516,26 @@
      "level": 4816
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "디세븐",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 76,
+     "hh": 0,
+     "apr": "20141029",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 76,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 종로구 숭인동 313-12"
   },
   {
    "sggCd": "11110",
@@ -30111,7 +30124,7 @@
    "names": {
     "뉴월드애필리움": 2
    },
-   "build": 0,
+   "build": 2017,
    "n": 2,
    "areas": {
     "57": [
@@ -30150,13 +30163,26 @@
      "dist": 337
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "뉴월드애필리움",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),근린생활시설,공동주택(다세대주택)",
+     "ho": 28,
+     "hh": 12,
+     "apr": "20170515",
+     "floors": 11,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 28,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 은평구 응암동 599-15"
   },
   {
    "sggCd": "11380",
@@ -30399,13 +30425,26 @@
      "dist": 393
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "미가 마하나임 응암2",
+     "main": "공동주택",
+     "etc": "공동주택(아파트), 업무시설(오피스텔), 근린생활시설",
+     "ho": 18,
+     "hh": 60,
+     "apr": "20260528",
+     "floors": 20,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 18,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 은평구 응암동 376-1"
   },
   {
    "sggCd": "11380",
@@ -64057,13 +64096,26 @@
      "dist": 442
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "루체빌",
+     "main": "공동주택",
+     "etc": "공동주택",
+     "ho": 8,
+     "hh": 16,
+     "apr": "20180314",
+     "floors": 7,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 8,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 영등포구 양평동4가 34-10"
   },
   {
    "sggCd": "11560",
@@ -64106,13 +64158,26 @@
      "level": 8028
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "위너스하임",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),공동주택(다세대주택)",
+     "ho": 18,
+     "hh": 12,
+     "apr": "20171124",
+     "floors": 9,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 18,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 영등포구 영등포동7가 94-369"
   },
   {
    "sggCd": "11560",
@@ -64362,13 +64427,26 @@
      "level": 8028
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "리저브오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 32,
+     "hh": 0,
+     "apr": "20180706",
+     "floors": 8,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 32,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 영등포구 영등포동6가 100"
   },
   {
    "sggCd": "11560",
@@ -68334,13 +68412,26 @@
      "dist": 226
     }
    },
-   "title": [],
+   "title": [
+    {
+     "dong": " ",
+     "name": "더헤르미온",
+     "main": "업무시설",
+     "etc": "업무시설 외 3",
+     "ho": 114,
+     "hh": 49,
+     "apr": "20210331",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
    "offiTitle": 0,
-   "hoSum": 0,
+   "hoSum": 114,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→서울 관악구 봉천동 1666-51"
   },
   {
    "sggCd": "11620",
@@ -97749,13 +97840,26 @@
      "dist": 69
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": "The Zen City 오피스텔",
+     "name": "The Zen City 오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 72,
+     "hh": 0,
+     "apr": "20230217",
+     "floors": 16,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 72,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→경기 성남시 수정구 신흥동 2506"
   },
   {
    "sggCd": "41131",
@@ -97844,13 +97948,26 @@
      "level": 4602
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "코지팰리스",
+     "main": "업무시설",
+     "etc": "오피스텔",
+     "ho": 81,
+     "hh": 21,
+     "apr": "20200623",
+     "floors": 14,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 81,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→경기 성남시 수정구 태평동 6524"
   },
   {
    "sggCd": "41131",
@@ -97904,13 +98021,26 @@
      "dist": 420
     }
    },
-   "title": [],
-   "offiTitle": 0,
-   "hoSum": 0,
+   "title": [
+    {
+     "dong": " ",
+     "name": "마나하임",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔),공동주택(다세대주택)",
+     "ho": 29,
+     "hh": 2,
+     "apr": "20190329",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "offiTitle": 1,
+   "hoSum": 29,
    "units": null,
    "rowsGot": 0,
    "rowsTotal": 0,
-   "titleMissing": true
+   "titleMissing": true,
+   "titleVia": "도로명→경기 성남시 수정구 신흥동 3767"
   },
   {
    "sggCd": "41131",
@@ -117861,13 +117991,149 @@
     "dist": 627,
     "level": 6205
    },
-   "title": [],
-   "note": "오너 지정 추가(627m) — 표제부만 보려고 넣음"
+   "title": [
+    {
+     "dong": "근생2동",
+     "name": "에듀하임1309오피스텔",
+     "main": "제1종근린생활시설",
+     "etc": "제1종근린생활시설(휴게음식점)",
+     "ho": 1,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 1,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "107동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 105,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "104동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 131,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "105동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 126,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "103동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 324,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "108동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 153,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "106동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 134,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "근생4동",
+     "name": "에듀하임1309오피스텔",
+     "main": "제1종근린생활시설",
+     "etc": "제1종근린생활시설",
+     "ho": 3,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 1,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "근생3동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 1,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 1,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "근생1동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설",
+     "ho": 1,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 1,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "101동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 140,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    },
+    {
+     "dong": "102동",
+     "name": "에듀하임1309오피스텔",
+     "main": "업무시설",
+     "etc": "업무시설(오피스텔)",
+     "ho": 309,
+     "hh": 0,
+     "apr": "20140228",
+     "floors": 15,
+     "regstr": "표제부"
+    }
+   ],
+   "note": "오너 지정 추가(627m) — 표제부만 보려고 넣음",
+   "offiTitle": 8,
+   "hoSum": 1428,
+   "titleVia": "도로명→경기 수원시 영통구 이의동 1352"
   }
  ],
  "titleRetry": {
-  "fixed": 94,
-  "still": 10,
+  "fixed": 11,
+  "still": 0,
   "at": "2026-12-09"
  }
 }
