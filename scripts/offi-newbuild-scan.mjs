@@ -77,11 +77,11 @@ console.log(`좌표 못 찾음 ${miss}곳 · 역 ${MAX_DIST}m 안 · 역 라평 
 
 // ④ 건축물대장
 const pad4 = (s) => String(s || "0").padStart(4, "0");
-async function bld(op, c, page) {
+async function bld(op, c, page, rows = 1000) {
   const g = c.geo;
   const url = `https://apis.data.go.kr/1613000/BldRgstHubService/${op}?serviceKey=${encodeURIComponent(decodeURIComponent(KEY))}`
     + `&sigunguCd=${g.b_code.slice(0, 5)}&bjdongCd=${g.b_code.slice(5, 10)}&platGbCd=${g.mountain ? 1 : 0}`
-    + `&bun=${pad4(g.bun)}&ji=${pad4(g.ji)}&numOfRows=1000&pageNo=${page}&_type=json`;
+    + `&bun=${pad4(g.bun)}&ji=${pad4(g.ji)}&numOfRows=${rows}&pageNo=${page}&_type=json`;
   for (let k = 0; k < 3; k++) {
     try {
       const r = await fetch(url);
@@ -106,21 +106,28 @@ for (const c of near) {
     const hoSum = title.reduce((s, r) => s + r.ho, 0);
     let units = null;
     let rowsGot = 0, rowsTotal = 0;
-    if (offiTitle.length && hoSum >= 400) {
+    if (offiTitle.length && hoSum >= 500) {   // 호 합이 500 미만이면 오피스텔이 500실일 수 없다
       const seen = new Set();
       // ⚠️ 한 쪽에 몇 줄이 오는지는 API 가 정한다(1000을 청해도 100이 올 때가 있다) — 받은 줄 수로 끝을 판단한다.
       //    (2026-12-09 첫 실행: 쪽 수를 1000줄 기준으로 셈해 마곡나루역보타닉 1,547호를 148호로 셌다)
-      for (let p = 1; p <= 400; p++) {
-        const res = await bld("getBrExposPubuseAreaInfo", c, p);
-        rowsTotal = res.total; rowsGot += res.rows.length;
+      //    2차 실행: numOfRows=1000 을 청하면 100줄만 주면서 쪽 번호는 1000줄 기준으로 넘겨 **10줄에 1줄만** 받았다.
+      //    → 첫 쪽에서 실제로 온 줄 수를 쪽 크기로 삼아 그 크기로 다시 청한다.
+      const first = await bld("getBrExposPubuseAreaInfo", c, 1, 1000);
+      rowsTotal = first.total;
+      const size = first.rows.length >= 1000 || first.rows.length >= rowsTotal ? 1000 : Math.max(first.rows.length, 1);
+      for (let p = 1; p <= 1000; p++) {
+        const res = p === 1 && size === 1000 ? first : await bld("getBrExposPubuseAreaInfo", c, p, size);
+        rowsGot += res.rows.length;
         for (const r of res.rows) {
           if (!String(r.exposPubuseGbCdNm || "").includes("전유")) continue;
           if (!/오피스텔/.test(`${r.mainPurpsCdNm || ""} ${r.etcPurps || ""}`)) continue;
           seen.add(`${r.dongNm || ""}|${r.hoNm || ""}`);
         }
         if (!res.rows.length || rowsGot >= rowsTotal) break;
+        await sleep(40);
       }
       units = seen.size;
+      if (rowsGot < rowsTotal) console.log(`  ⚠️ 줄 ${rowsGot}/${rowsTotal} 만 받음 — 호 수가 모자랄 수 있음`);
     }
     out.push({ ...c, title, offiTitle: offiTitle.length, hoSum, units, rowsGot, rowsTotal });
     console.log(`🏢 ${Object.keys(c.names)[0]} · ${c.station.name} ${c.station.dist}m · 표제부 호 ${hoSum} · 오피스텔 호 ${units ?? "-"}`);
