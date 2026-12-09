@@ -39,6 +39,7 @@ jobs:
           echo "MONTHS=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^months=//p')" >> "$GITHUB_ENV"
           echo "FORCE=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^force=//p')" >> "$GITHUB_ENV"
           echo "NAMES=$(echo "$LINE" | sed -n 's/.*names=\(.*\)$/\1/p' | sed 's/ force=.*$//')" >> "$GITHUB_ENV"
+          echo "SCAN=$(echo "$LINE" | tr ' ' '\n' | sed -n 's/^scan=//p')" >> "$GITHUB_ENV"
 
       - name: 오피스텔 매매 실거래 수집
         if: env.CODES != ''
@@ -57,6 +58,14 @@ jobs:
         run: |
           [ -n "$NAMES" ] && node scripts/offi-geo.mjs "$NAMES" --out data/offi-geo.json || echo "이름 없음"
 
+      - name: 신축 역세권 대단지 오피스텔 찾기
+        if: always() && env.SCAN == 'true'
+        timeout-minutes: 40
+        env:
+          KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+        run: node scripts/offi-newbuild-scan.mjs
+
       - name: 커밋
         if: always() && env.CODES != ''
         run: |
@@ -70,7 +79,7 @@ jobs:
           git config user.name "wirit-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/datasets/molit-offi/*.json 2>/dev/null || true
-          git add -f data/offi-probe.md data/offi-last.md data/offi-geo.json 2>/dev/null || true
+          git add -f data/offi-probe.md data/offi-last.md data/offi-geo.json data/offi-newbuild.json 2>/dev/null || true
           git diff --cached --quiet || {
             git commit -m "오피스텔 매매 실거래·좌표 — $CODES"
             git pull --rebase --autostash origin ${GITHUB_REF_NAME}
