@@ -106,7 +106,9 @@ for (const c of near) {
     const hoSum = title.reduce((s, r) => s + r.ho, 0);
     let units = null;
     let rowsGot = 0, rowsTotal = 0;
-    if (offiTitle.length && hoSum >= 500) {   // 호 합이 500 미만이면 오피스텔이 500실일 수 없다
+    // 실 수는 단지 개요(네이버)에 이미 있다 — 오너가 거기서 확인한다(2026-12-09). 표제부 호 합계로 넉넉하게만 거른다.
+    //   전유부로 정확히 세는 것은 COUNT_UNITS=1 일 때만(호출이 수천 번 든다).
+    if (process.env.COUNT_UNITS === "1" && offiTitle.length && hoSum >= 500) {   // 호 합이 500 미만이면 오피스텔이 500실일 수 없다
       const seen = new Set();
       // ⚠️ 한 쪽에 몇 줄이 오는지는 API 가 정한다(1000을 청해도 100이 올 때가 있다) — 받은 줄 수로 끝을 판단한다.
       //    (2026-12-09 첫 실행: 쪽 수를 1000줄 기준으로 셈해 마곡나루역보타닉 1,547호를 148호로 셌다)
