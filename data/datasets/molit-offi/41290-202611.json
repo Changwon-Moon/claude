@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "lawdCd": "41290",
+  "dealYmd": "202611",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 3,
+  "count": 3,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.94,
+   "priceManwon": 124000,
+   "floor": 24,
+   "buildYear": 2022,
+   "date": "2026-11-07",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.98,
+   "priceManwon": 105000,
+   "floor": 19,
+   "buildYear": 2022,
+   "date": "2026-11-13",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 69.68,
+   "priceManwon": 80000,
+   "floor": 9,
+   "buildYear": 2022,
+   "date": "2026-11-08",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

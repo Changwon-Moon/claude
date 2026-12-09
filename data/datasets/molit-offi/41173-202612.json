@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "lawdCd": "41173",
+  "dealYmd": "202612",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 1,
+  "count": 1,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "평촌 동양트레벨파크",
+   "umdNm": "관양동",
+   "jibun": "1598-1",
+   "sggCd": "41173",
+   "sggNm": "안양시 동안구",
+   "area": 42.8,
+   "priceManwon": 15200,
+   "floor": 4,
+   "buildYear": 2005,
+   "date": "2026-12-01",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "lawdCd": "41290",
+  "dealYmd": "202512",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 8,
+  "count": 8,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 82.3805,
+   "priceManwon": 90000,
+   "floor": 15,
+   "buildYear": 2022,
+   "date": "2025-12-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.98,
+   "priceManwon": 109000,
+   "floor": 10,
+   "buildYear": 2022,
+   "date": "2025-12-25",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.98,
+   "priceManwon": 95000,
+   "floor": 4,
+   "buildYear": 2022,
+   "date": "2025-12-27",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30500,
+   "floor": 25,
+   "buildYear": 2022,
+   "date": "2025-12-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30000,
+   "floor": 23,
+   "buildYear": 2022,
+   "date": "2025-12-16",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 29200,
+   "floor": 12,
+   "buildYear": 2022,
+   "date": "2025-12-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 29000,
+   "floor": 19,
+   "buildYear": 2022,
+   "date": "2025-12-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30500,
+   "floor": 25,
+   "buildYear": 2022,
+   "date": "2025-12-03",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  }
+ ]
+}

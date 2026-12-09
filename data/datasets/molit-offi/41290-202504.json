@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "lawdCd": "41290",
+  "dealYmd": "202504",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 8,
+  "count": 8,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 82.3805,
+   "priceManwon": 88000,
+   "floor": 27,
+   "buildYear": 2022,
+   "date": "2025-04-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "렉스타운",
+   "umdNm": "별양동",
+   "jibun": "1-10",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 69.65,
+   "priceManwon": 40000,
+   "floor": 6,
+   "buildYear": 2007,
+   "date": "2025-04-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 82.3805,
+   "priceManwon": 88000,
+   "floor": 27,
+   "buildYear": 2022,
+   "date": "2025-04-10",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30000,
+   "floor": 18,
+   "buildYear": 2022,
+   "date": "2025-04-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 28000,
+   "floor": 14,
+   "buildYear": 2022,
+   "date": "2025-04-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "렉스타운",
+   "umdNm": "별양동",
+   "jibun": "1-10",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 29.96,
+   "priceManwon": 26000,
+   "floor": 8,
+   "buildYear": 2007,
+   "date": "2025-04-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "렉스타운",
+   "umdNm": "별양동",
+   "jibun": "1-10",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 42.96,
+   "priceManwon": 30700,
+   "floor": 5,
+   "buildYear": 2007,
+   "date": "2025-04-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30500,
+   "floor": 28,
+   "buildYear": 2022,
+   "date": "2025-04-05",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  }
+ ]
+}

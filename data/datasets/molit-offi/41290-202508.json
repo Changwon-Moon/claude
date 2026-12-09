@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "lawdCd": "41290",
+  "dealYmd": "202508",
+  "source": "국토교통부 오피스텔 매매 신고 자료 (getRTMSDataSvcOffiTrade)",
+  "sourceUrl": "https://www.data.go.kr",
+  "collectedAt": "2026-12-09",
+  "verified": true,
+  "totalCount": 6,
+  "count": 6,
+  "unit": {
+   "price": "만원",
+   "area": "㎡(전용)"
+  },
+  "note": "해제 거래는 canceled=true 로 남긴다(계산에서 뺀다)."
+ },
+ "trades": [
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.99,
+   "priceManwon": 104800,
+   "floor": 22,
+   "buildYear": 2022,
+   "date": "2025-08-10",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 69.68,
+   "priceManwon": 79000,
+   "floor": 13,
+   "buildYear": 2022,
+   "date": "2025-08-31",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "e편한세상 시티 과천",
+   "umdNm": "별양동",
+   "jibun": "1-22",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 25.8488,
+   "priceManwon": 30500,
+   "floor": 25,
+   "buildYear": 2022,
+   "date": "2025-08-19",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "렉스타운",
+   "umdNm": "별양동",
+   "jibun": "1-10",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 79.5,
+   "priceManwon": 61000,
+   "floor": 6,
+   "buildYear": 2007,
+   "date": "2025-08-22",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.99,
+   "priceManwon": 100500,
+   "floor": 13,
+   "buildYear": 2022,
+   "date": "2025-08-23",
+   "dealingGbn": "중개거래",
+   "canceled": false
+  },
+  {
+   "offiNm": "힐스테이트 과천 중앙",
+   "umdNm": "중앙동",
+   "jibun": "38",
+   "sggCd": "41290",
+   "sggNm": "과천시",
+   "area": 84.99,
+   "priceManwon": 104800,
+   "floor": 22,
+   "buildYear": 2022,
+   "date": "2025-08-10",
+   "dealingGbn": "중개거래",
+   "canceled": true
+  }
+ ]
+}
