@@ -73,6 +73,22 @@
 # ⚡ 2026-12-07 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-08 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-09 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+# ⚡ 2026-12-10 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+lawd=41135 umd=서현동 type=84 apt="시범한양"
+lawd=41210 umd=일직동 type=84 apt="광명역센트럴자이" force=1
+lawd=11410 umd=천연동 type=84 apt="천연뜨란채"
+lawd=11620 umd=봉천동 type=59 apt="관악드림(동아)"
+lawd=11350 umd=하계동 type=84 apt="학여울청구" force=1
+lawd=41173 umd=비산동 type=84 apt="삼성래미안" force=1
+lawd=41595 umd=반월동 type=59 apt="신동탄포레자이" force=1
+lawd=11290 umd=돈암동 type=59 apt="한진(609-1)" force=1
+lawd=41115 umd=매교동 type=59 apt="힐스테이트푸르지오수원" force=1
+lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아" force=1
+lawd=11350 umd=하계동 type=59 apt="학여울청구" force=1
+lawd=41113 umd=권선동 type=84 apt="수원아이파크시티2단지"
+lawd=41192 umd=약대동 type=59 apt="부천위브트레지움2단지" force=1
+lawd=11590 umd=신대방동 type=59 apt="신대방"
+
 lawd=41135 umd=수내동 type=84 apt="푸른마을(신성)"
 lawd=41135 umd=정자동 type=59 apt="상록마을(우성)1"
 lawd=41117 umd=하동 type=84 apt="광교더포레스트"
