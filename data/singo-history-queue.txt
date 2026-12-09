@@ -86,7 +86,7 @@ lawd=41115 umd=매교동 type=59 apt="힐스테이트푸르지오수원"
 lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아"
 lawd=11350 umd=하계동 type=59 apt="학여울청구"
 lawd=41113 umd=권선동 type=84 apt="수원아이파크시티2단지"
-lawd=41192 umd=약대동 type=59 apt="부천위브트레지움2단지" force=1
+lawd=41192 umd=약대동 type=59 apt="부천위브트레지움2단지"
 lawd=11590 umd=신대방동 type=59 apt="신대방"
 
 lawd=41135 umd=수내동 type=84 apt="푸른마을(신성)"
