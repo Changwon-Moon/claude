@@ -2248,6 +2248,20 @@
       "at": "2026-12-09"
     },
     {
+      "id": "ah-remndr-2026910320",
+      "cat": "todo",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 평택 고덕 우미 린 더 프리미어",
+      "why": "경기 · 5세대 · 접수 ~2026-12-14(D-5) · 55점(수도권·무순위·D-5)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-14",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+      "at": "2026-12-09"
+    },
+    {
       "id": "ah-remndr-2026910308",
       "cat": "hot",
       "topic": "부동산",
@@ -2301,20 +2315,6 @@
       "status": "",
       "deadline": "2026-12-07",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
-      "at": "2026-12-09"
-    },
-    {
-      "id": "ah-remndr-2026910320",
-      "cat": "todo",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[줍줍] 평택 고덕 우미 린 더 프리미어",
-      "why": "경기 · 5세대 · 접수 ~2026-12-14(D-5) · 55점(수도권·무순위·D-5)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-14",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
       "at": "2026-12-09"
     }
   ]
