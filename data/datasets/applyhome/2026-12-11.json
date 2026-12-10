@@ -1,0 +1,24 @@
+{
+  "_": [
+    "청약홈 공공데이터에서 코드가 그대로 받아 적은 것 — 손으로 넣은 값 0개.",
+    "score/reasons 는 packages/collectors/src/parse/applyhome.ts 의 규칙이 계산한 것이다.",
+    "meta.verified 는 true 다 — 1차 출처(한국부동산원 청약홈)에서 직접 받았기 때문이다.",
+    "다만 '조감도·시공사 브랜드·분양가' 같이 이 API 에 없는 항목은 여기 없다. 없는 것은 없는 대로 둔다."
+  ],
+  "meta": {
+    "name": "청약홈 신규 분양·무순위 공고",
+    "verified": true,
+    "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
+    "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
+    "collectedFor": "2026-12-11",
+    "withinDays": 7,
+    "totals": {
+      "APT 분양정보": 0,
+      "APT 무순위/잔여세대": 0
+    },
+    "unit": {
+      "supply": "가구"
+    }
+  },
+  "notices": []
+}
