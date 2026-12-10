@@ -79,7 +79,7 @@ lawd=11500 umd=내발산동 type=84 apt="마곡수명산파크1단지"
 lawd=41430 umd=내손동 type=84 apt="인덕원 센트럴 자이 1단지"
 lawd=11545 umd=독산동 type=84 apt="금천롯데캐슬골드파크1차"
 lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아"
-lawd=41117 umd=영통동 type=59 apt="황골마을주공1" force=1
+lawd=41117 umd=영통동 type=59 apt="황골마을주공1"
 lawd=41461 umd=역북동 type=59 apt="우미린센트럴파크" force=1
 
 lawd=41135 umd=서현동 type=84 apt="시범한양"
