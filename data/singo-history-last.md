@@ -1,9 +1,80 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1122줄
+- 대기열: 1128줄
 - 결과: **성공**
 
 ```
+
+── 마곡수명산파크1단지 전용 84타입 (11500)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 11500 --apt '마곡수명산파크1단지' --umd '내발산동' --type 84 --from 202001 --force
+
+마곡수명산파크1단지 · 전용 84타입 · 11500 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/11500-마곡수명산파크1단지-84.json
+거래 있던 달 53/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 14.35억 (2026-11-24 · 전용 84.82㎡ 11층)
+🧹 force=1 을 지웠습니다 — lawd=11500 umd=내발산동 type=84 apt="마곡수명산파크1단지"
+
+── 인덕원 센트럴 자이 1단지 전용 84타입 (41430)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41430 --apt '인덕원 센트럴 자이 1단지' --umd '내손동' --type 84 --from 202001 --force
+
+인덕원 센트럴 자이 1단지 · 전용 84타입 · 41430 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41430-인덕원센트럴자이1단지-84.json
+거래 있던 달 57/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 14억 (2026-11-13 · 전용 84.982㎡ 17층)
+🧹 force=1 을 지웠습니다 — lawd=41430 umd=내손동 type=84 apt="인덕원 센트럴 자이 1단지"
+
+── 금천롯데캐슬골드파크1차 전용 84타입 (11545)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 11545 --apt '금천롯데캐슬골드파크1차' --umd '독산동' --type 84 --from 202001
+
+금천롯데캐슬골드파크1차 · 전용 84타입 · 11545 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/11545-금천롯데캐슬골드파크1차-84.json
+거래 있던 달 66/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 13.85억 (2026-12-04 · 전용 84.4623㎡ 19층)
+
+── 북수원자이렉스비아 전용 59타입 (41111)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '북수원자이렉스비아' --umd '정자동' --type 59 --from 202001 --force
+
+북수원자이렉스비아 · 전용 59타입 · 41111 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41111-북수원자이렉스비아-59.json
+거래 있던 달 18/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 8.65억 (2026-12-03 · 전용 59.84㎡ 21층)
+🧹 force=1 을 지웠습니다 — lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아"
+
+── 황골마을주공1 전용 59타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '황골마을주공1' --umd '영통동' --type 59 --from 202001 --force
+
+황골마을주공1 · 전용 59타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-황골마을주공1-59.json
+거래 있던 달 84/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 7.15억 (2026-12-09 · 전용 59.99㎡ 9층)
+🧹 force=1 을 지웠습니다 — lawd=41117 umd=영통동 type=59 apt="황골마을주공1"
+
+── 우미린센트럴파크 전용 59타입 (41461)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41461 --apt '우미린센트럴파크' --umd '역북동' --type 59 --from 202001 --force
+
+우미린센트럴파크 · 전용 59타입 · 41461 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41461-우미린센트럴파크-59.json
+거래 있던 달 65/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 6.17억 (2026-12-05 · 전용 59.9809㎡ 18층)
+🧹 force=1 을 지웠습니다 — lawd=41461 umd=역북동 type=59 apt="우미린센트럴파크"
 
 ── 시범한양 전용 84타입 (41135)
 
