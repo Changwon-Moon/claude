@@ -28,3 +28,6 @@ within=7 min=40 digest=1 grep=철산
 within=7 min=40 digest=1 grep=산곡
 # 2026-10-16 아크메르 동탄(견본주택 10/16 개관) — 청약홈 공고 확인
 within=7 min=40 digest=1 grep=아크메르
+
+# 2026-12-11 09:30 — 오늘(12/11) 수집이 0건(분양 0·무순위 0). 다시 돌려 본다 — 새 줍줍 확인
+within=7 min=40 digest=1
