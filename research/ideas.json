@@ -2164,20 +2164,6 @@
       "at": "2026-12-11"
     },
     {
-      "id": "ah-remndr-2026910309",
-      "cat": "hot",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[줍줍] 계양신도시 카이브 유보라",
-      "why": "인천 · 366세대(2개 블록 합계) · 접수 ~2026-12-09 · 63점(수도권·366가구·무순위·2개 블록 합계)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-09",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-      "at": "2026-12-11"
-    },
-    {
       "id": "ah-remndr-2026910316",
       "cat": "todo",
       "topic": "부동산",
@@ -2189,6 +2175,20 @@
       "status": "",
       "deadline": "2026-12-15",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+      "at": "2026-12-11"
+    },
+    {
+      "id": "ah-remndr-2026910309",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 계양신도시 카이브 유보라",
+      "why": "인천 · 366세대(2개 블록 합계) · 접수 ~2026-12-09 · 63점(수도권·366가구·무순위·2개 블록 합계)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-09",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
       "at": "2026-12-11"
     }
   ]
