@@ -1,126 +1,11 @@
 # 단지 공급면적 — 마지막 실행
 
-- 성공 0건 · 실패 106건 · 미룸 9줄
+- 성공 0건 · 실패 115건 · 미룸 0줄
 - 결과는 Actions 로그가 아니라 이 파일과 data/datasets/apt-supply/ 에서 본다
-- 미리 채우기 오늘 몫 94/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
+- 미리 채우기 오늘 몫 197/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
 
 ```
-�로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023355 --area 84.6097`
-Exit status 1
-── A10023355 전용 59.9692
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10023355 --area 59.9692
-
-▶ 안산푸르지오브리파크 (A10023355) · 전용 59.9692㎡ · 41273-10800 · 지번 후보 830
-   지번 830 (0830-0000) · 대지 → 줄 0개
-::error::지번 후보 830 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023355 --area 59.9692`
-Exit status 1
-── A10025458 전용 84.8438
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025458 --area 84.8438
-
-▶ 초지역메이저타운푸르지오파크단지(초지역메이저타운푸르지오파크단지) (A10025458) · 전용 84.8438㎡ · 41273-10700 · 지번 후보 605-3
-   지번 605-3 (0605-0003) · 대지 → 줄 0개
-::error::지번 후보 605-3 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025458 --area 84.8438`
-Exit status 1
-── A10025963 전용 84.96
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025963 --area 84.96
-
-▶ 고잔롯데캐슬골드파크아파트 (A10025963) · 전용 84.96㎡ · 41273-10100 · 지번 후보 2545, 55, 586
-   지번 2545 (2545-0000) · 대지 → 줄 0개
-   지번 55 (0055-0000) · 대지 → 줄 0개
-   지번 586 (0586-0000) · 대지 → 줄 0개
-::error::지번 후보 2545, 55, 586 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025963 --area 84.96`
-Exit status 1
-── A10025963 전용 59.98
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025963 --area 59.98
-
-▶ 고잔롯데캐슬골드파크아파트 (A10025963) · 전용 59.98㎡ · 41273-10100 · 지번 후보 2545, 55, 586
-   지번 2545 (2545-0000) · 대지 → 줄 0개
-   지번 55 (0055-0000) · 대지 → 줄 0개
-   지번 586 (0586-0000) · 대지 → 줄 0개
-::error::지번 후보 2545, 55, 586 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025963 --area 59.98`
-Exit status 1
-── A10025458 전용 59.863
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025458 --area 59.863
-
-▶ 초지역메이저타운푸르지오파크단지(초지역메이저타운푸르지오파크단지) (A10025458) · 전용 59.863㎡ · 41273-10700 · 지번 후보 605-3
-   지번 605-3 (0605-0003) · 대지 → 줄 0개
-::error::지번 후보 605-3 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025458 --area 59.863`
-Exit status 1
-── A42514303 전용 84.975
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A42514303 --area 84.975
-
-▶ 수정한양 (A42514303) · 전용 84.975㎡ · 41273-10900 · 지번 후보 1086
-   지번 1086 (1086-0000) · 대지 → 줄 3000개
-::error::전용 84.975㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 1086) — 파일을 만들지 않습니다
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42514303 --area 84.975`
-Exit status 1
-── A42580506 전용 61.77
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A42580506 --area 61.77
-
-▶ 중앙주공5단지 (A42580506) · 전용 61.77㎡ · 41273-10100 · 지번 후보 359-1, 695, 702, 674
-   지번 359-1 (0359-0001) · 대지 → 줄 0개
-   지번 695 (0695-0000) · 대지 → 줄 0개
-   지번 702 (0702-0000) · 대지 → 줄 3000개
-::error::전용 61.77㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 702) — 파일을 만들지 않습니다
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42580506 --area 61.77`
-Exit status 1
-── A42672901 전용 58.5439
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A42672901 --area 58.5439
-
-▶ 상록수한양 (A42672901) · 전용 58.5439㎡ · 41271-10400 · 지번 후보 880
-   지번 880 (0880-0000) · 대지 → 줄 3000개
-::error::전용 58.5439㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 880) — 파일을 만들지 않습니다
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42672901 --area 58.5439`
-Exit status 1
-── A10023196 전용 59.98
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+ollectors
 > tsx src/supplyAreaCli.ts -- --kapt A10023196 --area 59.98
 
 ::error::A10023196 의 지번 후보를 못 찾았습니다 — --jibun 으로 직접 주세요
@@ -952,5 +837,123 @@ Exit status 1
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13971502 --area 58.01`
 Exit status 1
-⏳ 시간 예산(1200초)에 닿아 9줄은 다음 칸으로 미룹니다
+── A13982301 전용 59.2
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A13982301 --area 59.2
+
+▶ 상계주공11단지 (A13982301) · 전용 59.2㎡ · 11350-10500 · 지번 후보 663-1, 685-222, 1052, 652
+   지번 663-1 (0663-0001) · 대지 → 줄 0개
+   지번 685-222 (0685-0222) · 대지 → 줄 0개
+   지번 1052 (1052-0000) · 대지 → 줄 0개
+   지번 652 (0652-0000) · 대지 → 줄 3000개
+::error::전용 59.2㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 652) — 파일을 만들지 않습니다
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13982301 --area 59.2`
+Exit status 1
+── A13204105 전용 84.41
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A13204105 --area 84.41
+
+▶ 창동주공3단지 (A13204105) · 전용 84.41㎡ · 11320-10700 · 지번 후보 347
+   지번 347 (0347-0000) · 대지 → 줄 3000개
+::error::전용 84.41㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 347) — 파일을 만들지 않습니다
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13204105 --area 84.41`
+Exit status 1
+── A13290107 전용 60.5
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A13290107 --area 60.5
+
+▶ 창동주공19단지 (A13290107) · 전용 60.5㎡ · 11320-10700 · 지번 후보 663-1, 685-222, 27
+   지번 663-1 (0663-0001) · 대지 → 줄 0개
+   지번 685-222 (0685-0222) · 대지 → 줄 0개
+   지번 27 (0027-0000) · 대지 → 줄 2342개
+::error::전용 60.5㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 27) — 파일을 만들지 않습니다
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13290107 --area 60.5`
+Exit status 1
+── A13202312 전용 84.87
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A13202312 --area 84.87
+
+▶ 방학신동아1단지 (A13202312) · 전용 84.87㎡ · 11320-10600 · 지번 후보 643, 271-1
+   지번 643 (0643-0000) · 대지 → 줄 29개
+::error::전용 84.87㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 643) — 파일을 만들지 않습니다
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13202312 --area 84.87`
+Exit status 1
+── A10027189 전용 84.96
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10027189 --area 84.96
+
+▶ 보문파크뷰자이아파트 (A10027189) · 전용 84.96㎡ · 11290-12800 · 지번 후보 198-45
+   지번 198-45 (0198-0045) · 대지 → 줄 0개
+::error::지번 후보 198-45 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10027189 --area 84.96`
+Exit status 1
+── A10027189 전용 59.19
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10027189 --area 59.19
+
+▶ 보문파크뷰자이아파트 (A10027189) · 전용 59.19㎡ · 11290-12800 · 지번 후보 198-45
+   지번 198-45 (0198-0045) · 대지 → 줄 0개
+::error::지번 후보 198-45 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10027189 --area 59.19`
+Exit status 1
+── A10023188 전용 84.96
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10023188 --area 84.96
+
+▶ 청량리역 한양수자인 그라시엘 (A10023188) · 전용 84.96㎡ · 11230-10200 · 지번 후보 39-1
+   지번 39-1 (0039-0001) · 대지 → 줄 0개
+::error::지번 후보 39-1 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023188 --area 84.96`
+Exit status 1
+── A10023633 전용 59.92
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10023633 --area 59.92
+
+▶ 래미안 엘리니티 (A10023633) · 전용 59.92㎡ · 11230-10200 · 지번 후보 753-9
+   지번 753-9 (0753-0009) · 대지 → 줄 0개
+::error::지번 후보 753-9 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023633 --area 59.92`
+Exit status 1
+── A10023633 전용 84.98
+
+> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
+> tsx src/supplyAreaCli.ts -- --kapt A10023633 --area 84.98
+
+▶ 래미안 엘리니티 (A10023633) · 전용 84.98㎡ · 11230-10200 · 지번 후보 753-9
+   지번 753-9 (0753-0009) · 대지 → 줄 0개
+::error::지번 후보 753-9 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10023633 --area 84.98`
+Exit status 1
 ```
