@@ -10,11 +10,11 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-11",
+    "collectedFor": "2026-12-12",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2971,
-      "APT 무순위/잔여세대": 1782
+      "APT 분양정보": 2979,
+      "APT 무순위/잔여세대": 1783
     },
     "unit": {
       "supply": "가구"
@@ -40,12 +40,12 @@
       "speculative": false,
       "homepage": "https://www.arkone-prugio.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
-      "score": 81,
+      "score": 88,
       "reasons": [
         "수도권",
         "324가구",
         "무순위",
-        "D-3",
+        "D-2",
         "푸르지오"
       ]
     },
@@ -72,7 +72,7 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -97,7 +97,7 @@
       "score": 71,
       "reasons": [
         "서울",
-        "D-6",
+        "D-5",
         "롯데캐슬",
         "분양가상한제",
         "투기과열지구"
@@ -126,40 +126,8 @@
       "reasons": [
         "119가구",
         "무순위",
-        "D-4",
+        "D-3",
         "센트레빌"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910309",
-      "name": "계양신도시 카이브 유보라",
-      "areaName": "인천",
-      "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-      "supply": 366,
-      "noticeDate": "2026-12-04",
-      "receiptFrom": "2026-12-09",
-      "receiptTo": "2026-12-09",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-08",
-      "announceDate": "2026-12-14",
-      "builder": "(주)반도건설",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.gy-bando.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-      "blocks": 2,
-      "blockNames": [
-        "계양신도시 카이브 유보라(AC3BL)",
-        "계양신도시 카이브 유보라(AC4BL)"
-      ],
-      "score": 63,
-      "reasons": [
-        "수도권",
-        "366가구",
-        "무순위",
-        "2개 블록 합계"
       ]
     },
     {
@@ -181,11 +149,37 @@
       "speculative": false,
       "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-      "score": 59,
+      "score": 66,
       "reasons": [
         "수도권",
         "무순위",
-        "D-3"
+        "D-2"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910320",
+      "name": "평택 고덕 우미 린 더 프리미어",
+      "areaName": "경기",
+      "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+      "supply": 5,
+      "noticeDate": "2026-12-08",
+      "receiptFrom": "2026-12-14",
+      "receiptTo": "2026-12-14",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-05",
+      "announceDate": "2026-12-17",
+      "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://pg2.lynn.co.kr/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+      "score": 62,
+      "reasons": [
+        "수도권",
+        "무순위",
+        "D-2"
       ]
     },
     {
@@ -211,60 +205,8 @@
       "reasons": [
         "수도권",
         "564가구",
-        "D-6",
+        "D-5",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910320",
-      "name": "평택 고덕 우미 린 더 프리미어",
-      "areaName": "경기",
-      "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-      "supply": 5,
-      "noticeDate": "2026-12-08",
-      "receiptFrom": "2026-12-14",
-      "receiptTo": "2026-12-14",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-05",
-      "announceDate": "2026-12-17",
-      "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://pg2.lynn.co.kr/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
-      "score": 55,
-      "reasons": [
-        "수도권",
-        "무순위",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910316",
-      "name": "연산 센텀 월드메르디앙",
-      "areaName": "부산",
-      "address": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "supply": 10,
-      "noticeDate": "2026-12-10",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-15",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-04",
-      "announceDate": "2026-12-18",
-      "builder": "연산동태광맨션가로주택정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.연산센텀월드메르디앙.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
-      "score": 51,
-      "reasons": [
-        "광역시",
-        "무순위",
-        "D-4"
       ]
     },
     {
@@ -291,11 +233,89 @@
         "의정부법조타운지구 S1블록 공공분양주택",
         "의정부법조타운지구 S3블록 공공분양주택"
       ],
-      "score": 48,
+      "score": 56,
       "reasons": [
         "수도권",
         "898가구",
+        "D-6",
         "2개 블록 합계",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910316",
+      "name": "연산 센텀 월드메르디앙",
+      "areaName": "부산",
+      "address": "부산광역시 연제구 연산동 418-8(외1필지)",
+      "supply": 10,
+      "noticeDate": "2026-12-10",
+      "receiptFrom": "2026-12-15",
+      "receiptTo": "2026-12-15",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-04",
+      "announceDate": "2026-12-18",
+      "builder": "연산동태광맨션가로주택정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.연산센텀월드메르디앙.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+      "score": 51,
+      "reasons": [
+        "광역시",
+        "무순위",
+        "D-3"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910317",
+      "name": "형곡 센트럴 아테라",
+      "areaName": "경북",
+      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+      "supply": 72,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-16",
+      "receiptTo": "2026-12-16",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2028-12",
+      "announceDate": "2026-12-21",
+      "builder": "형곡3주공재건축정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://arterahg.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+      "score": 51,
+      "reasons": [
+        "72가구",
+        "무순위",
+        "D-4"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "areaName": "경기",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "supply": 301,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-21",
+      "receiptTo": "2027-01-05",
+      "specialFrom": null,
+      "rank1From": "2026-12-21",
+      "moveInYm": "2030-04",
+      "announceDate": "2027-01-15",
+      "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://apply.lh.or.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+      "score": 42,
+      "reasons": [
+        "수도권",
         "분양가상한제"
       ]
     },
@@ -321,7 +341,57 @@
       "score": 33,
       "reasons": [
         "수도권",
-        "D-6",
+        "D-5",
+        "투기과열지구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000629",
+      "name": "힐스테이트 울산역리버포레",
+      "areaName": "울산",
+      "address": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
+      "supply": 436,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2030-04",
+      "announceDate": "2026-12-30",
+      "builder": "현대엔지니어링(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://hillstate-ulsan.co.kr/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+      "score": 32,
+      "reasons": [
+        "광역시",
+        "힐스테이트"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "areaName": "경기",
+      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "supply": 140,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-24",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2030-05",
+      "announceDate": "2026-12-31",
+      "builder": "한신공영(주)",
+      "priceCap": false,
+      "speculative": true,
+      "homepage": "https://arc-thehue.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+      "score": 29,
+      "reasons": [
+        "수도권",
         "투기과열지구"
       ]
     },
@@ -347,7 +417,128 @@
       "score": 28,
       "reasons": [
         "수도권",
-        "D-4"
+        "D-3"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000624",
+      "name": "e편한세상 센텀 리버루체",
+      "areaName": "부산",
+      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
+      "supply": 259,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2029-07",
+      "announceDate": "2026-12-30",
+      "builder": "디엘이앤씨(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.elife.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+      "score": 26,
+      "reasons": [
+        "광역시",
+        "e편한세상"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000635",
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "areaName": "경기",
+      "address": "경기도 시흥시 은행동 289-31번지 일원",
+      "supply": 3,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-21",
+      "receiptTo": "2026-12-22",
+      "specialFrom": null,
+      "rank1From": "2026-12-21",
+      "moveInYm": "2027-01",
+      "announceDate": "2026-12-29",
+      "builder": "에이치엘디앤아이한라 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "http://efete-eungye.com/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+      "score": 20,
+      "reasons": [
+        "수도권"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000609",
+      "name": "대신 해모로 클래시움",
+      "areaName": "부산",
+      "address": "부산광역시 서구 서대신동3가 662번지 일원",
+      "supply": 258,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2029-03",
+      "announceDate": "2026-12-30",
+      "builder": "(주)에이치제이중공업 건설부문",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://대신해모로클래시움.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+      "score": 16,
+      "reasons": [
+        "광역시"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000447",
+      "name": "더루나스535",
+      "areaName": "광주",
+      "address": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
+      "supply": 173,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2029-12",
+      "announceDate": "2026-12-30",
+      "builder": "에스지씨이앤씨 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.더루나스535.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+      "score": 16,
+      "reasons": [
+        "광역시"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000606",
+      "name": "양정엘리온",
+      "areaName": "부산",
+      "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+      "supply": 70,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2027-03",
+      "announceDate": "2026-12-31",
+      "builder": "(주)온라이프건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://양정엘리온.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+      "score": 12,
+      "reasons": [
+        "광역시"
       ]
     }
   ]
