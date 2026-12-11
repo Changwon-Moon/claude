@@ -77,7 +77,7 @@
 # ⚡ 2026-12-11 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-12 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 lawd=11620 umd=봉천동 type=59 apt="현대(관악)"
-lawd=11350 umd=중계동 type=59 apt="주공5" force=1
+lawd=11350 umd=중계동 type=59 apt="주공5"
 lawd=41210 umd=하안동 type=59 apt="주공8(고층)"
 lawd=11305 umd=수유동 type=84 apt="수유벽산2차" force=1
 lawd=41117 umd=망포동 type=59 apt="늘푸른벽산" force=1
