@@ -5,15 +5,15 @@
     "dealYmd": "202607",
     "source": "국토교통부 아파트 분양권전매 실거래가 (getRTMSDataSvcSilvTrade)",
     "sourceUrl": "https://www.data.go.kr/data/15126471/openapi.do",
-    "collectedAt": "2026-08-28",
+    "collectedAt": "2026-12-11",
     "verified": true,
-    "totalCount": 114,
+    "totalCount": 116,
     "counts": {
-      "raw": 114,
-      "valid": 98,
+      "raw": 116,
+      "valid": 99,
       "분양권": 0,
       "입주권": 0,
-      "미상": 98
+      "미상": 99
     },
     "unit": {
       "price": "만원",
@@ -22,6 +22,24 @@
     "note": "분양권과 입주권은 다른 물건이다(청약 당첨분 vs 조합원분) — kind 로 갈라 쓴다. 해제 거래는 canceled=true 로 남겨 두되 집계에서 뺀다. 프리미엄은 여기 값만으로 못 구한다: 같은 타입 분양가가 있어야 뺄 수 있다."
   },
   "trades": [
+    {
+      "aptNm": "브레인시티2BL로제비앙엘가더퍼스트",
+      "umdNm": "장안동",
+      "jibun": "760",
+      "priceManwon": 54186,
+      "priceWon": 541860000,
+      "area": 84.9352,
+      "floor": 18,
+      "date": "2026-07-29",
+      "kind": "미상",
+      "kindRaw": "",
+      "dealingGbn": "직거래",
+      "sellerGbn": "법인",
+      "buyerGbn": "개인",
+      "canceled": false,
+      "sggCd": "41220",
+      "sggNm": "평택시"
+    },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
       "umdNm": "현덕면 화양리",
@@ -32,9 +50,13 @@
       "floor": 12,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 쌍용더플래티넘",
@@ -46,9 +68,13 @@
       "floor": 4,
       "date": "2026-07-25",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -60,9 +86,13 @@
       "floor": 3,
       "date": "2026-07-11",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택석정공원화성파크드림",
@@ -74,9 +104,13 @@
       "floor": 5,
       "date": "2026-07-27",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "법인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -88,9 +122,13 @@
       "floor": 31,
       "date": "2026-07-26",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -102,9 +140,13 @@
       "floor": 22,
       "date": "2026-07-29",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -116,9 +158,13 @@
       "floor": 20,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -130,9 +176,13 @@
       "floor": 19,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -144,9 +194,13 @@
       "floor": 20,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "e편한세상평택라씨엘로",
@@ -158,9 +212,13 @@
       "floor": 15,
       "date": "2026-07-30",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -172,9 +230,13 @@
       "floor": 22,
       "date": "2026-07-30",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 해링턴 플레이스",
@@ -186,9 +248,13 @@
       "floor": 9,
       "date": "2026-07-28",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -200,9 +266,13 @@
       "floor": 29,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -214,9 +284,13 @@
       "floor": 12,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트 평택 화양",
@@ -228,9 +302,13 @@
       "floor": 20,
       "date": "2026-07-25",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -242,9 +320,13 @@
       "floor": 22,
       "date": "2026-07-29",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -256,9 +338,13 @@
       "floor": 4,
       "date": "2026-07-28",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -270,9 +356,13 @@
       "floor": 18,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -284,9 +374,13 @@
       "floor": 19,
       "date": "2026-07-25",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "포레나 평택화양",
@@ -298,9 +392,13 @@
       "floor": 26,
       "date": "2026-07-28",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -312,9 +410,13 @@
       "floor": 11,
       "date": "2026-07-25",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -326,9 +428,13 @@
       "floor": 32,
       "date": "2026-07-25",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -340,9 +446,13 @@
       "floor": 16,
       "date": "2026-07-23",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -354,9 +464,13 @@
       "floor": 18,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트 평택 화양",
@@ -368,9 +482,13 @@
       "floor": 25,
       "date": "2026-07-27",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -382,9 +500,13 @@
       "floor": 16,
       "date": "2026-07-23",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -396,9 +518,13 @@
       "floor": 23,
       "date": "2026-07-27",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -410,9 +536,13 @@
       "floor": 16,
       "date": "2026-07-27",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "한화포레나평택화양",
@@ -424,9 +554,13 @@
       "floor": 20,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -438,9 +572,31 @@
       "floor": 18,
       "date": "2026-07-24",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
+    },
+    {
+      "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
+      "umdNm": "장안동",
+      "jibun": "147",
+      "priceManwon": 46779,
+      "priceWon": 467790000,
+      "area": 84.9991,
+      "floor": 8,
+      "date": "2026-07-24",
+      "kind": "미상",
+      "kindRaw": "",
+      "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
+      "canceled": false,
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -452,9 +608,13 @@
       "floor": 30,
       "date": "2026-07-24",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -466,9 +626,13 @@
       "floor": 12,
       "date": "2026-07-17",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -480,9 +644,13 @@
       "floor": 20,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -494,9 +662,13 @@
       "floor": 5,
       "date": "2026-07-13",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -508,9 +680,13 @@
       "floor": 9,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 화양 동문 디 이스트",
@@ -522,9 +698,13 @@
       "floor": 26,
       "date": "2026-07-23",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -536,9 +716,13 @@
       "floor": 17,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -550,9 +734,13 @@
       "floor": 6,
       "date": "2026-07-15",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -564,9 +752,13 @@
       "floor": 25,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -578,9 +770,13 @@
       "floor": 33,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -592,9 +788,13 @@
       "floor": 34,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -606,9 +806,13 @@
       "floor": 12,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -620,9 +824,13 @@
       "floor": 20,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 화양 동문 디 이스트",
@@ -634,9 +842,13 @@
       "floor": 2,
       "date": "2026-07-23",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -648,9 +860,13 @@
       "floor": 2,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -662,9 +878,13 @@
       "floor": 27,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택석정공원화성파크드림",
@@ -676,9 +896,13 @@
       "floor": 9,
       "date": "2026-07-13",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -690,9 +914,13 @@
       "floor": 16,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -704,9 +932,13 @@
       "floor": 18,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -718,9 +950,13 @@
       "floor": 14,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -732,9 +968,13 @@
       "floor": 17,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
-      "canceled": false,
-      "sggCd": "41220"
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
+      "canceled": true,
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -746,9 +986,13 @@
       "floor": 5,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -760,9 +1004,13 @@
       "floor": 5,
       "date": "2026-07-22",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -774,9 +1022,13 @@
       "floor": 3,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -788,9 +1040,13 @@
       "floor": 3,
       "date": "2026-07-11",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -802,9 +1058,13 @@
       "floor": 8,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "신영지웰 평택화양",
@@ -816,9 +1076,13 @@
       "floor": 18,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 쌍용더플래티넘",
@@ -830,9 +1094,13 @@
       "floor": 18,
       "date": "2026-07-05",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -844,9 +1112,13 @@
       "floor": 22,
       "date": "2026-07-21",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 해링턴 플레이스",
@@ -858,9 +1130,13 @@
       "floor": 17,
       "date": "2026-07-17",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -872,9 +1148,13 @@
       "floor": 12,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -886,9 +1166,13 @@
       "floor": 28,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -900,9 +1184,13 @@
       "floor": 6,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -914,9 +1202,13 @@
       "floor": 23,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -928,9 +1220,13 @@
       "floor": 12,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "진위역 서희스타힐스 더 파크뷰",
@@ -942,9 +1238,13 @@
       "floor": 4,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -956,9 +1256,13 @@
       "floor": 13,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -970,9 +1274,13 @@
       "floor": 18,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -984,9 +1292,13 @@
       "floor": 14,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -998,9 +1310,13 @@
       "floor": 27,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1012,9 +1328,13 @@
       "floor": 33,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1026,9 +1346,13 @@
       "floor": 21,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1040,9 +1364,13 @@
       "floor": 16,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1054,9 +1382,13 @@
       "floor": 29,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "e편한세상평택라씨엘로",
@@ -1068,9 +1400,13 @@
       "floor": 19,
       "date": "2026-07-17",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1082,9 +1418,13 @@
       "floor": 8,
       "date": "2026-07-20",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1096,9 +1436,13 @@
       "floor": 23,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1110,9 +1454,13 @@
       "floor": 33,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1124,9 +1472,13 @@
       "floor": 8,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1138,9 +1490,13 @@
       "floor": 25,
       "date": "2026-07-19",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1152,9 +1508,13 @@
       "floor": 21,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 브레인시티 2BL 대광로제비앙 모아엘가",
@@ -1166,9 +1526,13 @@
       "floor": 24,
       "date": "2026-07-18",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1180,9 +1544,13 @@
       "floor": 27,
       "date": "2026-07-12",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "진위역 서희스타힐스 더 파크뷰",
@@ -1194,9 +1562,13 @@
       "floor": 28,
       "date": "2026-07-12",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 푸르지오 센터파인",
@@ -1208,9 +1580,13 @@
       "floor": 12,
       "date": "2026-07-15",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1222,9 +1598,13 @@
       "floor": 23,
       "date": "2026-07-06",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1236,9 +1616,13 @@
       "floor": 8,
       "date": "2026-07-14",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택 푸르지오 센터파인",
@@ -1250,9 +1634,13 @@
       "floor": 12,
       "date": "2026-07-13",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택석정공원화성파크드림",
@@ -1264,9 +1652,13 @@
       "floor": 17,
       "date": "2026-07-14",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1278,9 +1670,13 @@
       "floor": 22,
       "date": "2026-07-02",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트 평택 화양",
@@ -1292,9 +1688,13 @@
       "floor": 27,
       "date": "2026-07-10",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "진위역 서희스타힐스 더 파크뷰",
@@ -1306,9 +1706,13 @@
       "floor": 23,
       "date": "2026-07-12",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "e편한세상평택라씨엘로",
@@ -1320,9 +1724,13 @@
       "floor": 19,
       "date": "2026-07-08",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -1334,9 +1742,13 @@
       "floor": 13,
       "date": "2026-07-10",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "진위역 서희스타힐스 더 파크뷰",
@@ -1348,9 +1760,13 @@
       "floor": 24,
       "date": "2026-07-09",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "e편한세상평택라씨엘로",
@@ -1362,9 +1778,13 @@
       "floor": 25,
       "date": "2026-07-01",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1376,9 +1796,13 @@
       "floor": 3,
       "date": "2026-07-05",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1390,9 +1814,13 @@
       "floor": 19,
       "date": "2026-07-07",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -1404,9 +1832,13 @@
       "floor": 23,
       "date": "2026-07-08",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1418,9 +1850,13 @@
       "floor": 15,
       "date": "2026-07-05",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1432,9 +1868,13 @@
       "floor": 23,
       "date": "2026-07-02",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "더 플래티넘 스카이헤론",
@@ -1446,9 +1886,13 @@
       "floor": 12,
       "date": "2026-07-07",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 쌍용더플래티넘",
@@ -1460,9 +1904,13 @@
       "floor": 15,
       "date": "2026-07-07",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트평택화양",
@@ -1474,9 +1922,13 @@
       "floor": 20,
       "date": "2026-07-06",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1488,9 +1940,13 @@
       "floor": 15,
       "date": "2026-07-05",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1502,9 +1958,13 @@
       "floor": 17,
       "date": "2026-07-03",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1516,9 +1976,13 @@
       "floor": 6,
       "date": "2026-07-04",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1530,9 +1994,13 @@
       "floor": 8,
       "date": "2026-07-04",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트 평택역센트럴시티",
@@ -1544,9 +2012,13 @@
       "floor": 9,
       "date": "2026-07-02",
       "kind": "미상",
+      "kindRaw": "입",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "힐스테이트 평택역센트럴시티",
@@ -1558,9 +2030,13 @@
       "floor": 16,
       "date": "2026-07-02",
       "kind": "미상",
+      "kindRaw": "입",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "법인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역 반도체밸리 제일풍경채 2블록",
@@ -1572,9 +2048,13 @@
       "floor": 27,
       "date": "2026-07-01",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "진위역 서희스타힐스 더 파크뷰",
@@ -1586,9 +2066,13 @@
       "floor": 15,
       "date": "2026-07-02",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "지제역반도체밸리풍경채어바니티",
@@ -1600,9 +2084,13 @@
       "floor": 15,
       "date": "2026-07-05",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "중개거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": true,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     },
     {
       "aptNm": "평택화양 서희스타힐스 센트럴파크",
@@ -1614,9 +2102,13 @@
       "floor": 20,
       "date": "2026-07-01",
       "kind": "미상",
+      "kindRaw": "",
       "dealingGbn": "직거래",
+      "sellerGbn": "개인",
+      "buyerGbn": "개인",
       "canceled": false,
-      "sggCd": "41220"
+      "sggCd": "41220",
+      "sggNm": "평택시"
     }
   ]
 }
