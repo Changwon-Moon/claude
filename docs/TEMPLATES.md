@@ -42,7 +42,7 @@
 | `rise-story` | 🟢 2세트 | tohuh-rise, tohuh-rise-dots |
 | `seongsu-zones` | 🟢 1세트 | seongsu-zones |
 | `sinbundang-loop` | 🟢 1세트 | sinbundang-loop |
-| `singo-record` | 🟢 83세트 | singo-gwangmyeong-hanjin, singo-raemian-crisiel, singo-seocho-foresta2 외 80 |
+| `singo-record` | 🟢 84세트 | singo-gwangmyeong-hanjin, singo-raemian-crisiel, singo-seocho-foresta2 외 81 |
 | `singoga-map` | 🟢 4세트 | tohuh-rank, tohuh-rent-map, jeonwolse-map 외 1 |
 | `streak-line` | 🟢 35세트 | jeonse-streak, m2-gap, m2-trend 외 32 |
 | `supply-progress` | 🟢 1세트 | supply-progress |
