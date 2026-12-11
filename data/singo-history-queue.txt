@@ -80,7 +80,7 @@ lawd=11620 umd=봉천동 type=59 apt="현대(관악)"
 lawd=11350 umd=중계동 type=59 apt="주공5"
 lawd=41210 umd=하안동 type=59 apt="주공8(고층)"
 lawd=11305 umd=수유동 type=84 apt="수유벽산2차"
-lawd=41117 umd=망포동 type=59 apt="늘푸른벽산" force=1
+lawd=41117 umd=망포동 type=59 apt="늘푸른벽산"
 lawd=41117 umd=영통동 type=59 apt="신나무실쌍용"
 
 lawd=11500 umd=내발산동 type=84 apt="마곡수명산파크1단지"
