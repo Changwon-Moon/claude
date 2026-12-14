@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-13",
+    "collectedFor": "2026-12-14",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2979,
@@ -45,7 +45,7 @@
         "수도권",
         "324가구",
         "무순위",
-        "D-1",
+        "오늘 마감",
         "푸르지오"
       ]
     },
@@ -72,7 +72,7 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -98,7 +98,7 @@
       "reasons": [
         "119가구",
         "무순위",
-        "D-2",
+        "D-1",
         "센트레빌"
       ]
     },
@@ -124,7 +124,7 @@
       "score": 71,
       "reasons": [
         "서울",
-        "D-4",
+        "D-3",
         "롯데캐슬",
         "분양가상한제",
         "투기과열지구"
@@ -153,7 +153,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -179,7 +179,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -204,6 +204,32 @@
       "score": 58,
       "reasons": [
         "광역시",
+        "무순위",
+        "D-1"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910317",
+      "name": "형곡 센트럴 아테라",
+      "areaName": "경북",
+      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+      "supply": 72,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-16",
+      "receiptTo": "2026-12-16",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2028-12",
+      "announceDate": "2026-12-21",
+      "builder": "형곡3주공재건축정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://arterahg.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+      "score": 58,
+      "reasons": [
+        "72가구",
         "무순위",
         "D-2"
       ]
@@ -231,7 +257,7 @@
       "reasons": [
         "수도권",
         "564가구",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -263,35 +289,9 @@
       "reasons": [
         "수도권",
         "898가구",
-        "D-5",
+        "D-4",
         "2개 블록 합계",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910317",
-      "name": "형곡 센트럴 아테라",
-      "areaName": "경북",
-      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-      "supply": 72,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-16",
-      "receiptTo": "2026-12-16",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2028-12",
-      "announceDate": "2026-12-21",
-      "builder": "형곡3주공재건축정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://arterahg.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
-      "score": 51,
-      "reasons": [
-        "72가구",
-        "무순위",
-        "D-3"
       ]
     },
     {
@@ -341,7 +341,7 @@
       "score": 35,
       "reasons": [
         "수도권",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -366,7 +366,7 @@
       "score": 33,
       "reasons": [
         "수도권",
-        "D-4",
+        "D-3",
         "투기과열지구"
       ]
     },
