@@ -80,7 +80,7 @@
 lawd=11500 umd=마곡동 type=84 apt="마곡엠밸리6단지"
 lawd=11200 umd=마장동 type=84 apt="현대"
 lawd=41465 umd=풍덕천동 type=59 apt="신정마을주공1"
-lawd=41450 umd=망월동 type=84 apt="미사레스티아" force=1
+lawd=41450 umd=망월동 type=84 apt="미사레스티아"
 lawd=41465 umd=동천동 type=59 apt="동천센트럴자이" force=1
 lawd=41463 umd=구갈동 type=84 apt="기흥역더샵" force=1
 lawd=11230 umd=휘경동 type=59 apt="휘경리오포레아파트(2단지)"
