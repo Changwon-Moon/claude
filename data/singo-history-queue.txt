@@ -86,7 +86,7 @@ lawd=41463 umd=구갈동 type=84 apt="기흥역더샵"
 lawd=11230 umd=휘경동 type=59 apt="휘경리오포레아파트(2단지)"
 lawd=11545 umd=시흥동 type=59 apt="남서울힐스테이트"
 lawd=11305 umd=미아동 type=59 apt="삼각산아이원"
-lawd=41111 umd=정자동 type=59 apt="화서역 우방 센트럴파크" force=1
+lawd=41111 umd=정자동 type=59 apt="화서역 우방 센트럴파크"
 lawd=41410 umd=산본동 type=59 apt="우륵" force=1
 
 lawd=11620 umd=봉천동 type=59 apt="현대(관악)"
