@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:10:45.733Z",
+  "generatedAt": "2026-12-15T02:56:09.989Z",
   "windowDays": 30,
   "scheduled": [
     {
@@ -1272,7 +1272,7 @@
       "lastOk": "2026-11-17",
       "okDaysAgo": 27,
       "fails30": 0,
-      "runs30": 2
+      "runs30": 1
     },
     {
       "file": "apt-area-probe.yml",
@@ -1288,9 +1288,9 @@
       "file": "molit-door.yml",
       "name": "실거래 문 열렸나 (한 번 두드려 본다)",
       "lastRun": "2026-11-30",
-      "daysAgo": 14,
+      "daysAgo": 15,
       "lastOk": "2026-11-30",
-      "okDaysAgo": 14,
+      "okDaysAgo": 15,
       "fails30": 0,
       "runs30": 8
     },
@@ -1298,7 +1298,7 @@
       "file": "apt-supply-area.yml",
       "name": "단지 공급면적 (카드 평 표기용)",
       "lastRun": "2026-12-03",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "lastOk": null,
       "okDaysAgo": null,
       "fails30": 1,
@@ -1308,7 +1308,7 @@
       "file": "apt-supply-retry.yml",
       "name": "공급면적 — 자동 재시도",
       "lastRun": "2026-12-03",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "lastOk": null,
       "okDaysAgo": null,
       "fails30": 1,
@@ -1318,9 +1318,9 @@
       "file": "auto-produce.yml",
       "name": "데이터 바뀌면 카드 자동 재생산",
       "lastRun": "2026-12-03",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "lastOk": "2026-12-03",
-      "okDaysAgo": 11,
+      "okDaysAgo": 12,
       "fails30": 2,
       "runs30": 5
     },
@@ -1328,9 +1328,9 @@
       "file": "main-type-census.yml",
       "name": "주력 타입 정하기 (59·84 없는 단지 · 거래량 최다)",
       "lastRun": "2026-12-03",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "lastOk": "2026-12-03",
-      "okDaysAgo": 11,
+      "okDaysAgo": 12,
       "fails30": 1,
       "runs30": 3
     },
@@ -1358,9 +1358,9 @@
       "file": "molit-collect.yml",
       "name": "실거래 수집 (국토부)",
       "lastRun": "2026-12-11",
-      "daysAgo": 3,
+      "daysAgo": 4,
       "lastOk": "2026-12-11",
-      "okDaysAgo": 3,
+      "okDaysAgo": 4,
       "fails30": 0,
       "runs30": 5
     },
@@ -1368,9 +1368,9 @@
       "file": "silv-collect.yml",
       "name": "분양권전매 실거래 수집 (국토부)",
       "lastRun": "2026-12-11",
-      "daysAgo": 3,
+      "daysAgo": 4,
       "lastOk": "2026-12-11",
-      "okDaysAgo": 3,
+      "okDaysAgo": 4,
       "fails30": 0,
       "runs30": 2
     },
@@ -1382,7 +1382,7 @@
       "lastOk": "2026-12-15",
       "okDaysAgo": 0,
       "fails30": 0,
-      "runs30": 72
+      "runs30": 69
     },
     {
       "file": "singo-prep.yml",
@@ -1411,8 +1411,8 @@
       "daysAgo": 0,
       "lastOk": null,
       "okDaysAgo": null,
-      "fails30": 39,
-      "runs30": 52
+      "fails30": 38,
+      "runs30": 49
     }
   ]
 }
