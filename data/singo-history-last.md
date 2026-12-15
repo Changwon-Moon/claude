@@ -1,9 +1,57 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1145줄
+- 대기열: 1149줄
 - 결과: **성공**
 
 ```
+
+── 한진한화그랑빌 전용 59타입 (11350)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 11350 --apt '한진한화그랑빌' --umd '월계동' --type 59 --from 202001 --force
+
+한진한화그랑빌 · 전용 59타입 · 11350 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/11350-한진한화그랑빌-59.json
+거래 있던 달 66/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 11.9억 (2026-12-05 · 전용 59.94㎡ 15층)
+🧹 force=1 을 지웠습니다 — lawd=11350 umd=월계동 type=59 apt="한진한화그랑빌"
+
+── 포레나노원 전용 59타입 (11350)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 11350 --apt '포레나노원' --umd '상계동' --type 59 --from 202001 --force
+
+포레나노원 · 전용 59타입 · 11350 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/11350-포레나노원-59.json
+거래 있던 달 44/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 11.9억 (2026-12-09 · 전용 59.9428㎡ 7층)
+🧹 force=1 을 지웠습니다 — lawd=11350 umd=상계동 type=59 apt="포레나노원"
+
+── 영흥숲푸르지오파크비엔 전용 84타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '영흥숲푸르지오파크비엔' --umd '원천동' --type 84 --from 202001 --force
+
+영흥숲푸르지오파크비엔 · 전용 84타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-영흥숲푸르지오파크비엔-84.json
+거래 있던 달 21/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 11.4억 (2026-12-14 · 전용 84.9839㎡ 18층)
+🧹 force=1 을 지웠습니다 — lawd=41117 umd=원천동 type=84 apt="영흥숲푸르지오파크비엔"
+
+── 주공7 전용 59타입 (41210)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '주공7' --umd '하안동' --type 59 --from 202001 --force
+
+주공7 · 전용 59타입 · 41210 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41210-주공7-59.json
+거래 있던 달 64/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 8.8억 (2026-11-26 · 전용 59.39㎡ 10층)
+🧹 force=1 을 지웠습니다 — lawd=41210 umd=하안동 type=59 apt="주공7"
 
 ── 마곡엠밸리6단지 전용 84타입 (11500)
 
