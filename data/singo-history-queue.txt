@@ -80,7 +80,7 @@
 # ⚡ 2026-12-16 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 lawd=11350 umd=월계동 type=59 apt="한진한화그랑빌"
 lawd=11350 umd=상계동 type=59 apt="포레나노원"
-lawd=41117 umd=원천동 type=84 apt="영흥숲푸르지오파크비엔" force=1
+lawd=41117 umd=원천동 type=84 apt="영흥숲푸르지오파크비엔"
 lawd=41210 umd=하안동 type=59 apt="주공7" force=1
 
 lawd=11500 umd=마곡동 type=84 apt="마곡엠밸리6단지"
