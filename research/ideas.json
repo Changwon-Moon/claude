@@ -2094,6 +2094,20 @@
       "at": "2026-12-05"
     },
     {
+      "id": "ah-remndr-2026910317",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 형곡 센트럴 아테라",
+      "why": "경북 · 72세대 · 접수 ~2026-12-16(D-0) · 58점(72가구·무순위·오늘 마감)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-16",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+      "at": "2026-12-16"
+    },
+    {
       "id": "ah-remndr-2026910314",
       "cat": "hot",
       "topic": "부동산",
@@ -2119,20 +2133,6 @@
       "status": "",
       "deadline": "2026-12-15",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
-      "at": "2026-12-16"
-    },
-    {
-      "id": "ah-remndr-2026910317",
-      "cat": "hot",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[줍줍] 형곡 센트럴 아테라",
-      "why": "경북 · 72세대 · 접수 ~2026-12-16(D-0) · 58점(72가구·무순위·오늘 마감)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-16",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
       "at": "2026-12-16"
     },
     {
