@@ -79,7 +79,7 @@
 # ⚡ 2026-12-15 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-16 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-17 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
-lawd=11710 umd=장지동 type=84 apt="위례24단지(꿈에그린)" force=1
+lawd=11710 umd=장지동 type=84 apt="위례24단지(꿈에그린)"
 lawd=41173 umd=호계동 type=59 apt="평촌더샵아이파크" force=1
 lawd=41465 umd=신봉동 type=84 apt="신봉마을LG자이1차" force=1
 lawd=11290 umd=돈암동 type=59 apt="한진(609-1)" force=1
