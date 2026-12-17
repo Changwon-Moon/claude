@@ -2120,6 +2120,30 @@
       "deadline": "2026-12-15",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
       "at": "2026-12-17"
+    },
+    {
+      "id": "wolse-overtakes-mae-2026",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "manual",
+      "title": "📈 서울, 월세가 집값보다 더 올랐다 — 평균 월세·전세·매매 상승률 역전",
+      "why": "파이낸셜뉴스 2026-12-17 도쿄 월세 기사 마지막 줄과 같은 주장을 우리 데이터로. 기획: research/work-orders/서울-도쿄-월세-기획-2026-12-18.md",
+      "source": "한국부동산원 평균월세·평균전세·평균매매가격(A_2024_00069·00064·00060)",
+      "state": "",
+      "status": "",
+      "at": "2026-12-18"
+    },
+    {
+      "id": "seoul-tokyo-supply-cliff",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "manual",
+      "title": "🇰🇷🇯🇵 서울과 도쿄, 같은 이유로 월세가 오른다 — 소형 임대 공급 절벽 비교",
+      "why": "두 도시 공통 구조(공사비→소형 신축 절벽→임대 수요 누적). 새 배관 필요: KOSIS 주택건설실적 + e-Stat. 기획: research/work-orders/서울-도쿄-월세-기획-2026-12-18.md",
+      "source": "국토부 주택건설실적(KOSIS) · 일본 e-Stat(CPI 民営家賃·건축착공통계)",
+      "state": "",
+      "status": "",
+      "at": "2026-12-18"
     }
   ]
 }
