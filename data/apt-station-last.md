@@ -277,10 +277,4 @@ fetch failed — 원인: ConnectTimeoutError: Connect Timeout Error (attempted a
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-apt-station: `tsx src/aptStationCli.ts -- --kapt A44173006`
 Exit status 1
-
-── A44347020
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A44347020
-
 ```
