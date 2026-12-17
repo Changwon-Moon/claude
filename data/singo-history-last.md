@@ -8,38 +8,23 @@
 ── 롯데캐슬클라시아 전용 84타입 (11290)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11290 --apt '롯데캐슬클라시아' --umd '길음동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11290 --apt '롯데캐슬클라시아' --umd '길음동' --type 84 --from 202001
 
-롯데캐슬클라시아 · 전용 84타입 · 11290 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11290-롯데캐슬클라시아-84.json
-거래 있던 달 30/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 19.9억 (2026-11-28 · 전용 84.9757㎡ 29층)
-🧹 force=1 을 지웠습니다 — lawd=11290 umd=길음동 type=84 apt="롯데캐슬클라시아"
+⏭ 이미 있음 — 11290-롯데캐슬클라시아-84.json (다시 받으려면 force=1)
 
 ── 단대푸르지오 전용 84타입 (41131)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41131 --apt '단대푸르지오' --umd '단대동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41131 --apt '단대푸르지오' --umd '단대동' --type 84 --from 202001
 
-단대푸르지오 · 전용 84타입 · 41131 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41131-단대푸르지오-84.json
-거래 있던 달 51/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 13.3억 (2026-11-27 · 전용 84.74㎡ 16층)
-🧹 force=1 을 지웠습니다 — lawd=41131 umd=단대동 type=84 apt="단대푸르지오"
+⏭ 이미 있음 — 41131-단대푸르지오-84.json (다시 받으려면 force=1)
 
 ── 대림e-편한세상 전용 84타입 (11230)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11230 --apt '대림e-편한세상' --umd '이문동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11230 --apt '대림e-편한세상' --umd '이문동' --type 84 --from 202001
 
-대림e-편한세상 · 전용 84타입 · 11230 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11230-대림e편한세상-84.json
-거래 있던 달 50/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 12.93억 (2026-11-19 · 전용 84.972㎡ 2층)
-🧹 force=1 을 지웠습니다 — lawd=11230 umd=이문동 type=84 apt="대림e-편한세상"
+⏭ 이미 있음 — 11230-대림e편한세상-84.json (다시 받으려면 force=1)
 
 ── 위례24단지(꿈에그린) 전용 84타입 (11710)
 
