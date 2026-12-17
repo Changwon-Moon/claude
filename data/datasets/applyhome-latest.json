@@ -10,10 +10,10 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-16",
+    "collectedFor": "2026-12-17",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2979,
+      "APT 분양정보": 2980,
       "APT 무순위/잔여세대": 1783
     },
     "unit": {
@@ -43,7 +43,7 @@
       "score": 78,
       "reasons": [
         "서울",
-        "D-1",
+        "오늘 마감",
         "롯데캐슬",
         "분양가상한제",
         "투기과열지구"
@@ -97,7 +97,7 @@
       "reasons": [
         "수도권",
         "564가구",
-        "D-1",
+        "오늘 마감",
         "분양가상한제"
       ]
     },
@@ -129,7 +129,7 @@
       "reasons": [
         "수도권",
         "898가구",
-        "D-2",
+        "D-1",
         "2개 블록 합계",
         "분양가상한제"
       ]
@@ -162,57 +162,6 @@
     },
     {
       "kind": "remndr",
-      "pblancNo": "2026910317",
-      "name": "형곡 센트럴 아테라",
-      "areaName": "경북",
-      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-      "supply": 72,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-16",
-      "receiptTo": "2026-12-16",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2028-12",
-      "announceDate": "2026-12-21",
-      "builder": "형곡3주공재건축정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://arterahg.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
-      "score": 58,
-      "reasons": [
-        "72가구",
-        "무순위",
-        "오늘 마감"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910315",
-      "name": "중앙하이츠 구성 플랫폼시티",
-      "areaName": "경기",
-      "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-      "supply": 21,
-      "noticeDate": "2026-12-09",
-      "receiptFrom": "2026-12-14",
-      "receiptTo": "2026-12-14",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2028-06",
-      "announceDate": "2026-12-17",
-      "builder": "마북동298의1번지일원가로주택정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
-      "score": 51,
-      "reasons": [
-        "수도권",
-        "무순위"
-      ]
-    },
-    {
-      "kind": "remndr",
       "pblancNo": "2026910316",
       "name": "연산 센텀 월드메르디앙",
       "areaName": "부산",
@@ -233,6 +182,31 @@
       "score": 43,
       "reasons": [
         "광역시",
+        "무순위"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910317",
+      "name": "형곡 센트럴 아테라",
+      "areaName": "경북",
+      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+      "supply": 72,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-16",
+      "receiptTo": "2026-12-16",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2028-12",
+      "announceDate": "2026-12-21",
+      "builder": "형곡3주공재건축정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://arterahg.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+      "score": 43,
+      "reasons": [
+        "72가구",
         "무순위"
       ]
     },
@@ -283,7 +257,7 @@
       "score": 40,
       "reasons": [
         "수도권",
-        "D-1",
+        "오늘 마감",
         "투기과열지구"
       ]
     },
@@ -306,10 +280,37 @@
       "speculative": false,
       "homepage": "https://hillstate-ulsan.co.kr/",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
-      "score": 32,
+      "score": 40,
       "reasons": [
         "광역시",
+        "D-6",
         "힐스테이트"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000624",
+      "name": "e편한세상 센텀 리버루체",
+      "areaName": "부산",
+      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
+      "supply": 259,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2029-07",
+      "announceDate": "2026-12-30",
+      "builder": "디엘이앤씨(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.elife.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+      "score": 34,
+      "reasons": [
+        "광역시",
+        "D-6",
+        "e편한세상"
       ]
     },
     {
@@ -359,32 +360,31 @@
       "score": 28,
       "reasons": [
         "수도권",
-        "D-6"
+        "D-5"
       ]
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000624",
-      "name": "e편한세상 센텀 리버루체",
-      "areaName": "부산",
-      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
-      "supply": 259,
-      "noticeDate": "2026-12-11",
+      "pblancNo": "2026000634",
+      "name": "영등 해모로 에클라임",
+      "areaName": "전북",
+      "address": "전북특별자치도 익산시 영등동 530-1번지",
+      "supply": 393,
+      "noticeDate": "2026-12-16",
       "receiptFrom": "2026-12-22",
       "receiptTo": "2026-12-23",
       "specialFrom": "2026-12-21",
       "rank1From": "2026-12-22",
-      "moveInYm": "2029-07",
+      "moveInYm": "2030-03",
       "announceDate": "2026-12-30",
-      "builder": "디엘이앤씨(주)",
+      "builder": "(주)에이치제이중공업 건설부문",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://www.elife.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
-      "score": 26,
+      "homepage": "https://영등해모로.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+      "score": 24,
       "reasons": [
-        "광역시",
-        "e편한세상"
+        "D-6"
       ]
     },
     {
@@ -406,9 +406,10 @@
       "speculative": false,
       "homepage": "https://대신해모로클래시움.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
-      "score": 16,
+      "score": 24,
       "reasons": [
-        "광역시"
+        "광역시",
+        "D-6"
       ]
     },
     {
@@ -430,9 +431,10 @@
       "speculative": false,
       "homepage": "https://www.더루나스535.kr",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
-      "score": 16,
+      "score": 24,
       "reasons": [
-        "광역시"
+        "광역시",
+        "D-6"
       ]
     },
     {
@@ -454,9 +456,10 @@
       "speculative": false,
       "homepage": "https://양정엘리온.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
-      "score": 12,
+      "score": 20,
       "reasons": [
-        "광역시"
+        "광역시",
+        "D-6"
       ]
     }
   ]
