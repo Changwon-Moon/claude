@@ -80,7 +80,7 @@
 # ⚡ 2026-12-16 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-17 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-18 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
-lawd=11290 umd=길음동 type=84 apt="롯데캐슬클라시아" force=1
+lawd=11290 umd=길음동 type=84 apt="롯데캐슬클라시아"
 lawd=41131 umd=단대동 type=84 apt="단대푸르지오" force=1
 lawd=11230 umd=이문동 type=84 apt="대림e-편한세상" force=1
 
