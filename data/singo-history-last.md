@@ -8,62 +8,37 @@
 ── 신동아리버파크 전용 84타입 (11590)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11590 --apt '신동아리버파크' --umd '노량진동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11590 --apt '신동아리버파크' --umd '노량진동' --type 84 --from 202001
 
-신동아리버파크 · 전용 84타입 · 11590 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11590-신동아리버파크-84.json
-거래 있던 달 62/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 17.05억 (2026-12-03 · 전용 84.88㎡ 11층)
-🧹 force=1 을 지웠습니다 — lawd=11590 umd=노량진동 type=84 apt="신동아리버파크"
+⏭ 이미 있음 — 11590-신동아리버파크-84.json (다시 받으려면 force=1)
 
 ── 삼성래미안 전용 59타입 (11530)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11530 --apt '삼성래미안' --umd '구로동' --type 59 --from 202001
 
-삼성래미안 · 전용 59타입 · 11530 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11530-삼성래미안-59.json
-거래 있던 달 45/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 9.5억 (2026-11-19 · 전용 56.036㎡ 5층)
+⏭ 이미 있음 — 11530-삼성래미안-59.json (다시 받으려면 force=1)
 
 ── 도덕파크타운1단지 전용 59타입 (41210)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '도덕파크타운1단지' --umd '철산동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41210 --apt '도덕파크타운1단지' --umd '철산동' --type 59 --from 202001
 
-도덕파크타운1단지 · 전용 59타입 · 41210 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41210-도덕파크타운1단지-59.json
-거래 있던 달 63/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 9.4억 (2026-11-23 · 전용 59.82㎡ 4층)
-🧹 force=1 을 지웠습니다 — lawd=41210 umd=철산동 type=59 apt="도덕파크타운1단지"
-   ⏸ 푸시 충돌 — 다시 시도 (1/3)
+⏭ 이미 있음 — 41210-도덕파크타운1단지-59.json (다시 받으려면 force=1)
 
 ── 학여울청구 전용 59타입 (11350)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11350 --apt '학여울청구' --umd '하계동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11350 --apt '학여울청구' --umd '하계동' --type 59 --from 202001
 
-학여울청구 · 전용 59타입 · 11350 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11350-학여울청구-59.json
-거래 있던 달 56/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 8.43억 (2026-12-10 · 전용 59.4㎡ 10층)
-🧹 force=1 을 지웠습니다 — lawd=11350 umd=하계동 type=59 apt="학여울청구"
+⏭ 이미 있음 — 11350-학여울청구-59.json (다시 받으려면 force=1)
 
 ── 수원 SK SKY VIEW 전용 59타입 (41111)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '수원 SK SKY VIEW' --umd '정자동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '수원 SK SKY VIEW' --umd '정자동' --type 59 --from 202001
 
-수원 SK SKY VIEW · 전용 59타입 · 41111 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41111-수원SKSKYVIEW-59.json
-거래 있던 달 76/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 8억 (2026-12-05 · 전용 59.929㎡ 22층)
-🧹 force=1 을 지웠습니다 — lawd=41111 umd=정자동 type=59 apt="수원 SK SKY VIEW"
+⏭ 이미 있음 — 41111-수원SKSKYVIEW-59.json (다시 받으려면 force=1)
 
 ── 롯데캐슬클라시아 전용 84타입 (11290)
 
