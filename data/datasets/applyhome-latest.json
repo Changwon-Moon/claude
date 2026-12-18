@@ -10,11 +10,11 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-17",
+    "collectedFor": "2026-12-18",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2980,
-      "APT 무순위/잔여세대": 1783
+      "APT 분양정보": 2984,
+      "APT 무순위/잔여세대": 1784
     },
     "unit": {
       "supply": "가구"
@@ -23,81 +23,36 @@
   "notices": [
     {
       "kind": "apt",
-      "pblancNo": "2026000547",
-      "name": "서초 롯데캐슬 아트팰리스",
-      "areaName": "서울",
-      "address": "서울특별시 서초구 서초동 1448번지",
-      "supply": 146,
-      "noticeDate": "2026-12-03",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-17",
-      "specialFrom": "2026-12-14",
-      "rank1From": "2026-12-15",
-      "moveInYm": "2027-02",
-      "announceDate": "2026-12-23",
-      "builder": "롯데건설(주)",
-      "priceCap": true,
-      "speculative": true,
-      "homepage": "https://www.lottecastle.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
-      "score": 78,
-      "reasons": [
-        "서울",
-        "오늘 마감",
-        "롯데캐슬",
-        "분양가상한제",
-        "투기과열지구"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910314",
-      "name": "천왕역 모아엘가 트레뷰(12차)",
-      "areaName": "서울",
-      "address": "서울특별시 구로구 오리로 1165",
-      "supply": 18,
-      "noticeDate": "2026-12-10",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-15",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2027-03",
-      "announceDate": "2026-12-18",
-      "builder": "주식회사 이레에이치앤씨",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://천왕역모아엘가트레뷰.net",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
-      "score": 63,
-      "reasons": [
-        "서울",
-        "무순위"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000595",
-      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "pblancNo": "2026000640",
+      "name": "힐스테이트 고덕엘리스트",
       "areaName": "경기",
-      "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
-      "supply": 564,
-      "noticeDate": "2026-12-04",
-      "receiptFrom": "2026-12-16",
-      "receiptTo": "2026-12-17",
-      "specialFrom": "2026-12-14",
-      "rank1From": "2026-12-16",
-      "moveInYm": "2029-08",
-      "announceDate": "2026-12-23",
-      "builder": "라온건설(주)",
+      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+      "supply": 2122,
+      "noticeDate": "2026-12-17",
+      "receiptFrom": "2026-12-23",
+      "receiptTo": "2026-12-24",
+      "specialFrom": "2026-12-22",
+      "rank1From": "2026-12-23",
+      "moveInYm": "2029-07",
+      "announceDate": "2027-01-06",
+      "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
       "priceCap": true,
       "speculative": false,
-      "homepage": "http://yongin-raon.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
-      "score": 63,
+      "homepage": "https://hillstate.co.kr/s/gd",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+      "blocks": 3,
+      "blockNames": [
+        "힐스테이트 고덕엘리스트 A35BL",
+        "힐스테이트 고덕엘리스트 A34BL",
+        "힐스테이트 고덕엘리스트 A31BL"
+      ],
+      "score": 73,
       "reasons": [
         "수도권",
-        "564가구",
-        "오늘 마감",
+        "2,122가구 대단지",
+        "D-6",
+        "힐스테이트",
+        "3개 블록 합계",
         "분양가상한제"
       ]
     },
@@ -129,60 +84,36 @@
       "reasons": [
         "수도권",
         "898가구",
-        "D-1",
+        "오늘 마감",
         "2개 블록 합계",
         "분양가상한제"
       ]
     },
     {
       "kind": "remndr",
-      "pblancNo": "2026910319",
-      "name": "남춘천 센트레빌",
-      "areaName": "강원",
-      "address": "강원특별자치도 춘천시 효자동 681-12 일원",
-      "supply": 119,
-      "noticeDate": "2026-12-10",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-15",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2030-10",
-      "announceDate": "2026-12-18",
-      "builder": "(주)케이티에스테이트",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.남춘천센트레빌.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
-      "score": 59,
-      "reasons": [
-        "119가구",
-        "무순위",
-        "센트레빌"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910316",
-      "name": "연산 센텀 월드메르디앙",
+      "pblancNo": "2026910324",
+      "name": "두산위브더제니스 센트럴 사하",
       "areaName": "부산",
-      "address": "부산광역시 연제구 연산동 418-8(외1필지)",
-      "supply": 10,
-      "noticeDate": "2026-12-10",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-15",
+      "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+      "supply": 1,
+      "noticeDate": "2026-12-17",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-22",
       "specialFrom": null,
       "rank1From": null,
-      "moveInYm": "2029-04",
-      "announceDate": "2026-12-18",
-      "builder": "연산동태광맨션가로주택정비사업조합",
+      "moveInYm": "2027-01",
+      "announceDate": "2026-12-28",
+      "builder": "장림1구역주택재개발정비사업조합",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://www.연산센텀월드메르디앙.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
-      "score": 43,
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+      "score": 57,
       "reasons": [
         "광역시",
-        "무순위"
+        "무순위",
+        "D-4",
+        "위브"
       ]
     },
     {
@@ -237,32 +168,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000618",
-      "name": "의왕역 한신더휴(조합원 취소분)",
-      "areaName": "경기",
-      "address": "경기도 의왕시 삼동 244-1번지 일원",
-      "supply": 16,
-      "noticeDate": "2026-12-02",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-17",
-      "specialFrom": "2026-12-14",
-      "rank1From": "2026-12-15",
-      "moveInYm": "2029-06",
-      "announceDate": "2026-12-23",
-      "builder": "한신공영(주)",
-      "priceCap": false,
-      "speculative": true,
-      "homepage": "https://의왕역한신더휴.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
-      "score": 40,
-      "reasons": [
-        "수도권",
-        "오늘 마감",
-        "투기과열지구"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000629",
       "name": "힐스테이트 울산역리버포레",
       "areaName": "울산",
@@ -283,8 +188,34 @@
       "score": 40,
       "reasons": [
         "광역시",
-        "D-6",
+        "D-5",
         "힐스테이트"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "areaName": "경기",
+      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "supply": 140,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-24",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2030-05",
+      "announceDate": "2026-12-31",
+      "builder": "한신공영(주)",
+      "priceCap": false,
+      "speculative": true,
+      "homepage": "https://arc-thehue.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+      "score": 37,
+      "reasons": [
+        "수도권",
+        "D-6",
+        "투기과열지구"
       ]
     },
     {
@@ -309,33 +240,8 @@
       "score": 34,
       "reasons": [
         "광역시",
-        "D-6",
+        "D-5",
         "e편한세상"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000610",
-      "name": "남한산성입구역 한신더휴 아르크엘",
-      "areaName": "경기",
-      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
-      "supply": 140,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-24",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2030-05",
-      "announceDate": "2026-12-31",
-      "builder": "한신공영(주)",
-      "priceCap": false,
-      "speculative": true,
-      "homepage": "https://arc-thehue.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
-      "score": 29,
-      "reasons": [
-        "수도권",
-        "투기과열지구"
       ]
     },
     {
@@ -360,7 +266,7 @@
       "score": 28,
       "reasons": [
         "수도권",
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -384,7 +290,7 @@
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
       "score": 24,
       "reasons": [
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -409,7 +315,7 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -434,7 +340,7 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -459,7 +365,31 @@
       "score": 20,
       "reasons": [
         "광역시",
-        "D-6"
+        "D-5"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000623",
+      "name": "대전도안 라온프라이빗",
+      "areaName": "대전",
+      "address": "대전광역시 서구 도안동 1573 번지 일원",
+      "supply": 264,
+      "noticeDate": "2026-12-17",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2029-12",
+      "announceDate": "2027-01-06",
+      "builder": "라온건설주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "http://www.대전도안라온프라이빗.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+      "score": 16,
+      "reasons": [
+        "광역시"
       ]
     }
   ]
