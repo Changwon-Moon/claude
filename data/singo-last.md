@@ -1,28 +1,23 @@
 # 오늘의 신고가 — 마지막 실행
 
-- 실행: 2026-12-19 (KST) · 방아쇠 `schedule`
+- 실행: 2026-12-20 (KST) · 방아쇠 `schedule`
 - 기준: 1000세대 이상 명부 · 전용 59·84 타입 · 최근 2개월 신고분
 - 결과: **성공**
-- 커밋: `1e629aa2e4bcc612aab728edef11ae972fd88b62`
+- 커밋: `85249192e143cfffe583c9fcc744192a6c940060`
 
 ```
 
 > @wirit/collectors@0.1.0 collect-singo /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitSingoCli.ts -- --today 2026-12-19 --months 2 --top 0 --sort price
+> tsx src/molitSingoCli.ts -- --today 2026-12-20 --months 2 --top 0 --sort price
 
    🔑 MOLIT_API_KEY: 166b… (64자) · 지문 4e34245e · 인코딩 안 됨
 명부 지번 조회판 1050칸 (지번 겹쳐 버린 것 9칸)
 🧩 주력 타입 등록부 82곳 (59·84 없는 단지의 세대수 최다 타입)
 명부 1147개 단지 · 판정 지역 61/61 · 수집 성공 122회 / 실패 0회
-→ 오늘의 신고가 5건
-  · 동작구 신동아리버파크 34평 17.05억 (전용 84.88㎡ 11층 2026-12-03 · 직전 17억 2026-09-04 · 1,696세대)
-  · 구로구 삼성래미안 25평 9.5억 (전용 56.036㎡ 5층 2026-11-19 · 직전 9억 2026-06-16 · 1,244세대)
-  · 광명시 도덕파크타운1단지 25평 9.4억 (전용 59.82㎡ 4층 2026-11-23 · 직전 9.3억 2026-11-12 · 2,351세대)
-  · 노원구 학여울청구 25평 8.43억 (전용 59.4㎡ 10층 2026-12-10 · 직전 8.25억 2026-11-18 · 1,476세대)
-  · 수원시장안구 수원 SK SKY VIEW 25평 8억 (전용 59.929㎡ 22층 2026-12-05 · 직전 7.87억 2026-11-07 · 3,498세대)
-기간 2026-12-19
-신고가 5건 · 돌파 0건
-→ /home/runner/work/claude/claude/docs/daily/신고가재료-2026-12-19.md
+→ 오늘의 신고가 0건
+기간 2026-12-20
+신고가 0건 · 돌파 0건
+→ /home/runner/work/claude/claude/docs/daily/신고가재료-2026-12-20.md
 → data/datasets/singo-digest.json
 → data/singo-digest-alert.txt
 ```
