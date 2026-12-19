@@ -10,11 +10,11 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-18",
+    "collectedFor": "2026-12-19",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2984,
-      "APT 무순위/잔여세대": 1784
+      "APT 분양정보": 2991,
+      "APT 무순위/잔여세대": 1785
     },
     "unit": {
       "supply": "가구"
@@ -50,42 +50,9 @@
       "reasons": [
         "수도권",
         "2,122가구 대단지",
-        "D-6",
+        "D-5",
         "힐스테이트",
         "3개 블록 합계",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000617",
-      "name": "의정부법조타운지구 공공분양주택",
-      "areaName": "경기",
-      "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
-      "supply": 898,
-      "noticeDate": "2026-12-04",
-      "receiptFrom": "2026-12-15",
-      "receiptTo": "2026-12-18",
-      "specialFrom": null,
-      "rank1From": "2026-12-15",
-      "moveInYm": "2030-01",
-      "announceDate": "2027-01-05",
-      "builder": "디엘건설 주식회사, (주) 대림",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://apply.lh.or.kr/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
-      "blocks": 2,
-      "blockNames": [
-        "의정부법조타운지구 S1블록 공공분양주택",
-        "의정부법조타운지구 S3블록 공공분양주택"
-      ],
-      "score": 63,
-      "reasons": [
-        "수도권",
-        "898가구",
-        "오늘 마감",
-        "2개 블록 합계",
         "분양가상한제"
       ]
     },
@@ -112,33 +79,85 @@
       "reasons": [
         "광역시",
         "무순위",
-        "D-4",
+        "D-3",
         "위브"
       ]
     },
     {
       "kind": "remndr",
-      "pblancNo": "2026910317",
-      "name": "형곡 센트럴 아테라",
-      "areaName": "경북",
-      "address": "경상북도 구미시 형곡동 141-11번지 외 3필지",
-      "supply": 72,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-16",
-      "receiptTo": "2026-12-16",
+      "pblancNo": "2026910323",
+      "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "areaName": "경기",
+      "address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+      "supply": 7,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-23",
+      "receiptTo": "2026-12-23",
       "specialFrom": null,
       "rank1From": null,
-      "moveInYm": "2028-12",
-      "announceDate": "2026-12-21",
-      "builder": "형곡3주공재건축정비사업조합",
+      "moveInYm": "2027-02",
+      "announceDate": "2026-12-29",
+      "builder": "(주)금강주택",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://arterahg.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
-      "score": 43,
+      "homepage": "https://blog.naver.com/kkvista",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+      "score": 55,
       "reasons": [
-        "72가구",
-        "무순위"
+        "수도권",
+        "무순위",
+        "D-4"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000628",
+      "name": "영종에테르자이르네",
+      "areaName": "인천",
+      "address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+      "supply": 438,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2029-09",
+      "announceDate": "2027-01-07",
+      "builder": "자이에스앤디(주)",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://영종에테르자이르네.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+      "score": 52,
+      "reasons": [
+        "수도권",
+        "자이",
+        "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "areaName": "경기",
+      "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+      "supply": 394,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-28",
+      "receiptTo": "2026-12-30",
+      "specialFrom": null,
+      "rank1From": "2026-12-28",
+      "moveInYm": "2029-07",
+      "announceDate": "2027-01-14",
+      "builder": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
+      "priceCap": true,
+      "speculative": false,
+      "homepage": "https://apply.lh.or.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+      "score": 42,
+      "reasons": [
+        "수도권",
+        "분양가상한제"
       ]
     },
     {
@@ -188,7 +207,7 @@
       "score": 40,
       "reasons": [
         "광역시",
-        "D-5",
+        "D-4",
         "힐스테이트"
       ]
     },
@@ -214,8 +233,33 @@
       "score": 37,
       "reasons": [
         "수도권",
-        "D-6",
+        "D-5",
         "투기과열지구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000616",
+      "name": "검단 서해그랑블 라비에",
+      "areaName": "인천",
+      "address": "인천광역시 검단구 왕길동 산136번지 일원",
+      "supply": 620,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2030-10",
+      "announceDate": "2027-01-07",
+      "builder": "(주)서해종합건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.검단서해그랑블라비에.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+      "score": 36,
+      "reasons": [
+        "수도권",
+        "620가구"
       ]
     },
     {
@@ -240,7 +284,7 @@
       "score": 34,
       "reasons": [
         "광역시",
-        "D-5",
+        "D-4",
         "e편한세상"
       ]
     },
@@ -266,7 +310,32 @@
       "score": 28,
       "reasons": [
         "수도권",
-        "D-4"
+        "D-3"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000620",
+      "name": "괴정역 푸르지오 더 센트럴",
+      "areaName": "부산",
+      "address": "부산광역시 사하구 괴정동 530-13번지 일원",
+      "supply": 228,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2030-02",
+      "announceDate": "2027-01-07",
+      "builder": "(주)대우건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://prugio.com/hb/2026/goejeong/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+      "score": 26,
+      "reasons": [
+        "광역시",
+        "푸르지오"
       ]
     },
     {
@@ -290,7 +359,7 @@
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
       "score": 24,
       "reasons": [
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -315,7 +384,7 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -340,7 +409,79 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-5"
+        "D-4"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000642",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "areaName": "경기",
+      "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+      "supply": 240,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2029-04",
+      "announceDate": "2027-01-06",
+      "builder": "대방산업개발 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://sales.g-well.co.kr/yjdg/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+      "score": 24,
+      "reasons": [
+        "수도권"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000641",
+      "name": "엘리프 진주",
+      "areaName": "경남",
+      "address": "경상남도 진주시 판문동 242-1 일원",
+      "supply": 588,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-29",
+      "moveInYm": "2029-11",
+      "announceDate": "2027-01-06",
+      "builder": "(주)케이알산업",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://엘리프진주.com/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+      "score": 22,
+      "reasons": [
+        "588가구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000569",
+      "name": "에르노 클래식 청주",
+      "areaName": "충북",
+      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+      "supply": 612,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-30",
+      "receiptTo": "2026-12-31",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-30",
+      "moveInYm": "2031-03",
+      "announceDate": "2027-01-08",
+      "builder": "(주)대명건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://에르노클래식청주.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+      "score": 22,
+      "reasons": [
+        "612가구"
       ]
     },
     {
@@ -365,7 +506,7 @@
       "score": 20,
       "reasons": [
         "광역시",
-        "D-5"
+        "D-4"
       ]
     },
     {

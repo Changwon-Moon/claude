@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "소재(아이디어) 단일 원천. 관제탑이 읽고, 오너가 조작하면 GitHub API로 이 파일을 되쓴다.",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "schema": "{id, cat(=발행 주기), topic(=주제/보관함 폴더), feed(auto|manual), title, why, source, state, status(done|\"\"), stage}",
     "catNote": "cat은 '주제'가 아니라 **얼마나 자주 내는가**다. 주제는 topic이 맡는다(보관함 폴더링). 2026-07-27 오너 지시로 재편.",
     "feedNote": "feed=auto 는 데이터가 스스로 갱신되는 소재 — 관제탑 [🔁 다시 제작] 버튼만으로 최신판이 나온다. feed=manual 은 자료를 사람(작업 세션)이 다시 넣어야 한다."
@@ -2052,20 +2052,6 @@
       "isNew": true
     },
     {
-      "id": "ah-apt-2026000617",
-      "cat": "todo",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[신규분양] 의정부법조타운지구 공공분양주택",
-      "why": "경기 · 898세대(2개 블록 합계) · 접수 ~2026-12-18(D-0) · 63점(수도권·898가구·오늘 마감·2개 블록 합계·분양가상한제)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-18",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
-      "at": "2026-12-05"
-    },
-    {
       "id": "wolse-overtakes-mae-2026",
       "cat": "hot",
       "topic": "부동산",
@@ -2095,7 +2081,7 @@
       "topic": "부동산",
       "feed": "auto",
       "title": "[신규분양] 힐스테이트 고덕엘리스트",
-      "why": "경기 · 2,122세대(3개 블록 합계) · 접수 ~2026-12-24(D-6) · 73점(수도권·2,122가구 대단지·D-6·힐스테이트·3개 블록 합계·분양가상한제)",
+      "why": "경기 · 2,122세대(3개 블록 합계) · 접수 ~2026-12-24(D-5) · 73점(수도권·2,122가구 대단지·D-5·힐스테이트·3개 블록 합계·분양가상한제)",
       "source": "한국부동산원 청약홈 API",
       "state": "",
       "status": "",
@@ -2105,17 +2091,45 @@
     },
     {
       "id": "ah-remndr-2026910324",
-      "cat": "todo",
+      "cat": "hot",
       "topic": "부동산",
       "feed": "auto",
       "title": "[줍줍] 두산위브더제니스 센트럴 사하",
-      "why": "부산 · 1세대 · 접수 ~2026-12-22(D-4) · 57점(광역시·무순위·D-4·위브)",
+      "why": "부산 · 1세대 · 접수 ~2026-12-22(D-3) · 57점(광역시·무순위·D-3·위브)",
       "source": "한국부동산원 청약홈 API",
       "state": "",
       "status": "",
       "deadline": "2026-12-22",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
       "at": "2026-12-18"
+    },
+    {
+      "id": "ah-remndr-2026910323",
+      "cat": "todo",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "why": "경기 · 7세대 · 접수 ~2026-12-23(D-4) · 55점(수도권·무순위·D-4)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-23",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+      "at": "2026-12-19"
+    },
+    {
+      "id": "ah-apt-2026000628",
+      "cat": "todo",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[신규분양] 영종에테르자이르네",
+      "why": "인천 · 438세대 · 접수 ~2026-12-30(D-11) · 52점(수도권·자이·분양가상한제)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+      "at": "2026-12-19"
     }
   ]
 }
