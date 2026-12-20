@@ -1,9 +1,21 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1163줄
+- 대기열: 1164줄
 - 결과: **성공**
 
 ```
+
+── 늘푸른벽산 전용 84타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '늘푸른벽산' --umd '망포동' --type 84 --from 202001 --force
+
+늘푸른벽산 · 전용 84타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-늘푸른벽산-84.json
+거래 있던 달 69/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 7억 (2026-12-15 · 전용 84.925㎡ 8층)
+🧹 force=1 을 지웠습니다 — lawd=41117 umd=망포동 type=84 apt="늘푸른벽산"
 
 ── 신동아리버파크 전용 84타입 (11590)
 
