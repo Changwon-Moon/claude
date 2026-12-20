@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-19",
+    "collectedFor": "2026-12-20",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2991,
@@ -50,7 +50,7 @@
       "reasons": [
         "수도권",
         "2,122가구 대단지",
-        "D-5",
+        "D-4",
         "힐스테이트",
         "3개 블록 합계",
         "분양가상한제"
@@ -75,11 +75,11 @@
       "speculative": false,
       "homepage": null,
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
-      "score": 57,
+      "score": 64,
       "reasons": [
         "광역시",
         "무순위",
-        "D-3",
+        "D-2",
         "위브"
       ]
     },
@@ -106,7 +106,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -207,7 +207,7 @@
       "score": 40,
       "reasons": [
         "광역시",
-        "D-4",
+        "D-3",
         "힐스테이트"
       ]
     },
@@ -233,7 +233,7 @@
       "score": 37,
       "reasons": [
         "수도권",
-        "D-5",
+        "D-4",
         "투기과열지구"
       ]
     },
@@ -264,6 +264,31 @@
     },
     {
       "kind": "apt",
+      "pblancNo": "2026000635",
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "areaName": "경기",
+      "address": "경기도 시흥시 은행동 289-31번지 일원",
+      "supply": 3,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-21",
+      "receiptTo": "2026-12-22",
+      "specialFrom": null,
+      "rank1From": "2026-12-21",
+      "moveInYm": "2027-01",
+      "announceDate": "2026-12-29",
+      "builder": "에이치엘디앤아이한라 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "http://efete-eungye.com/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+      "score": 35,
+      "reasons": [
+        "수도권",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
       "pblancNo": "2026000624",
       "name": "e편한세상 센텀 리버루체",
       "areaName": "부산",
@@ -284,33 +309,8 @@
       "score": 34,
       "reasons": [
         "광역시",
-        "D-4",
+        "D-3",
         "e편한세상"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000635",
-      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-      "areaName": "경기",
-      "address": "경기도 시흥시 은행동 289-31번지 일원",
-      "supply": 3,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-21",
-      "receiptTo": "2026-12-22",
-      "specialFrom": null,
-      "rank1From": "2026-12-21",
-      "moveInYm": "2027-01",
-      "announceDate": "2026-12-29",
-      "builder": "에이치엘디앤아이한라 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "http://efete-eungye.com/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-      "score": 28,
-      "reasons": [
-        "수도권",
-        "D-3"
       ]
     },
     {
@@ -359,7 +359,7 @@
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
       "score": 24,
       "reasons": [
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -384,7 +384,7 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -409,7 +409,7 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -506,7 +506,7 @@
       "score": 20,
       "reasons": [
         "광역시",
-        "D-4"
+        "D-3"
       ]
     },
     {
