@@ -4,27 +4,8 @@
 - 결과: **실패**
 
 ```
-
-── A43572706
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A43572706
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A43572706.json
-대림솔거 (주소로 좌표) → 산본역 직선 734m · 노선 4
-   다음: 수리산역 1240m
-   다음: 금정역 1917m
-
-── A15780704
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A15780704
-
-/home/runner/work/claude/claude/data/datasets/apt-station/A15780704.json
-가양3단지(강변) (주소로 좌표) → 가양역 직선 433m · 노선 9
-   다음: 증미역 900m
-   다음: 양천향교역 1250m
-   다음: 발산역 1742m
+⏭ 이미 있음 — data/datasets/apt-station/A43572706.json (다시 받으려면 force=1)
+⏭ 이미 있음 — data/datasets/apt-station/A15780704.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A44517003.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A10023650.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A10020950.json (다시 받으려면 force=1)
