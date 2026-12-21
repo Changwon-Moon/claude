@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-20",
+    "collectedFor": "2026-12-21",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2991,
@@ -50,7 +50,7 @@
       "reasons": [
         "수도권",
         "2,122가구 대단지",
-        "D-4",
+        "D-3",
         "힐스테이트",
         "3개 블록 합계",
         "분양가상한제"
@@ -79,7 +79,7 @@
       "reasons": [
         "광역시",
         "무순위",
-        "D-2",
+        "D-1",
         "위브"
       ]
     },
@@ -102,11 +102,11 @@
       "speculative": false,
       "homepage": "https://blog.naver.com/kkvista",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
-      "score": 55,
+      "score": 62,
       "reasons": [
         "수도권",
         "무순위",
-        "D-3"
+        "D-2"
       ]
     },
     {
@@ -133,6 +133,32 @@
         "수도권",
         "자이",
         "분양가상한제"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000629",
+      "name": "힐스테이트 울산역리버포레",
+      "areaName": "울산",
+      "address": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
+      "supply": 436,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2030-04",
+      "announceDate": "2026-12-30",
+      "builder": "현대엔지니어링(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://hillstate-ulsan.co.kr/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+      "score": 47,
+      "reasons": [
+        "광역시",
+        "D-2",
+        "힐스테이트"
       ]
     },
     {
@@ -187,28 +213,28 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000629",
-      "name": "힐스테이트 울산역리버포레",
-      "areaName": "울산",
-      "address": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
-      "supply": 436,
+      "pblancNo": "2026000624",
+      "name": "e편한세상 센텀 리버루체",
+      "areaName": "부산",
+      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
+      "supply": 259,
       "noticeDate": "2026-12-11",
       "receiptFrom": "2026-12-22",
       "receiptTo": "2026-12-23",
       "specialFrom": "2026-12-21",
       "rank1From": "2026-12-22",
-      "moveInYm": "2030-04",
+      "moveInYm": "2029-07",
       "announceDate": "2026-12-30",
-      "builder": "현대엔지니어링(주)",
+      "builder": "디엘이앤씨(주)",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://hillstate-ulsan.co.kr/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
-      "score": 40,
+      "homepage": "https://www.elife.co.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+      "score": 41,
       "reasons": [
         "광역시",
-        "D-3",
-        "힐스테이트"
+        "D-2",
+        "e편한세상"
       ]
     },
     {
@@ -233,7 +259,7 @@
       "score": 37,
       "reasons": [
         "수도권",
-        "D-4",
+        "D-3",
         "투기과열지구"
       ]
     },
@@ -284,33 +310,106 @@
       "score": 35,
       "reasons": [
         "수도권",
+        "D-1"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000634",
+      "name": "영등 해모로 에클라임",
+      "areaName": "전북",
+      "address": "전북특별자치도 익산시 영등동 530-1번지",
+      "supply": 393,
+      "noticeDate": "2026-12-16",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2030-03",
+      "announceDate": "2026-12-30",
+      "builder": "(주)에이치제이중공업 건설부문",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://영등해모로.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+      "score": 31,
+      "reasons": [
         "D-2"
       ]
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000624",
-      "name": "e편한세상 센텀 리버루체",
+      "pblancNo": "2026000609",
+      "name": "대신 해모로 클래시움",
       "areaName": "부산",
-      "address": "부산광역시 해운대구 반여동 668-1번지 일원",
-      "supply": 259,
+      "address": "부산광역시 서구 서대신동3가 662번지 일원",
+      "supply": 258,
       "noticeDate": "2026-12-11",
       "receiptFrom": "2026-12-22",
       "receiptTo": "2026-12-23",
       "specialFrom": "2026-12-21",
       "rank1From": "2026-12-22",
-      "moveInYm": "2029-07",
+      "moveInYm": "2029-03",
       "announceDate": "2026-12-30",
-      "builder": "디엘이앤씨(주)",
+      "builder": "(주)에이치제이중공업 건설부문",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://www.elife.co.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
-      "score": 34,
+      "homepage": "https://대신해모로클래시움.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+      "score": 31,
       "reasons": [
         "광역시",
-        "D-3",
-        "e편한세상"
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000447",
+      "name": "더루나스535",
+      "areaName": "광주",
+      "address": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
+      "supply": 173,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2029-12",
+      "announceDate": "2026-12-30",
+      "builder": "에스지씨이앤씨 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.더루나스535.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+      "score": 31,
+      "reasons": [
+        "광역시",
+        "D-2"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000606",
+      "name": "양정엘리온",
+      "areaName": "부산",
+      "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+      "supply": 70,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-23",
+      "specialFrom": "2026-12-21",
+      "rank1From": "2026-12-22",
+      "moveInYm": "2027-03",
+      "announceDate": "2026-12-31",
+      "builder": "(주)온라이프건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://양정엘리온.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+      "score": 27,
+      "reasons": [
+        "광역시",
+        "D-2"
       ]
     },
     {
@@ -336,80 +435,6 @@
       "reasons": [
         "광역시",
         "푸르지오"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000634",
-      "name": "영등 해모로 에클라임",
-      "areaName": "전북",
-      "address": "전북특별자치도 익산시 영등동 530-1번지",
-      "supply": 393,
-      "noticeDate": "2026-12-16",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-23",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2030-03",
-      "announceDate": "2026-12-30",
-      "builder": "(주)에이치제이중공업 건설부문",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://영등해모로.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
-      "score": 24,
-      "reasons": [
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000609",
-      "name": "대신 해모로 클래시움",
-      "areaName": "부산",
-      "address": "부산광역시 서구 서대신동3가 662번지 일원",
-      "supply": 258,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-23",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2029-03",
-      "announceDate": "2026-12-30",
-      "builder": "(주)에이치제이중공업 건설부문",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://대신해모로클래시움.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
-      "score": 24,
-      "reasons": [
-        "광역시",
-        "D-3"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000447",
-      "name": "더루나스535",
-      "areaName": "광주",
-      "address": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
-      "supply": 173,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-23",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2029-12",
-      "announceDate": "2026-12-30",
-      "builder": "에스지씨이앤씨 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.더루나스535.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
-      "score": 24,
-      "reasons": [
-        "광역시",
-        "D-3"
       ]
     },
     {
@@ -482,31 +507,6 @@
       "score": 22,
       "reasons": [
         "612가구"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000606",
-      "name": "양정엘리온",
-      "areaName": "부산",
-      "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
-      "supply": 70,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-23",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2027-03",
-      "announceDate": "2026-12-31",
-      "builder": "(주)온라이프건설",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://양정엘리온.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
-      "score": 20,
-      "reasons": [
-        "광역시",
-        "D-3"
       ]
     },
     {
