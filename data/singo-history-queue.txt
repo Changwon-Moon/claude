@@ -82,6 +82,19 @@
 # ⚡ 2026-12-18 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-19 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-21 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+# ⚡ 2026-12-22 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
+lawd=11740 umd=상일동 type=59 apt="고덕아르테온" force=1
+lawd=11290 umd=돈암동 type=84 apt="이수브라운스톤돈암" force=1
+lawd=41597 umd=영천동 type=59 apt="동탄역센트럴상록아파트" force=1
+lawd=11350 umd=하계동 type=84 apt="학여울청구" force=1
+lawd=41111 umd=연무동 type=84 apt="서광교파크스위첸"
+lawd=41410 umd=산본동 type=102 apt="솔거대림"
+lawd=41465 umd=상현동 type=59 apt="진산마을성원상떼빌아파트" force=1
+lawd=11500 umd=가양동 type=40 apt="강변"
+lawd=11350 umd=하계동 type=59 apt="장미(시영6)" force=1
+lawd=41360 umd=다산동 type=84 apt="플루리움2단지"
+lawd=41171 umd=석수동 type=59 apt="석수e-편한세상" force=1
+
 lawd=41117 umd=망포동 type=84 apt="늘푸른벽산"
 
 lawd=11590 umd=노량진동 type=84 apt="신동아리버파크"
