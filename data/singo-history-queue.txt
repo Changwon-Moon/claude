@@ -85,7 +85,7 @@
 # ⚡ 2026-12-22 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 lawd=11740 umd=상일동 type=59 apt="고덕아르테온"
 lawd=11290 umd=돈암동 type=84 apt="이수브라운스톤돈암"
-lawd=41597 umd=영천동 type=59 apt="동탄역센트럴상록아파트" force=1
+lawd=41597 umd=영천동 type=59 apt="동탄역센트럴상록아파트"
 lawd=11350 umd=하계동 type=84 apt="학여울청구" force=1
 lawd=41111 umd=연무동 type=84 apt="서광교파크스위첸"
 lawd=41410 umd=산본동 type=102 apt="솔거대림"
