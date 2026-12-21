@@ -86,7 +86,7 @@
 lawd=11740 umd=상일동 type=59 apt="고덕아르테온"
 lawd=11290 umd=돈암동 type=84 apt="이수브라운스톤돈암"
 lawd=41597 umd=영천동 type=59 apt="동탄역센트럴상록아파트"
-lawd=11350 umd=하계동 type=84 apt="학여울청구" force=1
+lawd=11350 umd=하계동 type=84 apt="학여울청구"
 lawd=41111 umd=연무동 type=84 apt="서광교파크스위첸"
 lawd=41410 umd=산본동 type=102 apt="솔거대림"
 lawd=41465 umd=상현동 type=59 apt="진산마을성원상떼빌아파트" force=1
