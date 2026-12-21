@@ -91,7 +91,7 @@ lawd=41111 umd=연무동 type=84 apt="서광교파크스위첸"
 lawd=41410 umd=산본동 type=102 apt="솔거대림"
 lawd=41465 umd=상현동 type=59 apt="진산마을성원상떼빌아파트"
 lawd=11500 umd=가양동 type=40 apt="강변"
-lawd=11350 umd=하계동 type=59 apt="장미(시영6)" force=1
+lawd=11350 umd=하계동 type=59 apt="장미(시영6)"
 lawd=41360 umd=다산동 type=84 apt="플루리움2단지"
 lawd=41171 umd=석수동 type=59 apt="석수e-편한세상" force=1
 
