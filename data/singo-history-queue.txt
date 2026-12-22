@@ -90,7 +90,7 @@ lawd=41465 umd=풍덕천동 type=59 apt="현대성우8차"
 lawd=41173 umd=비산동 type=84 apt="샛별한양4-2"
 lawd=41113 umd=권선동 type=84 apt="권선자이e편한세상"
 lawd=41463 umd=신갈동 type=59 apt="신흥덕롯데캐슬레이시티"
-lawd=41310 umd=갈매동 type=59 apt="엘에이치이스트힐" force=1
+lawd=41310 umd=갈매동 type=59 apt="엘에이치이스트힐"
 
 lawd=11740 umd=상일동 type=59 apt="고덕아르테온"
 lawd=11290 umd=돈암동 type=84 apt="이수브라운스톤돈암"
