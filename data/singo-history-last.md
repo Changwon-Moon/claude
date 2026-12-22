@@ -8,85 +8,51 @@
 ── 광교자이더클래스 전용 84타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '광교자이더클래스' --umd '상현동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '광교자이더클래스' --umd '상현동' --type 84 --from 202001
 
-광교자이더클래스 · 전용 84타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-광교자이더클래스-84.json
-거래 있던 달 62/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 18.3억 (2026-12-19 · 전용 84.938㎡ 8층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=상현동 type=84 apt="광교자이더클래스"
+⏭ 이미 있음 — 41465-광교자이더클래스-84.json (다시 받으려면 force=1)
 
 ── DMC에코자이 전용 59타입 (11410)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11410 --apt 'DMC에코자이' --umd '남가좌동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11410 --apt 'DMC에코자이' --umd '남가좌동' --type 59 --from 202001
 
-DMC에코자이 · 전용 59타입 · 11410 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11410-DMC에코자이-59.json
-거래 있던 달 51/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 14억 (2026-12-10 · 전용 59.79㎡ 9층)
-🧹 force=1 을 지웠습니다 — lawd=11410 umd=남가좌동 type=59 apt="DMC에코자이"
+⏭ 이미 있음 — 11410-DMC에코자이-59.json (다시 받으려면 force=1)
 
 ── 현대성우8차 전용 59타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '현대성우8차' --umd '풍덕천동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '현대성우8차' --umd '풍덕천동' --type 59 --from 202001
 
-현대성우8차 · 전용 59타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-현대성우8차-59.json
-거래 있던 달 82/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 12.75억 (2026-12-19 · 전용 59.99㎡ 4층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=풍덕천동 type=59 apt="현대성우8차"
+⏭ 이미 있음 — 41465-현대성우8차-59.json (다시 받으려면 force=1)
 
 ── 샛별한양4-2 전용 84타입 (41173)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 41173 --apt '샛별한양4-2' --umd '비산동' --type 84 --from 202001
 
-샛별한양4-2 · 전용 84타입 · 41173 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41173-샛별한양42-84.json
-거래 있던 달 24/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 11.3억 (2026-11-28 · 전용 84.9㎡ 12층)
+⏭ 이미 있음 — 41173-샛별한양42-84.json (다시 받으려면 force=1)
 
 ── 권선자이e편한세상 전용 84타입 (41113)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41113 --apt '권선자이e편한세상' --umd '권선동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41113 --apt '권선자이e편한세상' --umd '권선동' --type 84 --from 202001
 
-권선자이e편한세상 · 전용 84타입 · 41113 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41113-권선자이e편한세상-84.json
-거래 있던 달 77/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 7.75억 (2026-12-19 · 전용 84.9658㎡ 7층)
-🧹 force=1 을 지웠습니다 — lawd=41113 umd=권선동 type=84 apt="권선자이e편한세상"
+⏭ 이미 있음 — 41113-권선자이e편한세상-84.json (다시 받으려면 force=1)
 
 ── 신흥덕롯데캐슬레이시티 전용 59타입 (41463)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41463 --apt '신흥덕롯데캐슬레이시티' --umd '신갈동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41463 --apt '신흥덕롯데캐슬레이시티' --umd '신갈동' --type 59 --from 202001
 
-신흥덕롯데캐슬레이시티 · 전용 59타입 · 41463 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41463-신흥덕롯데캐슬레이시티-59.json
-거래 있던 달 80/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 7.2억 (2026-12-05 · 전용 59.5731㎡ 10층)
-🧹 force=1 을 지웠습니다 — lawd=41463 umd=신갈동 type=59 apt="신흥덕롯데캐슬레이시티"
+⏭ 이미 있음 — 41463-신흥덕롯데캐슬레이시티-59.json (다시 받으려면 force=1)
 
 ── 엘에이치이스트힐 전용 59타입 (41310)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41310 --apt '엘에이치이스트힐' --umd '갈매동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41310 --apt '엘에이치이스트힐' --umd '갈매동' --type 59 --from 202001
 
-엘에이치이스트힐 · 전용 59타입 · 41310 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41310-엘에이치이스트힐-59.json
-거래 있던 달 25/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 7.18억 (2026-12-15 · 전용 59.8㎡ 21층)
-🧹 force=1 을 지웠습니다 — lawd=41310 umd=갈매동 type=59 apt="엘에이치이스트힐"
+⏭ 이미 있음 — 41310-엘에이치이스트힐-59.json (다시 받으려면 force=1)
 
 ── 고덕아르테온 전용 59타입 (11740)
 
