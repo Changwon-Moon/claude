@@ -10,11 +10,11 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-22",
+    "collectedFor": "2026-12-23",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2992,
-      "APT 무순위/잔여세대": 1787
+      "APT 무순위/잔여세대": 1788
     },
     "unit": {
       "supply": "가구"
@@ -45,7 +45,7 @@
         "수도권",
         "156가구",
         "무순위",
-        "D-6",
+        "D-5",
         "자이"
       ]
     },
@@ -78,7 +78,7 @@
       "reasons": [
         "수도권",
         "2,122가구 대단지",
-        "D-2",
+        "D-1",
         "힐스테이트",
         "3개 블록 합계",
         "분양가상한제"
@@ -108,35 +108,8 @@
         "광역시",
         "45가구",
         "무순위",
-        "D-6",
+        "D-5",
         "써밋"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910324",
-      "name": "두산위브더제니스 센트럴 사하",
-      "areaName": "부산",
-      "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
-      "supply": 1,
-      "noticeDate": "2026-12-17",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-22",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2027-01",
-      "announceDate": "2026-12-28",
-      "builder": "장림1구역주택재개발정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": null,
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
-      "score": 64,
-      "reasons": [
-        "광역시",
-        "무순위",
-        "오늘 마감",
-        "위브"
       ]
     },
     {
@@ -162,7 +135,34 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-1"
+        "오늘 마감"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910325",
+      "name": "더샵 트리센트(조합원 자격상실 세대분)",
+      "areaName": "부산",
+      "address": "부산광역시 남구 문현동 334번지 일원",
+      "supply": 2,
+      "noticeDate": "2026-12-22",
+      "receiptFrom": "2026-12-28",
+      "receiptTo": "2026-12-28",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-12",
+      "announceDate": "2026-12-31",
+      "builder": "문현마루지역주택조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.더샵트리센트.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
+      "score": 57,
+      "reasons": [
+        "광역시",
+        "무순위",
+        "D-5",
+        "더샵"
       ]
     },
     {
@@ -192,6 +192,32 @@
       ]
     },
     {
+      "kind": "remndr",
+      "pblancNo": "2026910324",
+      "name": "두산위브더제니스 센트럴 사하",
+      "areaName": "부산",
+      "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+      "supply": 1,
+      "noticeDate": "2026-12-17",
+      "receiptFrom": "2026-12-22",
+      "receiptTo": "2026-12-22",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2027-01",
+      "announceDate": "2026-12-28",
+      "builder": "장림1구역주택재개발정비사업조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+      "score": 49,
+      "reasons": [
+        "광역시",
+        "무순위",
+        "위브"
+      ]
+    },
+    {
       "kind": "apt",
       "pblancNo": "2026000629",
       "name": "힐스테이트 울산역리버포레",
@@ -213,7 +239,7 @@
       "score": 47,
       "reasons": [
         "광역시",
-        "D-1",
+        "오늘 마감",
         "힐스테이트"
       ]
     },
@@ -239,7 +265,7 @@
       "score": 44,
       "reasons": [
         "수도권",
-        "D-2",
+        "D-1",
         "투기과열지구"
       ]
     },
@@ -315,7 +341,7 @@
       "score": 41,
       "reasons": [
         "광역시",
-        "D-1",
+        "오늘 마감",
         "e편한세상"
       ]
     },
@@ -371,31 +397,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000635",
-      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
-      "areaName": "경기",
-      "address": "경기도 시흥시 은행동 289-31번지 일원",
-      "supply": 3,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-21",
-      "receiptTo": "2026-12-22",
-      "specialFrom": null,
-      "rank1From": "2026-12-21",
-      "moveInYm": "2027-01",
-      "announceDate": "2026-12-29",
-      "builder": "에이치엘디앤아이한라 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "http://efete-eungye.com/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
-      "score": 35,
-      "reasons": [
-        "수도권",
-        "오늘 마감"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000634",
       "name": "영등 해모로 에클라임",
       "areaName": "전북",
@@ -415,7 +416,7 @@
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
       "score": 31,
       "reasons": [
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -440,7 +441,7 @@
       "score": 31,
       "reasons": [
         "광역시",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -465,7 +466,7 @@
       "score": 31,
       "reasons": [
         "광역시",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -490,7 +491,7 @@
       "score": 27,
       "reasons": [
         "광역시",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
