@@ -8,107 +8,65 @@
 ── 래미안크레시티 전용 84타입 (11230)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11230 --apt '래미안크레시티' --umd '전농동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11230 --apt '래미안크레시티' --umd '전농동' --type 84 --from 202001
 
-래미안크레시티 · 전용 84타입 · 11230 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11230-래미안크레시티-84.json
-거래 있던 달 67/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 18.5억 (2026-11-24 · 전용 84.98㎡ 20층)
-🧹 force=1 을 지웠습니다 — lawd=11230 umd=전농동 type=84 apt="래미안크레시티"
+⏭ 이미 있음 — 11230-래미안크레시티-84.json (다시 받으려면 force=1)
 
 ── 아크로타워스퀘어 전용 59타입 (11560)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 11560 --apt '아크로타워스퀘어' --umd '영등포동7가' --type 59 --from 202001
 
-아크로타워스퀘어 · 전용 59타입 · 11560 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11560-아크로타워스퀘어-59.json
-거래 있던 달 47/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 18.5억 (2026-11-27 · 전용 59.91㎡ 22층)
+⏭ 이미 있음 — 11560-아크로타워스퀘어-59.json (다시 받으려면 force=1)
 
 ── 우장산힐스테이트 전용 59타입 (11500)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11500 --apt '우장산힐스테이트' --umd '내발산동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11500 --apt '우장산힐스테이트' --umd '내발산동' --type 59 --from 202001
 
-우장산힐스테이트 · 전용 59타입 · 11500 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11500-우장산힐스테이트-59.json
-거래 있던 달 56/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 15.7억 (2026-11-26 · 전용 59.98㎡ 13층)
-🧹 force=1 을 지웠습니다 — lawd=11500 umd=내발산동 type=59 apt="우장산힐스테이트"
+⏭ 이미 있음 — 11500-우장산힐스테이트-59.json (다시 받으려면 force=1)
 
 ── 진산마을성원상떼빌아파트 전용 84타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '진산마을성원상떼빌아파트' --umd '상현동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '진산마을성원상떼빌아파트' --umd '상현동' --type 84 --from 202001
 
-진산마을성원상떼빌아파트 · 전용 84타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-진산마을성원상떼빌아파트-84.json
-거래 있던 달 66/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 10.65억 (2026-12-11 · 전용 84.96㎡ 3층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=상현동 type=84 apt="진산마을성원상떼빌아파트"
+⏭ 이미 있음 — 41465-진산마을성원상떼빌아파트-84.json (다시 받으려면 force=1)
 
 ── 돈암동삼성 전용 84타입 (11290)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 11290 --apt '돈암동삼성' --umd '돈암동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 11290 --apt '돈암동삼성' --umd '돈암동' --type 84 --from 202001
 
-돈암동삼성 · 전용 84타입 · 11290 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/11290-돈암동삼성-84.json
-거래 있던 달 61/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 10.55억 (2026-12-11 · 전용 84.59㎡ 10층)
-🧹 force=1 을 지웠습니다 — lawd=11290 umd=돈암동 type=84 apt="돈암동삼성"
+⏭ 이미 있음 — 11290-돈암동삼성-84.json (다시 받으려면 force=1)
 
 ── 북수원자이렉스비아 전용 59타입 (41111)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '북수원자이렉스비아' --umd '정자동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41111 --apt '북수원자이렉스비아' --umd '정자동' --type 59 --from 202001
 
-북수원자이렉스비아 · 전용 59타입 · 41111 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41111-북수원자이렉스비아-59.json
-거래 있던 달 18/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 8.7억 (2026-12-22 · 전용 59.84㎡ 10층)
-🧹 force=1 을 지웠습니다 — lawd=41111 umd=정자동 type=59 apt="북수원자이렉스비아"
+⏭ 이미 있음 — 41111-북수원자이렉스비아-59.json (다시 받으려면 force=1)
 
 ── 대림e-편한세상 전용 59타입 (41173)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 41173 --apt '대림e-편한세상' --umd '호계동' --type 59 --from 202001
 
-대림e-편한세상 · 전용 59타입 · 41173 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41173-대림e편한세상-59.json
-거래 있던 달 44/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 7.4억 (2026-12-09 · 전용 59.882㎡ 23층)
+⏭ 이미 있음 — 41173-대림e편한세상-59.json (다시 받으려면 force=1)
 
 ── 황골마을주공1 전용 59타입 (41117)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '황골마을주공1' --umd '영통동' --type 59 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '황골마을주공1' --umd '영통동' --type 59 --from 202001
 
-황골마을주공1 · 전용 59타입 · 41117 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41117-황골마을주공1-59.json
-거래 있던 달 84/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 7.17억 (2026-12-19 · 전용 59.99㎡ 12층)
-🧹 force=1 을 지웠습니다 — lawd=41117 umd=영통동 type=59 apt="황골마을주공1"
+⏭ 이미 있음 — 41117-황골마을주공1-59.json (다시 받으려면 force=1)
 
 ── 한라마을(주공3) 전용 59타입 (41192)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
 > tsx src/molitHistoryCli.ts -- --lawd 41192 --apt '한라마을(주공3)' --umd '중동' --type 59 --from 202001
 
-한라마을(주공3) · 전용 59타입 · 41192 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41192-한라마을주공3-59.json
-거래 있던 달 73/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 5.48억 (2026-12-22 · 전용 58.14㎡ 4층)
+⏭ 이미 있음 — 41192-한라마을주공3-59.json (다시 받으려면 force=1)
 
 ── 광교자이더클래스 전용 84타입 (41465)
 
