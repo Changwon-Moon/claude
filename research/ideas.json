@@ -2188,6 +2188,20 @@
       "at": "2026-12-24"
     },
     {
+      "id": "ah-apt-2026000651",
+      "cat": "todo",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[신규분양] 영등포자이 디그니티(조합원 취소분)",
+      "why": "서울 · 4세대 · 접수 ~2027-01-06(D-13) · 47점(서울·자이·투기과열지구)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2027-01-06",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+      "at": "2026-12-24"
+    },
+    {
       "id": "ah-remndr-2026910324",
       "cat": "hot",
       "topic": "부동산",
@@ -2213,20 +2227,6 @@
       "status": "",
       "deadline": "2026-12-23",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
-      "at": "2026-12-24"
-    },
-    {
-      "id": "ah-apt-2026000651",
-      "cat": "todo",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[신규분양] 영등포자이 디그니티(조합원 취소분)",
-      "why": "서울 · 4세대 · 접수 ~2027-01-06(D-13) · 47점(서울·자이·투기과열지구)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2027-01-06",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
       "at": "2026-12-24"
     }
   ]
