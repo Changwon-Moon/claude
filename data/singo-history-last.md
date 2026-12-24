@@ -8,26 +8,16 @@
 ── 현대 전용 84타입 (41465)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '현대' --umd '풍덕천동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41465 --apt '현대' --umd '풍덕천동' --type 84 --from 202001
 
-현대 · 전용 84타입 · 41465 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41465-현대-84.json
-거래 있던 달 67/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 14.15억 (2026-12-21 · 전용 84.51㎡ 13층)
-🧹 force=1 을 지웠습니다 — lawd=41465 umd=풍덕천동 type=84 apt="현대"
+⏭ 이미 있음 — 41465-현대-84.json (다시 받으려면 force=1)
 
 ── 매탄위브하늘채 전용 84타입 (41117)
 
 > @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
-> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '매탄위브하늘채' --umd '매탄동' --type 84 --from 202001 --force
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '매탄위브하늘채' --umd '매탄동' --type 84 --from 202001
 
-매탄위브하늘채 · 전용 84타입 · 41117 · 202001~202612 (84개월)
-/home/runner/work/claude/claude/data/datasets/singo-history/41117-매탄위브하늘채-84.json
-거래 있던 달 83/84 · 수집 실패 0개월
-📦 캐시에서 81개월 · 국토부에 물은 것 3개월
-최고가 10.27억 (2026-12-01 · 전용 84.7807㎡ 17층)
-🧹 force=1 을 지웠습니다 — lawd=41117 umd=매탄동 type=84 apt="매탄위브하늘채"
+⏭ 이미 있음 — 41117-매탄위브하늘채-84.json (다시 받으려면 force=1)
 
 ── 래미안크레시티 전용 84타입 (11230)
 
