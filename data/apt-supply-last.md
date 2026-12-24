@@ -1,8 +1,8 @@
 # 단지 공급면적 — 마지막 실행
 
-- 성공 0건 · 실패 72건 · 미룸 43줄
+- 성공 0건 · 실패 66건 · 미룸 49줄
 - 결과는 Actions 로그가 아니라 이 파일과 data/datasets/apt-supply/ 에서 본다
-- 미리 채우기 오늘 몫 60/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
+- 미리 채우기 오늘 몫 114/250건 · 내일로 미룬 0줄 (상한은 실패가 아니다)
 
 ```
 ── A13971502 전용 84.2
@@ -33,8 +33,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A13202312 --area 84.87
 
 ▶ 방학신동아1단지 (A13202312) · 전용 84.87㎡ · 11320-10600 · 지번 후보 643, 271-1
-   지번 643 (0643-0000) · 대지 → 줄 29개
-::error::전용 84.87㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 643) — 파일을 만들지 않습니다
+::error::643 1쪽 실패 — fetch failed: fetch failed
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13202312 --area 84.87`
 Exit status 1
@@ -57,7 +56,7 @@ Exit status 1
 ▶ 창동주공19단지 (A13290107) · 전용 60.5㎡ · 11320-10700 · 지번 후보 663-1, 685-222, 27
    지번 663-1 (0663-0001) · 대지 → 줄 0개
    지번 685-222 (0685-0222) · 대지 → 줄 0개
-   지번 27 (0027-0000) · 대지 → 줄 2342개
+   지번 27 (0027-0000) · 대지 → 줄 1400개
 ::error::전용 60.5㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 27) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13290107 --area 60.5`
@@ -94,7 +93,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A13986306 --area 59.22
 
 ▶ 중계그린 (A13986306) · 전용 59.22㎡ · 11350-10600 · 지번 후보 502-1
-   지번 502-1 (0502-0001) · 대지 → 줄 3000개
+   지번 502-1 (0502-0001) · 대지 → 줄 2900개
 ::error::전용 59.22㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 502-1) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13986306 --area 59.22`
@@ -130,7 +129,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A10026318 --area 59.32
 
 ▶ 파크타운아파트 (A10026318) · 전용 59.32㎡ · 41135-10200 · 지번 후보 51
-   지번 51 (0051-0000) · 대지 → 줄 3000개
+   지번 51 (0051-0000) · 대지 → 줄 1500개
 ::error::전용 59.32㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 51) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10026318 --area 59.32`
@@ -141,8 +140,9 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A15685206 --area 59.6
 
 ▶ 신대방우성1차 (A15685206) · 전용 59.6㎡ · 11590-10900 · 지번 후보 705, 565
-   지번 705 (0705-0000) · 대지 → 줄 344개
-::error::전용 59.6㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 705) — 파일을 만들지 않습니다
+   지번 705 (0705-0000) · 대지 → 줄 0개
+   지번 565 (0565-0000) · 대지 → 줄 100개
+::error::전용 59.6㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 565) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A15685206 --area 59.6`
 Exit status 1
@@ -499,7 +499,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A42514303 --area 84.975
 
 ▶ 수정한양 (A42514303) · 전용 84.975㎡ · 41273-10900 · 지번 후보 1086
-   지번 1086 (1086-0000) · 대지 → 줄 3000개
+   지번 1086 (1086-0000) · 대지 → 줄 1400개
 ::error::전용 84.975㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 1086) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42514303 --area 84.975`
@@ -512,7 +512,7 @@ Exit status 1
 ▶ 중앙주공5단지 (A42580506) · 전용 61.77㎡ · 41273-10100 · 지번 후보 359-1, 695, 702, 674
    지번 359-1 (0359-0001) · 대지 → 줄 0개
    지번 695 (0695-0000) · 대지 → 줄 0개
-   지번 702 (0702-0000) · 대지 → 줄 3000개
+   지번 702 (0702-0000) · 대지 → 줄 2200개
 ::error::전용 61.77㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 702) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42580506 --area 61.77`
@@ -523,8 +523,11 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A42672901 --area 58.5439
 
 ▶ 상록수한양 (A42672901) · 전용 58.5439㎡ · 41271-10400 · 지번 후보 880
-   지번 880 (0880-0000) · 대지 → 줄 1300개
-::error::전용 58.5439㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 880) — 파일을 만들지 않습니다
+   지번 880 (0880-0000) · 대지 → 줄 0개
+::error::지번 후보 880 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42672901 --area 58.5439`
 Exit status 1
@@ -664,7 +667,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A42281205 --area 59.45
 
 ▶ 소사주공 (A42281205) · 전용 59.45㎡ · 41194-10100 · 지번 후보 400-8
-   지번 400-8 (0400-0008) · 대지 → 줄 3000개
+   지번 400-8 (0400-0008) · 대지 → 줄 1300개
 ::error::전용 59.45㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 400-8) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A42281205 --area 59.45`
@@ -705,7 +708,7 @@ Exit status 1
 ▶ 안양동삼성래미안 (A43071005) · 전용 84.99㎡ · 41171-10100 · 지번 후보 425, 256-1, 90-1
    지번 425 (0425-0000) · 대지 → 줄 0개
    지번 256-1 (0256-0001) · 대지 → 줄 0개
-   지번 90-1 (0090-0001) · 대지 → 줄 3000개
+   지번 90-1 (0090-0001) · 대지 → 줄 2000개
 ::error::전용 84.99㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 90-1) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A43071005 --area 84.99`
@@ -718,7 +721,7 @@ Exit status 1
 ▶ 안양동삼성래미안 (A43071005) · 전용 59.76㎡ · 41171-10100 · 지번 후보 425, 256-1, 90-1
    지번 425 (0425-0000) · 대지 → 줄 0개
    지번 256-1 (0256-0001) · 대지 → 줄 0개
-   지번 90-1 (0090-0001) · 대지 → 줄 3000개
+   지번 90-1 (0090-0001) · 대지 → 줄 2100개
 ::error::전용 59.76㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 90-1) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A43071005 --area 59.76`
@@ -729,7 +732,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A46382916 --area 59.535
 
 ▶ 이매촌삼성 (A46382916) · 전용 59.535㎡ · 41135-10600 · 지번 후보 100
-   지번 100 (0100-0000) · 대지 → 줄 2800개
+   지번 100 (0100-0000) · 대지 → 줄 2900개
 ::error::전용 59.535㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 100) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A46382916 --area 59.535`
@@ -740,8 +743,11 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A10026318 --area 59.32
 
 ▶ 파크타운아파트 (A10026318) · 전용 59.32㎡ · 41135-10200 · 지번 후보 51
-   지번 51 (0051-0000) · 대지 → 줄 3000개
-::error::전용 59.32㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 51) — 파일을 만들지 않습니다
+   지번 51 (0051-0000) · 대지 → 줄 0개
+::error::지번 후보 51 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
+   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
+   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
+   --jibun 으로 대지 지번을 직접 주세요.
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10026318 --area 59.32`
 Exit status 1
@@ -751,7 +757,7 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A46392206 --area 59.76
 
 ▶ 수내양지마을한양1단지 (A46392206) · 전용 59.76㎡ · 41135-10200 · 지번 후보 24
-   지번 24 (0024-0000) · 대지 → 줄 3000개
+   지번 24 (0024-0000) · 대지 → 줄 2500개
 ::error::전용 59.76㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 24) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A46392206 --area 59.76`
@@ -846,92 +852,10 @@ Exit status 1
 > tsx src/supplyAreaCli.ts -- --kapt A44170408 --area 60
 
 ▶ 금곡엘지빌리지아파트 (A44170408) · 전용 60㎡ · 41113-13400 · 지번 후보 520
-   지번 520 (0520-0000) · 대지 → 줄 3000개
+   지번 520 (0520-0000) · 대지 → 줄 2400개
 ::error::전용 60㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 520) — 파일을 만들지 않습니다
 /home/runner/work/claude/claude/packages/collectors:
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A44170408 --area 60`
 Exit status 1
-── A10022525 전용 84.977
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10022525 --area 84.977
-
-▶ 강동헤리티지자이 (A10022525) · 전용 84.977㎡ · 11740-10500 · 지번 후보 160
-   지번 160 (0160-0000) · 대지 → 줄 0개
-::error::지번 후보 160 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10022525 --area 84.977`
-Exit status 1
-── A10022525 전용 59.98
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10022525 --area 59.98
-
-▶ 강동헤리티지자이 (A10022525) · 전용 59.98㎡ · 11740-10500 · 지번 후보 160
-   지번 160 (0160-0000) · 대지 → 줄 0개
-::error::지번 후보 160 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10022525 --area 59.98`
-Exit status 1
-── A10024468 전용 59.99
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10024468 --area 59.99
-
-▶ 강동리버스트4단지 (A10024468) · 전용 59.99㎡ · 11740-11000 · 지번 후보 114
-::error::114 1쪽 실패 — {
-  "OpenAPI_ServiceResponse": {
-    "cmmMsgHeader": {
-      "errMsg": "SERVICETIMEOUT_ERROR",
-      "returnAuthMsg": "서
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10024468 --area 59.99`
-Exit status 1
-── A13470101 전용 57.1
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A13470101 --area 57.1
-
-▶ 길동삼익파크 (A13470101) · 전용 57.1㎡ · 11740-10500 · 지번 후보 53
-   지번 53 (0053-0000) · 대지 → 줄 1560개
-::error::전용 57.1㎡ 에 해당하는 아파트 호를 못 찾았습니다(지번 53) — 파일을 만들지 않습니다
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A13470101 --area 57.1`
-Exit status 1
-── A10025850 전용 59.96
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025850 --area 59.96
-
-▶ 헬리오시티아파트 (A10025850) · 전용 59.96㎡ · 11710-10700 · 지번 후보 479
-   지번 479 (0479-0000) · 대지 → 줄 0개
-::error::지번 후보 479 × 대지구분(대지·산·블록) 전부 줄 0개입니다.
-   ⚠️ 두 가지가 같은 얼굴로 보입니다 — **지번이 틀렸거나, 대장 API 가 아프거나.**
-   먼저 시간을 두고 다시 미세요(2시간마다 cron 이 옵니다). 그래도 0개면 그때
-   --jibun 으로 대지 지번을 직접 주세요.
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025850 --area 59.96`
-Exit status 1
-── A10025850 전용 84.98
-
-> @wirit/collectors@0.1.0 collect-supply-area /home/runner/work/claude/claude/packages/collectors
-> tsx src/supplyAreaCli.ts -- --kapt A10025850 --area 84.98
-
-▶ 헬리오시티아파트 (A10025850) · 전용 84.98㎡ · 11710-10700 · 지번 후보 479
-   지번 479 (0479-0000) · 대지 → 줄 0개
-::error::479 1쪽 실패 — {
-  "OpenAPI_ServiceResponse": {
-    "cmmMsgHeader": {
-      "errMsg": "SERVICETIMEOUT_ERROR",
-      "returnAuthMsg": "서
-/home/runner/work/claude/claude/packages/collectors:
- ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-supply-area: `tsx src/supplyAreaCli.ts -- --kapt A10025850 --area 84.98`
-Exit status 1
-⏳ 시간 예산(1200초)에 닿아 43줄은 다음 칸으로 미룹니다
+⏳ 시간 예산(1200초)에 닿아 49줄은 다음 칸으로 미룹니다
 ```
