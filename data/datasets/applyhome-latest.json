@@ -10,11 +10,11 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-24",
+    "collectedFor": "2026-12-25",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2993,
-      "APT 무순위/잔여세대": 1790
+      "APT 분양정보": 2996,
+      "APT 무순위/잔여세대": 1791
     },
     "unit": {
       "supply": "가구"
@@ -45,7 +45,35 @@
         "서울",
         "128가구",
         "무순위",
-        "D-4"
+        "D-3"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000608",
+      "name": "디에이치 반포124",
+      "areaName": "서울",
+      "address": "서울특별시 서초구 반포동 810번지 일대",
+      "supply": 1801,
+      "noticeDate": "2026-12-24",
+      "receiptFrom": "2027-01-05",
+      "receiptTo": "2027-01-07",
+      "specialFrom": "2027-01-04",
+      "rank1From": "2027-01-05",
+      "moveInYm": "2027-12",
+      "announceDate": "2027-01-13",
+      "builder": "현대건설(주)",
+      "priceCap": true,
+      "speculative": true,
+      "homepage": "https://the-h-banpo124.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+      "score": 82,
+      "reasons": [
+        "서울",
+        "1,801가구 대단지",
+        "디에이치",
+        "분양가상한제",
+        "투기과열지구"
       ]
     },
     {
@@ -72,43 +100,8 @@
         "수도권",
         "156가구",
         "무순위",
-        "D-4",
+        "D-3",
         "자이"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000640",
-      "name": "힐스테이트 고덕엘리스트",
-      "areaName": "경기",
-      "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
-      "supply": 2122,
-      "noticeDate": "2026-12-17",
-      "receiptFrom": "2026-12-23",
-      "receiptTo": "2026-12-24",
-      "specialFrom": "2026-12-22",
-      "rank1From": "2026-12-23",
-      "moveInYm": "2029-07",
-      "announceDate": "2027-01-06",
-      "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://hillstate.co.kr/s/gd",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
-      "blocks": 3,
-      "blockNames": [
-        "힐스테이트 고덕엘리스트 A35BL",
-        "힐스테이트 고덕엘리스트 A34BL",
-        "힐스테이트 고덕엘리스트 A31BL"
-      ],
-      "score": 80,
-      "reasons": [
-        "수도권",
-        "2,122가구 대단지",
-        "오늘 마감",
-        "힐스테이트",
-        "3개 블록 합계",
-        "분양가상한제"
       ]
     },
     {
@@ -135,8 +128,34 @@
         "광역시",
         "45가구",
         "무순위",
-        "D-4",
+        "D-3",
         "써밋"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026930054",
+      "name": "동작 보라매역 프리센트",
+      "areaName": "서울",
+      "address": "서울특별시 동작구 신대방동 377-1",
+      "supply": 2,
+      "noticeDate": "2026-12-24",
+      "receiptFrom": "2026-12-29",
+      "receiptTo": "2026-12-30",
+      "specialFrom": "2026-12-29",
+      "rank1From": null,
+      "moveInYm": "2027-01",
+      "announceDate": "2027-01-05",
+      "builder": "대신자산신탁 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://pricent.co.kr/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+      "score": 67,
+      "reasons": [
+        "서울",
+        "무순위",
+        "D-5"
       ]
     },
     {
@@ -162,7 +181,7 @@
       "reasons": [
         "수도권",
         "무순위",
-        "D-4",
+        "D-3",
         "자이"
       ]
     },
@@ -188,7 +207,7 @@
       "score": 60,
       "reasons": [
         "수도권",
-        "D-6",
+        "D-5",
         "자이",
         "분양가상한제"
       ]
@@ -216,7 +235,7 @@
       "reasons": [
         "광역시",
         "무순위",
-        "D-4",
+        "D-3",
         "더샵"
       ]
     },
@@ -242,34 +261,8 @@
       "score": 50,
       "reasons": [
         "수도권",
-        "D-6",
+        "D-5",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910324",
-      "name": "두산위브더제니스 센트럴 사하",
-      "areaName": "부산",
-      "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
-      "supply": 1,
-      "noticeDate": "2026-12-17",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-22",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2027-01",
-      "announceDate": "2026-12-28",
-      "builder": "장림1구역주택재개발정비사업조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": null,
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
-      "score": 49,
-      "reasons": [
-        "광역시",
-        "무순위",
-        "위브"
       ]
     },
     {
@@ -325,32 +318,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000610",
-      "name": "남한산성입구역 한신더휴 아르크엘",
-      "areaName": "경기",
-      "address": "경기도 성남시 중원구 금광동 4071번지 일원",
-      "supply": 140,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-22",
-      "receiptTo": "2026-12-24",
-      "specialFrom": "2026-12-21",
-      "rank1From": "2026-12-22",
-      "moveInYm": "2030-05",
-      "announceDate": "2026-12-31",
-      "builder": "한신공영(주)",
-      "priceCap": false,
-      "speculative": true,
-      "homepage": "https://arc-thehue.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
-      "score": 44,
-      "reasons": [
-        "수도권",
-        "오늘 마감",
-        "투기과열지구"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000616",
       "name": "검단 서해그랑블 라비에",
       "areaName": "인천",
@@ -372,7 +339,7 @@
       "reasons": [
         "수도권",
         "620가구",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -427,6 +394,31 @@
     },
     {
       "kind": "apt",
+      "pblancNo": "2026000652",
+      "name": "서대문포레스트힐 중앙하이츠",
+      "areaName": "서울",
+      "address": "서울특별시 서대문구 홍은동 322-1 일원",
+      "supply": 77,
+      "noticeDate": "2026-12-24",
+      "receiptFrom": "2027-01-05",
+      "receiptTo": "2027-01-07",
+      "specialFrom": "2027-01-04",
+      "rank1From": "2027-01-05",
+      "moveInYm": "2029-05",
+      "announceDate": "2027-01-13",
+      "builder": "씨에이이앤씨 주식회사",
+      "priceCap": false,
+      "speculative": true,
+      "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+      "score": 37,
+      "reasons": [
+        "서울",
+        "투기과열지구"
+      ]
+    },
+    {
+      "kind": "apt",
       "pblancNo": "2026000620",
       "name": "괴정역 푸르지오 더 센트럴",
       "areaName": "부산",
@@ -447,7 +439,7 @@
       "score": 34,
       "reasons": [
         "광역시",
-        "D-6",
+        "D-5",
         "푸르지오"
       ]
     },
@@ -473,7 +465,7 @@
       "score": 32,
       "reasons": [
         "수도권",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -498,6 +490,31 @@
       "score": 30,
       "reasons": [
         "588가구",
+        "D-5"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000569",
+      "name": "에르노 클래식 청주",
+      "areaName": "충북",
+      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+      "supply": 612,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-30",
+      "receiptTo": "2026-12-31",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-30",
+      "moveInYm": "2031-03",
+      "announceDate": "2027-01-08",
+      "builder": "(주)대명건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://에르노클래식청주.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+      "score": 30,
+      "reasons": [
+        "612가구",
         "D-6"
       ]
     },
@@ -523,32 +540,30 @@
       "score": 24,
       "reasons": [
         "광역시",
-        "D-6"
+        "D-5"
       ]
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000569",
-      "name": "에르노 클래식 청주",
-      "areaName": "충북",
-      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-      "supply": 612,
-      "noticeDate": "2026-12-18",
-      "receiptFrom": "2026-12-30",
-      "receiptTo": "2026-12-31",
-      "specialFrom": "2026-12-28",
-      "rank1From": "2026-12-30",
-      "moveInYm": "2031-03",
-      "announceDate": "2027-01-08",
-      "builder": "(주)대명건설",
+      "pblancNo": "2026000534",
+      "name": "천안역 파크드림 리센트",
+      "areaName": "충남",
+      "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+      "supply": 267,
+      "noticeDate": "2026-12-24",
+      "receiptFrom": "2027-01-19",
+      "receiptTo": "2027-01-20",
+      "specialFrom": "2027-01-18",
+      "rank1From": "2027-01-19",
+      "moveInYm": "2028-11",
+      "announceDate": "2027-01-26",
+      "builder": "에이치에스화성(주)",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://에르노클래식청주.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
-      "score": 22,
-      "reasons": [
-        "612가구"
-      ]
+      "homepage": "https://www.licent-parkdream.com/",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+      "score": 10,
+      "reasons": []
     }
   ]
 }
