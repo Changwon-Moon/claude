@@ -44,7 +44,7 @@
 | `sinbundang-loop` | 🟢 1세트 | sinbundang-loop |
 | `singo-record` | 🟢 91세트 | singo-gwangmyeong-hanjin, singo-raemian-crisiel, singo-seocho-foresta2 외 88 |
 | `singoga-map` | 🟢 4세트 | tohuh-rank, tohuh-rent-map, jeonwolse-map 외 1 |
-| `streak-line` | 🟢 35세트 | jeonse-streak, m2-gap, m2-trend 외 32 |
+| `streak-line` | 🟢 36세트 | mae-streak, jeonse-streak, m2-gap 외 33 |
 | `supply-progress` | 🟢 1세트 | supply-progress |
 | `tax-matrix` | 🟢 1세트 | ltv-matrix |
 | `world-capital` | 🟢 1세트 | world-capital |
