@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "gu": "용인시기흥구",
+    "lawdCd": "41463",
+    "dealYmd": "202611",
+    "source": "국토교통부 아파트 전월세 실거래가 (getRTMSDataSvcAptRent)",
+    "sourceUrl": "https://www.data.go.kr",
+    "collectedAt": "2026-12-28",
+    "verified": true,
+    "note": "월세금액 0=전세 / >0=월세. 계약구분(신규/갱신)은 전월세신고제(2021.6~) 이후만 채워짐(typedTotal로 커버리지 확인). 집계만 저장(원거래 미보존). agg.price 는 전세 계약의 금액·면적 집계이며 **전용면적 기준**이다 — 실거래에는 공급면적이 없다(공급 평당가로 읽으면 30%쯤 부풀려진다)."
+  },
+  "agg": {
+    "total": 726,
+    "jeonse": 401,
+    "wolse": 325,
+    "wolseRatio": 44.8,
+    "newTotal": 419,
+    "newJeonse": 214,
+    "newWolse": 205,
+    "newWolseRatio": 48.9,
+    "renewTotal": 297,
+    "renewJeonse": 181,
+    "renewWolse": 116,
+    "typedTotal": 716,
+    "price": {
+      "unit": "만원 · 전용면적(㎡) 기준",
+      "n": 401,
+      "depositSum": 17814980,
+      "areaSum": 35943.55,
+      "avgDeposit": 44426.38,
+      "avgArea": 89.63,
+      "perM2": 495.64,
+      "perPyeong": 1638.47,
+      "perPyeongSimple": 1697.02,
+      "kp84": {
+        "loM2": 82,
+        "hiM2": 86,
+        "n": 187,
+        "avgDeposit": 47026.72,
+        "avgArea": 84.83
+      },
+      "kp59": {
+        "loM2": 57,
+        "hiM2": 61,
+        "n": 62,
+        "avgDeposit": 31623.58,
+        "avgArea": 59.77
+      }
+    }
+  }
+}
