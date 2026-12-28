@@ -48,6 +48,8 @@ async function main() {
 
   let ok = 0, skip = 0, failed = 0, totalTx = 0;
   for (const gu of guList) {
+    /* 한 건도 못 받고 연속 3곳이 실패하면 서비스가 막힌 것이다 — 40곳을 다 두드리면 1시간을 태운다(2026-12-29) */
+    if (ok === 0 && failed >= 3) { console.error(`❌ 첫 ${failed}곳이 모두 실패 — 서비스 장애로 보고 멈춥니다`); break; }
     const code = LAWD[gu];
     if (!code) { console.warn(`⚠️ 알 수 없는 구: ${gu}`); failed++; continue; }
     for (const ym of months) {

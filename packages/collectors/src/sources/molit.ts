@@ -55,12 +55,12 @@ async function getRaw(url: string, timeoutMs = 15000): Promise<{ status: number;
  * 같은 파라미터 꼴(LAWD_CD·DEAL_YMD)을 쓴다. 재시도·백오프·인증오류 판단을 복사하면
  * 위의 08-26 교훈이 한쪽에만 남는다 — 실제로 곡선 수집기가 그렇게 갈라져 60분을 태웠다.
  */
-export async function fetchPage(endpoint: string, key: string, lawdCd: string, dealYmd: string, page: number, rows: number): Promise<string> {
+export async function fetchPage(endpoint: string, key: string, lawdCd: string, dealYmd: string, page: number, rows: number, timeoutMs = 15000): Promise<string> {
   const url = `${endpoint}?serviceKey=${encKey(key)}&LAWD_CD=${lawdCd}&DEAL_YMD=${dealYmd}&pageNo=${page}&numOfRows=${rows}`;
   let last = "";
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const { status, body } = await getRaw(url);
+      const { status, body } = await getRaw(url, timeoutMs);
       if (status === 200) {
         const err = apiError(body);
         if (err) throw new Error(`API본문오류: ${err}`);
@@ -137,15 +137,23 @@ export async function fetchAptRentsMonth(
   opts: { rows?: number; maxPages?: number } = {},
 ): Promise<import("../parse/molit.js").AptRent[]> {
   const { parseAptRents } = await import("../parse/molit.js");
-  const rows = opts.rows ?? 1000;
   const maxPages = opts.maxPages ?? 40;
+  /* 2026-12-29: 전월세 서비스가 **1건 조회(문 두드림)는 되는데 1000건 조회는 40곳 전부 실패**했다.
+   * 큰 응답을 제때 못 만드는 날이 있다 → 기다림을 30초로 늘리고, 그래도 안 되면 300건씩 나눠 받는다.
+   * 페이지를 끝까지 넘기므로 받는 건수는 같다. */
+  const RENT_TIMEOUT = 30000;
+  const rowPlan = opts.rows ? [opts.rows] : [1000, 300];
+  let rows = rowPlan[0];
 
   let endpoint = "";
   let firstXml = "";
   const errs: string[] = [];
-  for (const ep of RENT_ENDPOINTS) {
-    try { firstXml = await fetchPage(ep, key, lawdCd, dealYmd, 1, rows); endpoint = ep; break; }
-    catch (e) { errs.push(`${ep.split("/").pop()}: ${e instanceof Error ? e.message : e}`); }
+  for (const n of rowPlan) {
+    for (const ep of RENT_ENDPOINTS) {
+      try { firstXml = await fetchPage(ep, key, lawdCd, dealYmd, 1, n, RENT_TIMEOUT); endpoint = ep; rows = n; break; }
+      catch (e) { errs.push(`${ep.split("/").pop()}(${n}건): ${e instanceof Error ? e.message : e}`); }
+    }
+    if (endpoint) break;
   }
   if (!endpoint) {
     throw new Error(
@@ -159,7 +167,7 @@ export async function fetchAptRentsMonth(
   const total = parseTotalCount(firstXml);
   for (let page = 2; page <= maxPages; page++) {
     if (all.length >= total) break;
-    const xml = await fetchPage(endpoint, key, lawdCd, dealYmd, page, rows);
+    const xml = await fetchPage(endpoint, key, lawdCd, dealYmd, page, rows, RENT_TIMEOUT);
     const batch = parseAptRents(xml);
     all.push(...batch);
     if (batch.length < rows) break;

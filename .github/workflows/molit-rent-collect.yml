@@ -115,7 +115,8 @@ jobs:
           echo "REGION=$REGION" >> "$GITHUB_ENV"; echo "GU=$GU" >> "$GITHUB_ENV"; echo "MONTHS=$MONTHS" >> "$GITHUB_ENV"
           pnpm --filter @wirit/collectors exec tsx src/molitRentCli.ts \
             --region "$REGION" --gu "$GU" --months "$MONTHS" \
-            --out "$GITHUB_WORKSPACE/data/datasets/molit-rent" $FORCE
+            --out "$GITHUB_WORKSPACE/data/datasets/molit-rent" $FORCE 2>&1 | tee /tmp/rent.log
+          exit "${PIPESTATUS[0]}"
 
       - name: 집계 커밋
         run: |
@@ -148,6 +149,8 @@ jobs:
             echo "- 기준: $REGION / $GU · 월 $MONTHS"
             echo "- 결과: **${{ job.status == 'success' && '성공' || '실패' }}**"
             echo "- 커밋: \`${{ github.sha }}\`"
+            # 실패 사유를 기록에 남긴다(2026-12-29) — 로그는 세션에서 못 연다. 키 모양(긴 영숫자)은 가린다.
+            grep -E '^(❌|요약)' /tmp/rent.log 2>/dev/null | sed -E 's/[A-Za-z0-9%+\/=]{40,}/***/g' | cut -c1-300 | sed 's/^/- /' | tail -6 || true
             echo
             echo "> 예약 런은 대기열(data/molit-rent-queue.txt)을 읽지 않습니다 — 기본 기준으로만 돕니다(2026-08-27)."
           } > data/molit-rent-last.md
