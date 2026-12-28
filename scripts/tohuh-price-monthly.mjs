@@ -3,6 +3,7 @@
  *
  *   node scripts/tohuh-price-monthly.mjs                 ← 자료가 있는 최신 두 달로
  *   node scripts/tohuh-price-monthly.mjs --month 2026-08 ← 그 달을 끝으로 두 달
+ *   node scripts/tohuh-price-monthly.mjs --span 3        ← 두 달로 표본이 모자랄 때 세 달
  *   node scripts/tohuh-price-monthly.mjs --queue         ← 자료가 없을 때 수집만 걸고 끝
  *   node scripts/tohuh-price-monthly.mjs --dry           ← 무엇을 할지만 보고 안 만든다
  *
@@ -85,8 +86,14 @@ const prevOf = (ym) => {
   const y = Number(ym.slice(0, 4)), m = Number(ym.slice(4, 6));
   return m === 1 ? `${y - 1}12` : `${y}${String(m - 1).padStart(2, "0")}`;
 };
-const MONTHS = [prevOf(END), END];
-console.log(`🗓 집계할 두 달: ${MONTHS.join(", ")}${endArg ? " (--month 지정)" : " (자료가 있는 최신)"}`);
+/** 합치는 달 수. 기본 2(기준 ③). 거래가 마르면 두 달로도 표본 10건을 못 채우는 구가 나온다 —
+ * 2026.10~11 종로 전용59 매매가 8건뿐이라 빌더가 멈췄다(2026-12-29). 그때 `--span 3`. 네 장은 늘 같은 기간이다. */
+const SPAN = Number(arg("span") ?? 2);
+if (![2, 3].includes(SPAN)) { console.error(`⛔ --span 은 2 또는 3 입니다`); process.exit(1); }
+const SPAN_KO = SPAN === 3 ? "세 달" : "두 달";
+const MONTHS = [END];
+while (MONTHS.length < SPAN) MONTHS.unshift(prevOf(MONTHS[0]));
+console.log(`🗓 집계할 ${SPAN_KO}: ${MONTHS.join(", ")}${endArg ? " (--month 지정)" : " (자료가 있는 최신)"}`);
 
 /* ══ ② 허가구역 지정이 아직 살아 있나 ═══════════════════════════════
  * 이 카드의 전제는 「토허제 40곳」이다. 지정이 만료되면 카드가 없는 제도를 말하게 된다.
@@ -200,7 +207,7 @@ const scopeAck = {
 
 const setEntry = {
   label: SET_LABEL,
-  title: `🗺 토허제 40곳 가격 지도 — 매매·전세 × 34평·25평 (${MONTHS[0].slice(0, 4)}.${MONTHS[0].slice(4)}~${MONTHS[1].slice(4)})`,
+  title: `🗺 토허제 40곳 가격 지도 — 매매·전세 × 34평·25평 (${MONTHS[0].slice(0, 4)}.${MONTHS[0].slice(4)}~${MONTHS.at(-1).slice(4)})`,
   cards: slugs,
   caption: SET_LABEL,
   state: "검수 대기",
@@ -209,7 +216,7 @@ const setEntry = {
     `자료 점검·대기열·빌더 인자·검수·묶음까지 그 스크립트가 한다. 사람용 정본은 ` +
     `docs/guides/토허제-가격지도-기준.md.\n` +
     `집계 ${MONTHS.join(",")} · 국토부 아파트 매매/전월세 실거래 · 전용 82~86㎡(34평) · 57~61㎡(25평).\n` +
-    `**두 달을 합친다** — 한 달이면 표본이 얇은 구가 흔들린다(종로 전용59: 06월 9건 7.41억 / 07월 11건 5.63억).\n` +
+    `**${SPAN_KO}을 합친다** — 한 달이면 표본이 얇은 구가 흔들린다(종로 전용59: 06월 9건 7.41억 / 07월 11건 5.63억).\n` +
     `**매매는 직거래·해제거래를 뺀다** — 신고가 카드와 같은 모집단이어야 두 카드가 같은 세계를 말한다.\n` +
     `색은 **매매 빨강 · 전세 파랑**(오너 2026-09-02) — 표 값과 지도 램프가 한 축이고 제목만 예외다(평형 파랑·금액 빨강).\n` +
     `캐러셀 순서는 34평 매매 → 34평 전세 → 25평 매매 → 25평 전세 — 첫 장이 표지라 큰 숫자가 앞에 서고, ` +
@@ -283,9 +290,9 @@ const maeGap = eokIn(rankLines[0]) / eokIn(rankLines[39]);
 
 const yy = MONTHS[0].slice(0, 4);
 const mmA = Number(MONTHS[0].slice(4, 6));
-const mmB = Number(MONTHS[1].slice(4, 6));
+const mmB = Number(MONTHS.at(-1).slice(4, 6));
 const periodKo = `${yy}년 ${mmA}~${mmB}월`;
-const periodDot = `${yy}.${MONTHS[0].slice(4, 6)}~${MONTHS[1].slice(4, 6)}월`;
+const periodDot = `${yy}.${MONTHS[0].slice(4, 6)}~${MONTHS.at(-1).slice(4, 6)}월`;
 /** 전세가율 — 억 값이 아니라 % 라 caption-number 게이트에 안 걸린다 */
 const ratio = (a, b) => Math.round((V[a] / V[b]) * 100);
 
@@ -316,8 +323,8 @@ const cap = [
   ``,
   `※ 면적은 전부 전용면적입니다. 실거래 신고에는 공급면적이 없습니다`,
   `   — '34평'·'25평'으로 부르는 그 평형이지만, 평(공급) 기준으로 곱한 값이 아닙니다`,
-  `※ 두 달을 합쳤습니다 — 실거래 신고기한이 30일이라 한 달만 보면 거래가 적은 곳이 크게 흔들립니다`,
-  `※ 평균은 그 두 달에 계약된 단지 구성에 흔들립니다`,
+  `※ ${SPAN_KO}을 합쳤습니다 — 실거래 신고기한이 30일이라 한 달만 보면 거래가 적은 곳이 크게 흔들립니다`,
+  `※ 평균은 그 ${SPAN_KO}에 계약된 단지 구성에 흔들립니다`,
   `※ 전세는 신규·갱신이 섞여 있습니다 (갱신은 5% 상한이 걸린 건이 있습니다)`,
   `※ 시·군·구 경계 기준이며, 실제 허가구역이 일부인 곳이 있습니다`,
   ``,

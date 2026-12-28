@@ -65,8 +65,19 @@ for (let i = 1; i < ks.length; ) {
   } else i++;
 }
 const last = ks.length - 1;
-const current = runs.find((r) => r.end === last);
-if (!current) throw new Error("마지막 주까지 이어진 상승 구간이 없다 — 현재는 상승 국면이 아니다");
+/* ── 마감 국면(ENDED) — 2026-12-29 ──
+ * 202649(12월 첫째주)에 −0.01% 로 연속 상승이 94주에서 끊겼다. 그 뒤로 이 카드는 '진행 중'을 말할 수 없다.
+ * 끊긴 뒤에는 **마지막으로 끝난 상승 구간**을 '이번 상승기'로 그리고, 끊긴 뒤 주(TAIL)를 이어 그려 꺾인 자리를 보인다.
+ * 상승이 이어지는 동안의 그림은 예전 그대로다(ENDED=false 경로 불변). */
+const live = runs.find((r) => r.end === last);
+const ENDED = !live;
+const current = live || runs.at(-1);
+if (!current) throw new Error("상승 구간이 없다");
+const TAIL = ENDED ? last - current.end : 0;
+/** 지금 몇 주째 연속 하락인가(발표 변동률 < 0) — 보합(0.00%)이 끼면 '연속 하락'이라 쓰지 않는다 */
+let DOWN = 0;
+while (ENDED && last - DOWN > current.end && pubRate(last - DOWN) < 0) DOWN++;
+if (ENDED && DOWN !== TAIL) throw new Error(`상승이 끊긴 뒤 ${TAIL}주 중 연속 하락은 ${DOWN}주뿐이다 — 'N주째 하락' 제목을 쓸 수 없다. 문구를 새로 정하라`);
 const record = runs.filter((r) => r !== current).sort((a, b) => b.weeks - a.weeks)[0];
 if (!record) throw new Error("역대 최장 구간을 못 찾았다");
 
@@ -79,13 +90,15 @@ const curWeeks = current.weeks, recWeeks = record.weeks;
 const curCum = r2(cumAt(current, current.weeks));
 const recCum = r2(cumAt(record, record.weeks));
 const gap = recWeeks - curWeeks;          // >0 남음 · 0 타이 · <0 신기록
+if (ENDED && gap >= 0) throw new Error(`끝난 상승기(${curWeeks}주)가 종전 최장(${recWeeks}주)을 못 넘었다 — '역대 최장' 마감 프레임이 안 맞는다`);
+const lastCum = r2(cumAt(current, current.weeks + TAIL));   // 끊긴 뒤 최신 주까지 누적
 const ratio = r1(curCum / recCum);
 if (ratio < 1.9) throw new Error(`누적 배수 ${ratio} 가 2배 미만 — 제목을 고친다`);
 
 /* ── 좌표 (뷰박스 1000×715 — 그래프 높이 살짝 축소) ── */
 const RED = "#e5484d", SLATE = "#5b6b7f", INK = "#141821", MUTE = "#9aa3af";
 const AXIS_X = 95, RIGHT = 915, TOP = 70, BASE = 650, VB_H = 715;
-const WMAX = Math.max(curWeeks, recWeeks);
+const WMAX = Math.max(curWeeks + TAIL, recWeeks);
 /* y축 상한은 데이터에 맞춰 여유를 둔다 — 끝점 값 라벨이 차트 위로 잘리지 않게(2026-09-07).
    16.94% 가 상한 17 에 닿아 '+16.94%' 윗변이 뷰박스 밖(-4px)으로 나갔다. 최소 1.5%p 헤드룸. */
 const YMAX = Math.max(17, Math.ceil(Math.max(curCum, recCum) + 1.5));
@@ -114,9 +127,15 @@ const polylines = [
   { points: curCurve.join(" "), color: RED, width: 8 },
 ];
 const cx = xw(curWeeks), cy = yp(curCum), rx = xw(recWeeks), ry = yp(recCum);
+/* 꺾인 뒤 꼬리 — 하락은 계정 규칙대로 코발트. 빨강 곡선이 끝난 점에서 이어 그린다 */
+const COBALT = "#2e6bff";
+const tailPts = [];
+for (let k = current.weeks; k <= current.weeks + TAIL; k++) tailPts.push(`${xw(k)},${yp(cumAt(current, k))}`);
+if (ENDED) polylines.push({ points: tailPts.join(" "), color: COBALT, width: 8 });
 const dots = [
   { x: rx, y: ry, color: SLATE, r: 15 },
   { x: cx, y: cy, color: RED, r: 16 },
+  ...(ENDED ? [{ x: xw(curWeeks + TAIL), y: yp(lastCum), color: COBALT, r: 11 }] : []),
 ];
 const vmarks = [
   { x: rx, y1: ry, y2: y0, color: SLATE },
@@ -124,7 +143,7 @@ const vmarks = [
 ];
 /* 현재 끝점이 오른쪽 축 끝(타이·신기록)에 붙으면 가운데정렬 라벨이 카드 밖으로 잘린다.
    끝단이면 오른쪽 정렬로 눕힌다(2026-09-07 타이 국면에서 실제로 잘려 잡음). */
-const curAtEdge = curWeeks >= WMAX;
+const curAtEdge = ENDED || curWeeks >= WMAX;
 const vlabels = [
   { x: curAtEdge ? cx - 10 : cx, y: cy - 36, text: `+${curCum.toFixed(2)}%`, fill: RED, anchor: curAtEdge ? "end" : "middle" },
   { x: rx - 16, y: ry - 26, text: `+${recCum.toFixed(2)}%`, fill: SLATE, anchor: "end" },
@@ -162,7 +181,8 @@ const recEnd = weekLabel(ks[record.end]);
 const BROKE = curWeeks > recWeeks;
 const ym = (lbl) => String(lbl).replace(/\s*\S+째주$/, "");
 const legend = [
-  { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: BROKE ? `현재 역대 최장 ${curWeeks}주` : "현재 상승기", fill: INK, sub: `${curStart} ~ 진행 중`, sty: 156 },
+  { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: ENDED ? `역대 최장 ${curWeeks}주` : BROKE ? `현재 역대 최장 ${curWeeks}주` : "현재 상승기", fill: INK,
+    sub: ENDED ? `${ym(curStart)} ~ ${ym(weekLabel(ks[current.end]))}` : `${curStart} ~ 진행 중`, sty: 156 },
   { sx1: 118, sx2: 196, sy: 210, color: SLATE, tx: 214, ty: 200, text: `${BROKE ? "기존" : "역대"} 최장 ${recWeeks}주 (文정부)`, fill: INK,
     sub: BROKE ? `${ym(recStart)} ~ ${ym(recEnd)}` : `${recStart} ~ ${recEnd}`, sty: 246 },
 ];
@@ -204,7 +224,7 @@ const boxOfVL = (v) => {
 };
 const OBST = [
   ...vlabels.map(boxOfVL),
-  { x0: 100, x1: 760, y0: 70, y1: 268 },                                                      // 범례 두 줄
+  { x0: 100, x1: ENDED ? 640 : 760, y0: 70, y1: 268 },                                                      // 범례 두 줄
   { x0: bgImage.x, x1: bgImage.x + bgImage.w, y0: bgImage.y, y1: bgImage.y + bgImage.h },     // 서울 로고
   { x0: wm.x - 6, x1: wm.x + 330, y0: wm.y - 40, y1: wm.y + 8 },                               // @wirit_note
 ];
@@ -276,7 +296,10 @@ const card = {
   template: "streak-line@1",
   date,
   badge: `오늘의 주요 부동산 이슈 (${date.replace(/-/g, ".")})`,
-  title: `<span class="tl"><img class="tlogo" src="${seoulHref}" alt="" />서울 아파트 <span class="hi">${curWeeks}주 연속</span> 상승</span>` +
+  title: ENDED
+    ? `<span class="tl"><img class="tlogo" src="${seoulHref}" alt="" />서울 아파트 <span class="hi">${curWeeks}주 상승</span> 끝</span>` +
+      `<span class="tl">이제 <span class="hb">${DOWN}주 연속 하락</span> 중</span>`
+    : `<span class="tl"><img class="tlogo" src="${seoulHref}" alt="" />서울 아파트 <span class="hi">${curWeeks}주 연속</span> 상승</span>` +
          `<span class="tl">이미 文정부의 <span class="hi">${ratio.toFixed(1)}배</span> 상승</span>`,
   chart: { vb: `0 0 1000 ${VB_H}`, bgImage, wm, base: { y: y0, x1: AXIS_X, x2: RIGHT }, grid, areas, faces, ylabels, yunit, vmarks, polylines, dots, vlabels, xlabels, arrow, legend },
   /* 마무리 문구는 국면에 맞춘다(오보 0) — 남음 / 타이 / 신기록 */
@@ -295,4 +318,5 @@ writeFileSync(join(outDir, "mae-streak.json"), JSON.stringify(card, null, 2) + "
 console.log(`mae-streak (streak-line, 실곡선) — 원자료 계산 · 기준일 ${date}(최신 주 ${latestKey})`);
 console.log(`   현재 ${curWeeks}주(발표 기준) · 관측 ${current.weeks}건(${ks[current.base]}~${ks[current.end]}) 누적 +${curCum}% · 시작 ${curStart}`);
 console.log(`   역대 최장 ${recWeeks}주(발표 기준) · 관측 ${record.weeks}건(${ks[record.base]}~${ks[record.end]}) 누적 +${recCum}%`);
+if (ENDED) console.log(`   ⚡ 마감 국면 — ${curWeeks}주로 끝(${weekLabel(ks[current.end])}) · ${DOWN}주째 하락 · 최신 누적 +${lastCum}% (${weekLabel(ks[last])})`);
 console.log(`   gap ${gap}주 · 배수 ${ratio}배 · 곡선점 현재 ${curCurve.length}·역대 ${recCurve.length}`);

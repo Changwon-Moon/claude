@@ -5067,9 +5067,9 @@
       "cmd": "scripts/build-tohuh-rise-story.mjs",
       "args": [
         "--end",
-        "202645",
+        "202652",
         "--date",
-        "2026-11-08"
+        "2026-12-29"
       ],
       "produces": [
         "tohuh-rise-cover",

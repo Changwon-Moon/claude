@@ -54,6 +54,14 @@ const jeon = currentRun(d.jeonse[SEOUL]);
  * x축은 전세 주수(N), 매매 곡선은 끊긴 뒤의 주까지 그려 '멈춘 자리'를 보여 준다. */
 const ENDED = mae.ended;
 if (ENDED && mae.ks[mae.run.base] !== jeon.ks[jeon.run.base]) throw new Error("매매가 멈췄는데 두 계열 바닥 주가 달라 갈림 프레임이 안 맞는다");
+/** 끊긴 뒤 연속 하락 주수(발표 변동률 < 0). 보합이 끼면 0 — 그때는 '멈췄다'로 쓴다(2026-12-29) */
+const MAE_DOWN = (() => {
+  if (!ENDED) return 0;
+  const { v, run } = mae, last = v.length - 1;
+  let n = 0;
+  while (last - n > run.end && Math.round(((v[last - n] / v[last - n - 1] - 1) * 100) * 100) / 100 < 0) n++;
+  return n === last - run.end ? n : 0;
+})();
 const MAE_N = mae.run.weeks;                 // 매매 연속 상승 주수(끝난 기록)
 /* 연속 '주수' = **발표 건수(관측 개수)** — 달력 주수로 세던 2026-09-07 방식은 오판(보도값 초과). */
 const N = ENDED ? jeon.run.weeks : mae.run.weeks;
@@ -117,7 +125,7 @@ const xlabels = [
 const maeEndLabel = weekLabel(mae.ks[mae.run.end]);
 const legend = [
   ENDED
-    ? { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 ${MAE_N}주 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ ${maeEndLabel} (멈춤)`, sty: 156 }
+    ? { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 ${MAE_N}주 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ ${maeEndLabel}${MAE_DOWN >= 2 ? "" : " (멈춤)"}`, sty: 156 }
     : { sx1: 118, sx2: 196, sy: 120, color: RED, tx: 214, ty: 110, text: `매매 +${mae.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 156 },
   { sx1: 118, sx2: 196, sy: 210, color: COBALT, tx: 214, ty: 200, text: ENDED ? `전세 ${N}주 +${jeon.cum.toFixed(2)}%` : `전세 +${jeon.cum.toFixed(2)}%`, fill: INK, sub: `${startLabel} ~ 진행 중`, sty: 246 },
 ];
@@ -135,12 +143,12 @@ const card = {
   badge: `오늘의 주요 부동산 이슈 (${date.replace(/-/g, ".")})`,
   // 1째줄 = 리드(본줄의 절반·진회색·가운데, 서울 로고 얹음), 2째줄 = 본 제목(크게).
   ...(ENDED
-    ? { titleLead: { text: `서울 아파트 매매는 ${MAE_N}주에서 멈췄다`, logo: { href: seoulHref } },
+    ? { titleLead: { text: MAE_DOWN >= 2 ? `서울 아파트 매매는 ${MAE_DOWN}주째 하락` : `서울 아파트 매매는 ${MAE_N}주에서 멈췄다`, logo: { href: seoulHref } },
         title: `<span class="tl">전세는 <span class="hi">${N}주 연속</span> 상승</span>` }
     : { titleLead: { text: "서울 아파트 매매도 전세도", logo: { href: seoulHref } },
         title: `<span class="tl">나란히 <span class="hi">${N}주 연속</span> 상승</span>` }),
   chart: { vb: `0 0 1000 ${VB_H}`, bgImage, wm, base: { y: y0, x1: AXIS_X, x2: RIGHT }, grid, areas, ylabels, yunit, vmarks, polylines, dots, vlabels, xlabels, legend },
-  note: ENDED ? `매매는 숨 고르기, 전세는 <b>여전히</b> 오릅니다` : `브레이크 없는 상승세, <b>언제까지</b> 지속될까요?`,
+  note: ENDED ? (MAE_DOWN >= 2 ? `매매는 내려도, 전세는 <b>여전히</b> 오릅니다` : `매매는 숨 고르기, 전세는 <b>여전히</b> 오릅니다`) : `브레이크 없는 상승세, <b>언제까지</b> 지속될까요?`,
   source: { name: "한국부동산원 주간 아파트가격동향" },
 };
 
