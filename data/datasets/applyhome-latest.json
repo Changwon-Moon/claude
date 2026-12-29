@@ -10,72 +10,17 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-28",
+    "collectedFor": "2026-12-29",
     "withinDays": 7,
     "totals": {
-      "APT 분양정보": 2996,
-      "APT 무순위/잔여세대": 1791
+      "APT 분양정보": 2997,
+      "APT 무순위/잔여세대": 1793
     },
     "unit": {
       "supply": "가구"
     }
   },
   "notices": [
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910327",
-      "name": "해링턴 플레이스 문래",
-      "areaName": "서울",
-      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-      "supply": 128,
-      "noticeDate": "2026-12-23",
-      "receiptFrom": "2026-12-28",
-      "receiptTo": "2026-12-28",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2030-03",
-      "announceDate": "2027-01-04",
-      "builder": "우리자산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.해링턴플레이스문래.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
-      "score": 90,
-      "reasons": [
-        "서울",
-        "128가구",
-        "무순위",
-        "오늘 마감"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910326",
-      "name": "아르뮤제자이",
-      "areaName": "경기",
-      "address": "경기도 안산시 상록구 성포동 586번지 일원",
-      "supply": 156,
-      "noticeDate": "2026-12-21",
-      "receiptFrom": "2026-12-28",
-      "receiptTo": "2026-12-28",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2031-03",
-      "announceDate": "2027-01-04",
-      "builder": "우리자산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://xi.co.kr/armusee",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
-      "score": 88,
-      "reasons": [
-        "수도권",
-        "156가구",
-        "무순위",
-        "오늘 마감",
-        "자이"
-      ]
-    },
     {
       "kind": "apt",
       "pblancNo": "2026000608",
@@ -106,30 +51,28 @@
     },
     {
       "kind": "remndr",
-      "pblancNo": "2026910330",
-      "name": "호반써밋 초량",
-      "areaName": "부산",
-      "address": "부산광역시 동구 초량3동 659번지 일원",
-      "supply": 45,
-      "noticeDate": "2026-12-21",
+      "pblancNo": "2026910327",
+      "name": "해링턴 플레이스 문래",
+      "areaName": "서울",
+      "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "supply": 128,
+      "noticeDate": "2026-12-23",
       "receiptFrom": "2026-12-28",
       "receiptTo": "2026-12-28",
       "specialFrom": null,
       "rank1From": null,
-      "moveInYm": "2029-08",
-      "announceDate": "2026-12-31",
-      "builder": "초량3구역주택재개발정비사업조합",
+      "moveInYm": "2030-03",
+      "announceDate": "2027-01-04",
+      "builder": "우리자산신탁 주식회사",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://hobansummit-choryang.co.kr/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330",
-      "score": 74,
+      "homepage": "https://www.해링턴플레이스문래.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+      "score": 75,
       "reasons": [
-        "광역시",
-        "45가구",
-        "무순위",
-        "오늘 마감",
-        "써밋"
+        "서울",
+        "128가구",
+        "무순위"
       ]
     },
     {
@@ -155,34 +98,7 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-2"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026930052",
-      "name": "평택지제역자이",
-      "areaName": "경기",
-      "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
-      "supply": 1,
-      "noticeDate": "2026-12-23",
-      "receiptFrom": "2026-12-28",
-      "receiptTo": "2026-12-28",
-      "specialFrom": "2026-12-28",
-      "rank1From": null,
-      "moveInYm": "2027-03",
-      "announceDate": "2027-01-04",
-      "builder": "교보자산신탁(주)",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": null,
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
-      "score": 72,
-      "reasons": [
-        "수도권",
-        "무순위",
-        "오늘 마감",
-        "자이"
+        "D-1"
       ]
     },
     {
@@ -207,36 +123,60 @@
       "score": 67,
       "reasons": [
         "수도권",
-        "D-2",
+        "D-1",
         "자이",
         "분양가상한제"
       ]
     },
     {
       "kind": "remndr",
-      "pblancNo": "2026910325",
-      "name": "더샵 트리센트(조합원 자격상실 세대분)",
-      "areaName": "부산",
-      "address": "부산광역시 남구 문현동 334번지 일원",
-      "supply": 2,
-      "noticeDate": "2026-12-22",
-      "receiptFrom": "2026-12-28",
-      "receiptTo": "2026-12-28",
+      "pblancNo": "2026910322",
+      "name": "청계 노르웨이숲(15차)",
+      "areaName": "서울",
+      "address": "서울특별시 중구 황학동 1756번지 일원",
+      "supply": 10,
+      "noticeDate": "2026-12-28",
+      "receiptFrom": "2027-01-04",
+      "receiptTo": "2027-01-05",
       "specialFrom": null,
       "rank1From": null,
-      "moveInYm": "2029-12",
-      "announceDate": "2026-12-31",
-      "builder": "문현마루지역주택조합",
+      "moveInYm": "2028-07",
+      "announceDate": "2027-01-08",
+      "builder": "황학동청계지역주택조합",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://www.더샵트리센트.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
-      "score": 64,
+      "homepage": "https://청계노르웨이숲.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+      "score": 63,
       "reasons": [
-        "광역시",
+        "서울",
+        "무순위"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026930052",
+      "name": "평택지제역자이",
+      "areaName": "경기",
+      "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+      "supply": 1,
+      "noticeDate": "2026-12-23",
+      "receiptFrom": "2026-12-28",
+      "receiptTo": "2026-12-28",
+      "specialFrom": "2026-12-28",
+      "rank1From": null,
+      "moveInYm": "2027-03",
+      "announceDate": "2027-01-04",
+      "builder": "교보자산신탁(주)",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": null,
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+      "score": 57,
+      "reasons": [
+        "수도권",
         "무순위",
-        "오늘 마감",
-        "더샵"
+        "자이"
       ]
     },
     {
@@ -261,8 +201,34 @@
       "score": 57,
       "reasons": [
         "수도권",
-        "D-2",
+        "D-1",
         "분양가상한제"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910329",
+      "name": "구미 파크원 데시앙",
+      "areaName": "경북",
+      "address": "경상북도 구미시 도량동 산40-4번지 일원",
+      "supply": 217,
+      "noticeDate": "2026-12-28",
+      "receiptFrom": "2027-01-04",
+      "receiptTo": "2027-01-04",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2030-02",
+      "announceDate": "2027-01-07",
+      "builder": "지엠파크 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://구미파크원데시앙.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+      "score": 57,
+      "reasons": [
+        "217가구",
+        "무순위",
+        "D-6"
       ]
     },
     {
@@ -288,7 +254,33 @@
       "reasons": [
         "수도권",
         "620가구",
-        "D-2"
+        "D-1"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910325",
+      "name": "더샵 트리센트(조합원 자격상실 세대분)",
+      "areaName": "부산",
+      "address": "부산광역시 남구 문현동 334번지 일원",
+      "supply": 2,
+      "noticeDate": "2026-12-22",
+      "receiptFrom": "2026-12-28",
+      "receiptTo": "2026-12-28",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2029-12",
+      "announceDate": "2026-12-31",
+      "builder": "문현마루지역주택조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.더샵트리센트.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
+      "score": 49,
+      "reasons": [
+        "광역시",
+        "무순위",
+        "더샵"
       ]
     },
     {
@@ -364,7 +356,7 @@
       "score": 41,
       "reasons": [
         "광역시",
-        "D-2",
+        "D-1",
         "푸르지오"
       ]
     },
@@ -390,7 +382,7 @@
       "score": 39,
       "reasons": [
         "수도권",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -415,6 +407,31 @@
       "score": 37,
       "reasons": [
         "588가구",
+        "D-1"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000569",
+      "name": "에르노 클래식 청주",
+      "areaName": "충북",
+      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+      "supply": 612,
+      "noticeDate": "2026-12-18",
+      "receiptFrom": "2026-12-30",
+      "receiptTo": "2026-12-31",
+      "specialFrom": "2026-12-28",
+      "rank1From": "2026-12-30",
+      "moveInYm": "2031-03",
+      "announceDate": "2027-01-08",
+      "builder": "(주)대명건설",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://에르노클래식청주.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+      "score": 37,
+      "reasons": [
+        "612가구",
         "D-2"
       ]
     },
@@ -490,32 +507,31 @@
       "score": 31,
       "reasons": [
         "광역시",
-        "D-2"
+        "D-1"
       ]
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000569",
-      "name": "에르노 클래식 청주",
-      "areaName": "충북",
-      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-      "supply": 612,
-      "noticeDate": "2026-12-18",
-      "receiptFrom": "2026-12-30",
-      "receiptTo": "2026-12-31",
-      "specialFrom": "2026-12-28",
-      "rank1From": "2026-12-30",
-      "moveInYm": "2031-03",
-      "announceDate": "2027-01-08",
-      "builder": "(주)대명건설",
+      "pblancNo": "2026000636",
+      "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+      "areaName": "경기",
+      "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+      "supply": 52,
+      "noticeDate": "2026-12-28",
+      "receiptFrom": "2027-01-08",
+      "receiptTo": "2027-01-11",
+      "specialFrom": "2027-01-07",
+      "rank1From": "2027-01-08",
+      "moveInYm": "2027-02",
+      "announceDate": "2027-01-18",
+      "builder": "(주)서희건설",
       "priceCap": false,
       "speculative": false,
-      "homepage": "https://에르노클래식청주.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
-      "score": 30,
+      "homepage": "https://starhills-jinwi.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+      "score": 20,
       "reasons": [
-        "612가구",
-        "D-3"
+        "수도권"
       ]
     },
     {
