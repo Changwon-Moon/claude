@@ -8,10 +8,10 @@
     "to": "202612",
     "monthsTried": 84,
     "monthsFailed": 0,
-    "monthsTraded": 44,
+    "monthsTraded": 45,
     "peak": {
-      "manwon": 96900,
-      "date": "2026-11-28",
+      "manwon": 97200,
+      "date": "2026-12-03",
       "area": 59.4,
       "floor": 14
     },
@@ -768,11 +768,11 @@
     },
     {
       "ym": "202612",
-      "maxManwon": null,
-      "count": 0,
-      "area": null,
-      "floor": null,
-      "date": null,
+      "maxManwon": 97200,
+      "count": 1,
+      "area": 59.4,
+      "floor": 14,
+      "date": "2026-12-03",
       "ok": true
     }
   ]
