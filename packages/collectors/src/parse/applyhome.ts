@@ -60,6 +60,8 @@ export type Notice = {
   /** 블록별로 쪼개진 공고를 합쳤을 때 몇 건을 합쳤나(합치지 않았으면 없음) */
   blocks?: number;
   blockNames?: string[];
+  /** 합친 공고들의 번호 전부 — 재료를 받을 때 블록마다 공고문이 따로다 */
+  blockNos?: string[];
 };
 
 /* ── 필드 별칭 ──
@@ -332,6 +334,7 @@ export function mergeBlocks(list: Notice[]): Notice[] {
       supply: supplies.length ? supplies.reduce((a, b) => a + b, 0) : null,
       blocks: g.length,
       blockNames: g.map((x) => x.name),
+      blockNos: g.map((x) => x.pblancNo),
     });
   }
   return out;
