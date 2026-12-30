@@ -89,7 +89,7 @@
 # ⚡ 2026-12-29 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-30 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
 # ⚡ 2026-12-31 singo-daily-build 가 채운 줄 — 오늘 카드에 필요한 줄이라 맨 위에 둔다
-lawd=41117 umd=망포동 type=84 apt="영통아이파크캐슬1단지" force=1
+lawd=41117 umd=망포동 type=84 apt="영통아이파크캐슬1단지"
 lawd=11290 umd=돈암동 type=59 apt="돈암동삼성" force=1
 lawd=41597 umd=석우동 type=76 apt="우미린제일풍경채"
 lawd=41610 umd=고산동 type=84 apt="더샵오포센트럴포레" force=1
