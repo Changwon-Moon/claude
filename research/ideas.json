@@ -2188,6 +2188,20 @@
       "at": "2026-12-29"
     },
     {
+      "id": "ah-apt-2026000644",
+      "cat": "todo",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[신규분양] 시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "why": "경기 · 301세대 · 접수 ~2027-01-05(D-6) · 50점(수도권·D-6·분양가상한제)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2027-01-05",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+      "at": "2026-12-30"
+    },
+    {
       "id": "ah-remndr-2026910327",
       "cat": "hot",
       "topic": "부동산",
@@ -2213,20 +2227,6 @@
       "status": "",
       "deadline": "2026-12-28",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
-      "at": "2026-12-30"
-    },
-    {
-      "id": "ah-apt-2026000644",
-      "cat": "todo",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[신규분양] 시흥거모지구 A-10블록 공공분양주택(본청약)",
-      "why": "경기 · 301세대 · 접수 ~2027-01-05(D-6) · 50점(수도권·D-6·분양가상한제)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2027-01-05",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
       "at": "2026-12-30"
     }
   ]
