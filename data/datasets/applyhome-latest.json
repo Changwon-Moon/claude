@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-29",
+    "collectedFor": "2026-12-30",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 2997,
@@ -98,7 +98,33 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-1"
+        "오늘 마감"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910322",
+      "name": "청계 노르웨이숲(15차)",
+      "areaName": "서울",
+      "address": "서울특별시 중구 황학동 1756번지 일원",
+      "supply": 10,
+      "noticeDate": "2026-12-28",
+      "receiptFrom": "2027-01-04",
+      "receiptTo": "2027-01-05",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2028-07",
+      "announceDate": "2027-01-08",
+      "builder": "황학동청계지역주택조합",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://청계노르웨이숲.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+      "score": 71,
+      "reasons": [
+        "서울",
+        "무순위",
+        "D-6"
       ]
     },
     {
@@ -123,34 +149,9 @@
       "score": 67,
       "reasons": [
         "수도권",
-        "D-1",
+        "오늘 마감",
         "자이",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910322",
-      "name": "청계 노르웨이숲(15차)",
-      "areaName": "서울",
-      "address": "서울특별시 중구 황학동 1756번지 일원",
-      "supply": 10,
-      "noticeDate": "2026-12-28",
-      "receiptFrom": "2027-01-04",
-      "receiptTo": "2027-01-05",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2028-07",
-      "announceDate": "2027-01-08",
-      "builder": "황학동청계지역주택조합",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://청계노르웨이숲.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
-      "score": 63,
-      "reasons": [
-        "서울",
-        "무순위"
       ]
     },
     {
@@ -201,7 +202,7 @@
       "score": 57,
       "reasons": [
         "수도권",
-        "D-1",
+        "오늘 마감",
         "분양가상한제"
       ]
     },
@@ -228,7 +229,7 @@
       "reasons": [
         "217가구",
         "무순위",
-        "D-6"
+        "D-5"
       ]
     },
     {
@@ -254,33 +255,33 @@
       "reasons": [
         "수도권",
         "620가구",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
-      "kind": "remndr",
-      "pblancNo": "2026910325",
-      "name": "더샵 트리센트(조합원 자격상실 세대분)",
-      "areaName": "부산",
-      "address": "부산광역시 남구 문현동 334번지 일원",
-      "supply": 2,
-      "noticeDate": "2026-12-22",
-      "receiptFrom": "2026-12-28",
-      "receiptTo": "2026-12-28",
+      "kind": "apt",
+      "pblancNo": "2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "areaName": "경기",
+      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "supply": 301,
+      "noticeDate": "2026-12-11",
+      "receiptFrom": "2026-12-21",
+      "receiptTo": "2027-01-05",
       "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2029-12",
-      "announceDate": "2026-12-31",
-      "builder": "문현마루지역주택조합",
-      "priceCap": false,
+      "rank1From": "2026-12-21",
+      "moveInYm": "2030-04",
+      "announceDate": "2027-01-15",
+      "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
+      "priceCap": true,
       "speculative": false,
-      "homepage": "https://www.더샵트리센트.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
-      "score": 49,
+      "homepage": "https://apply.lh.or.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+      "score": 50,
       "reasons": [
-        "광역시",
-        "무순위",
-        "더샵"
+        "수도권",
+        "D-6",
+        "분양가상한제"
       ]
     },
     {
@@ -311,31 +312,6 @@
     },
     {
       "kind": "apt",
-      "pblancNo": "2026000644",
-      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
-      "areaName": "경기",
-      "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
-      "supply": 301,
-      "noticeDate": "2026-12-11",
-      "receiptFrom": "2026-12-21",
-      "receiptTo": "2027-01-05",
-      "specialFrom": null,
-      "rank1From": "2026-12-21",
-      "moveInYm": "2030-04",
-      "announceDate": "2027-01-15",
-      "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
-      "priceCap": true,
-      "speculative": false,
-      "homepage": "https://apply.lh.or.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
-      "score": 42,
-      "reasons": [
-        "수도권",
-        "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
       "pblancNo": "2026000620",
       "name": "괴정역 푸르지오 더 센트럴",
       "areaName": "부산",
@@ -356,7 +332,7 @@
       "score": 41,
       "reasons": [
         "광역시",
-        "D-1",
+        "오늘 마감",
         "푸르지오"
       ]
     },
@@ -382,7 +358,7 @@
       "score": 39,
       "reasons": [
         "수도권",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -407,7 +383,7 @@
       "score": 37,
       "reasons": [
         "588가구",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
@@ -432,7 +408,7 @@
       "score": 37,
       "reasons": [
         "612가구",
-        "D-2"
+        "D-1"
       ]
     },
     {
@@ -507,7 +483,7 @@
       "score": 31,
       "reasons": [
         "광역시",
-        "D-1"
+        "오늘 마감"
       ]
     },
     {
