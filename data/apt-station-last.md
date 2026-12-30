@@ -4,13 +4,7 @@
 - 결과: **실패**
 
 ```
-
-── A44517004
-
-> @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptStationCli.ts -- --kapt A44517004
-
-ⓘ 반경 2000m 안에 지하철역이 없습니다 — 뱃지 없이 기록했습니다(다시 조회하지 않습니다).
+⏭ 이미 있음 — data/datasets/apt-station/A44517004.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A43572706.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A15780704.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-station/A44517003.json (다시 받으려면 force=1)
