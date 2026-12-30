@@ -476,6 +476,11 @@ const RARE_SHARE = 0.005;
 function splitRareAreas(d, total) {
   const areas = d.areas || [];
   if (areas.length <= 4 || !total) return { keep: areas, drop: [] };
+  /* `carryAreas` — 면적대가 다섯 이상인데 0.5% 미만이 아닌 칸까지 넘칠 때(디에이치 반포124 2026-12-31:
+     59·80·84·99·114·130). 재료 스크립트(danji-from-intake)가 세대수가 적은 순으로 골라 적어 둔다.
+     뺀 면적대는 희소 면적대와 똑같이 아래 한 줄이 받는다. 안 적은 카드는 예전 그대로다. */
+  if (d.carryAreas?.length)
+    return { keep: areas.filter((a) => !d.carryAreas.includes(a.m2)), drop: areas.filter((a) => d.carryAreas.includes(a.m2)) };
   const rare = areas.filter((a) => a.units != null && a.units / total < RARE_SHARE);
   if (!rare.length || areas.length - rare.length < 1) return { keep: areas, drop: [] };
   return { keep: areas.filter((a) => !rare.includes(a)), drop: rare };
@@ -705,7 +710,8 @@ function presale(d) {
         d.price?.byArea?.find((x) => x.m2 === a.m2)?.won;
       return won ? `${label}(${eok1(won)})` : label;
     });
-    carried.push(`<i class="em">💎</i>펜트하우스 ${parts.join(", ")}`);
+    /* 펜트하우스는 희소 면적대(0.5% 미만)일 때만 참이다 — 넘쳐서 뺀 일반 평형을 그렇게 부르지 않는다. */
+    carried.push(d.carryAreas?.length ? `<i class="em">🏠</i>그 밖에 ${parts.join(", ")}` : `<i class="em">💎</i>펜트하우스 ${parts.join(", ")}`);
   }
 
   return {
