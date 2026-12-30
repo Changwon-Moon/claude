@@ -93,7 +93,7 @@ lawd=41117 umd=망포동 type=84 apt="영통아이파크캐슬1단지"
 lawd=11290 umd=돈암동 type=59 apt="돈암동삼성"
 lawd=41597 umd=석우동 type=76 apt="우미린제일풍경채"
 lawd=41610 umd=고산동 type=84 apt="더샵오포센트럴포레"
-lawd=41410 umd=산본동 type=59 apt="세종" force=1
+lawd=41410 umd=산본동 type=59 apt="세종"
 
 lawd=41597 umd=청계동 type=59 apt="동탄역 시범우남퍼스트빌아파트"
 lawd=41450 umd=선동 type=84 apt="미사강변 센트리버"
