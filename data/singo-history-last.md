@@ -1,9 +1,68 @@
 # 신고가 단지 이력 — 마지막 실행
 
-- 대기열: 1209줄
+- 대기열: 1214줄
 - 결과: **성공**
 
 ```
+
+── 영통아이파크캐슬1단지 전용 84타입 (41117)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41117 --apt '영통아이파크캐슬1단지' --umd '망포동' --type 84 --from 202001 --force
+
+영통아이파크캐슬1단지 · 전용 84타입 · 41117 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41117-영통아이파크캐슬1단지-84.json
+거래 있던 달 71/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 14.5억 (2026-12-29 · 전용 84.69㎡ 21층)
+🧹 force=1 을 지웠습니다 — lawd=41117 umd=망포동 type=84 apt="영통아이파크캐슬1단지"
+
+── 돈암동삼성 전용 59타입 (11290)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 11290 --apt '돈암동삼성' --umd '돈암동' --type 59 --from 202001 --force
+
+돈암동삼성 · 전용 59타입 · 11290 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/11290-돈암동삼성-59.json
+거래 있던 달 45/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 9.72억 (2026-12-03 · 전용 59.4㎡ 14층)
+🧹 force=1 을 지웠습니다 — lawd=11290 umd=돈암동 type=59 apt="돈암동삼성"
+
+── 우미린제일풍경채 전용 76타입 (41597)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41597 --apt '우미린제일풍경채' --umd '석우동' --type 76 --from 202001
+
+우미린제일풍경채 · 전용 76타입 · 41597 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41597-우미린제일풍경채-76.json
+거래 있던 달 63/84 · 수집 실패 0개월
+📦 캐시에서 0개월 · 국토부에 물은 것 84개월
+최고가 9.27억 (2026-12-28 · 전용 75.87㎡ 8층)
+
+── 더샵오포센트럴포레 전용 84타입 (41610)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41610 --apt '더샵오포센트럴포레' --umd '고산동' --type 84 --from 202001 --force
+
+더샵오포센트럴포레 · 전용 84타입 · 41610 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41610-더샵오포센트럴포레-84.json
+거래 있던 달 35/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 7.75억 (2026-12-29 · 전용 84.98㎡ 22층)
+🧹 force=1 을 지웠습니다 — lawd=41610 umd=고산동 type=84 apt="더샵오포센트럴포레"
+
+── 세종 전용 59타입 (41410)
+
+> @wirit/collectors@0.1.0 collect-singo-history /home/runner/work/claude/claude/packages/collectors
+> tsx src/molitHistoryCli.ts -- --lawd 41410 --apt '세종' --umd '산본동' --type 59 --from 202001 --force
+
+세종 · 전용 59타입 · 41410 · 202001~202612 (84개월)
+/home/runner/work/claude/claude/data/datasets/singo-history/41410-세종-59.json
+거래 있던 달 81/84 · 수집 실패 0개월
+📦 캐시에서 81개월 · 국토부에 물은 것 3개월
+최고가 7.08억 (2026-12-05 · 전용 58.71㎡ 9층)
+🧹 force=1 을 지웠습니다 — lawd=41410 umd=산본동 type=59 apt="세종"
 
 ── 동탄역 시범우남퍼스트빌아파트 전용 59타입 (41597)
 
