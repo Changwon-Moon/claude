@@ -1,0 +1,127 @@
+{
+ "pblancNo": "2026000608",
+ "collectedAt": "2026-12-31 08:34 KST",
+ "api": {
+  "status": "성공",
+  "kind": "apt",
+  "models": 13
+ },
+ "name": "디에이치 반포124",
+ "notice": {
+  "status": "성공",
+  "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000608&pblancNo=2026000608&atchmnflSeqNo=2057047&atchmnflSn=10",
+  "bytes": 1351787,
+  "sha256": "081b16f614de68d961baab0e2a47aa9aa896acf5174925340372d14cd4e99e82",
+  "pages": 104,
+  "chars": 214329
+ },
+ "photos": {
+  "homepage": "https://the-h-banpo124.com",
+  "candidates": [
+   {
+    "file": "01.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/renew/visual-bg.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": null,
+    "near": null,
+    "score": 20,
+    "w": 1920,
+    "h": 1000,
+    "sha256": "3a20f4cd49f15472c53a6feb0b38421b76d9432e15b52db76a693967a6dcd3bc"
+   },
+   {
+    "file": "02.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/intro-bg.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 1920,
+    "h": 1000,
+    "sha256": "6ee4c69563383a8d934e410eb89afdd9597b17b16397aa7bbb43b92d34476509"
+   },
+   {
+    "file": "03.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/renew/calendar-bg.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 1920,
+    "h": 1000,
+    "sha256": "513dcb5cab9bd2d907e08e9601bb7035b7d35a58030a2b61c9f0dba754119d72"
+   },
+   {
+    "file": "04.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/renew/club-bg.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 1920,
+    "h": 1000,
+    "sha256": "d63fe986e8966f0f4cbe27337966ec97393103a68a3797d9663857dfc014fcb1"
+   },
+   {
+    "file": "05.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/contact-bg.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 1920,
+    "h": 1000,
+    "sha256": "c87ca063929e7df519b1c1194133da03f1a89f44bfae533858656818c3d1508e"
+   },
+   {
+    "file": "06.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/sub/place_zoom.jpg",
+    "page": "https://the-h-banpo124.com/pages/place.html",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 3300,
+    "h": 2220,
+    "sha256": "14e4228dd01b1de1420fdaaff6fd6779d03f2376a5d664ffcbc5733d2c92dec9"
+   },
+   {
+    "file": "07.jpg",
+    "src": "https://the-h-banpo124.com/assets/images/main/renew/loc-map.jpg",
+    "page": "https://the-h-banpo124.com",
+    "label": "디에이치 반포124 입지 지도 - 구반포역, 동작역, 신반포역, 고속터미널역, 반포한강공원 인근",
+    "near": null,
+    "score": -50,
+    "w": 1920,
+    "h": 717,
+    "sha256": "df083c6ae231cc6b4c2d0ea2e8b9b938f40afdb3d9e5e02bdffb28aea7fe3b68"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://the-h-banpo124.com",
+    "status": 200,
+    "title": "[공식]디에이치 반포124",
+    "images": 28
+   },
+   {
+    "url": "https://the-h-banpo124.com/pages/overview.html",
+    "status": 200,
+    "title": "[공식]디에이치 반포124 사업개요",
+    "images": 9
+   },
+   {
+    "url": "https://the-h-banpo124.com/pages/place.html",
+    "status": 200,
+    "title": "[공식]디에이치 반포124 단지배치도",
+    "images": 11
+   },
+   {
+    "url": "https://the-h-banpo124.com/pages/e_modelhouse.html",
+    "status": 200,
+    "title": "[공식]디에이치 반포124 E-갤러리",
+    "images": 8
+   }
+  ],
+  "status": "골라야 함"
+ }
+}
