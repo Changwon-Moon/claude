@@ -5745,6 +5745,29 @@
         "singo-한일타운우성-59-1230:5ee4720a44f4",
         "singo-힐스테이트용인고진역1단지-59-1230:d7bafbd587aa"
       ]
+    },
+    {
+      "label": "singo-daily-2026-12-31",
+      "title": "🔥 12월 31일 신고가 5곳",
+      "cards": [
+        "singo-영통아이파크캐슬1단지-84-1231",
+        "singo-돈암동삼성-59-1231",
+        "singo-우미린제일풍경채-76",
+        "singo-더샵오포센트럴포레-84-1231",
+        "singo-세종-59-1231"
+      ],
+      "caption": "singo-daily-2026-12-31",
+      "state": "오너 확정",
+      "note": "하루치 신고가를 **캐러셀 한 게시물**로 묶은 세트(오너 2026-08-25 \"하루에 제작되는 카드들은 1개로 묶어서\"). 장 순서는 **거래가 큰 순** — 첫 장이 표지다. 캐러셀 상한 30장. 흡수한 개별 세트 5개의 확정 md5 를 그대로 옮겨 담았다 — 확정 증거는 사라지지 않는다. 개별 캡션 파일은 지우지 않는다(카드별 사실 확인에 쓴다). 정기물이라 픽셀 기준값 미등록. / 자동 확정 2026-12-31 — 5장 (오너 12-31 기준화: 필수 확인 없음)",
+      "pixelPolicy": "정기물 — data/datasets/singo-history/,data/datasets/molit,data/datasets/apt-station/,data/datasets/apt-detail/,data/datasets/apt-supply/ 갱신 시 다시 그려진다. pixel-baselines 에 넣지 않는다(같은 데이터면 같은 픽셀이라는 결정성으로 보증)",
+      "confirmedAt": "2026-12-31",
+      "confirmedMd5": [
+        "singo-영통아이파크캐슬1단지-84-1231:3f4c52fa4f83",
+        "singo-돈암동삼성-59-1231:293ff5fd1594",
+        "singo-우미린제일풍경채-76:4b5acbfd0854",
+        "singo-더샵오포센트럴포레-84-1231:fb41ea5797bc",
+        "singo-세종-59-1231:c6fc5c37e162"
+      ]
     }
   ]
 }
