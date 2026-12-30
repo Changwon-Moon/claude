@@ -281,6 +281,11 @@ node scripts/danji-card.mjs "<단지명>" --photo <조감도>
 조회→데이터셋 항목→사진 설치→크롭 재계산→빌드→렌더→QA 가 한 번에 돈다.
 판형은 `danji-cover@1` **하나뿐이고 새 템플릿을 만들지 않는다.**
 
+### ☀️ "청약 아침 제안" (매일 아침 버튼 → 고르면 카드)
+
+`node scripts/danji-propose.mjs` → 오너가 고른 번호를 `data/danji-intake-queue.txt` 에 푸시 →
+`node scripts/danji-from-intake.mjs`. 순서·오너 결정·묻는 기준은 **`docs/guides/청약-아침제안-루틴.md`** 가 정본이다.
+
 ### 🏆 "오늘의 신고가" (매일 01:55 KST 예약 → 06:00 KST 텔레그램 알림 → 카드)
 
 판형은 `singo-record@1` 하나로 고정. **전체 절차는 `docs/guides/신고가-카드-기준.md` §6 에 있다.**
