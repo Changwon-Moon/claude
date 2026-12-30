@@ -1,0 +1,25 @@
+{
+ "pblancNo": "2026000651",
+ "collectedAt": "2026-12-31 08:39 KST",
+ "api": {
+  "status": "성공",
+  "kind": "apt",
+  "models": 4
+ },
+ "name": "영등포자이 디그니티(조합원 취소분)",
+ "notice": {
+  "status": "성공",
+  "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000651&pblancNo=2026000651&atchmnflSeqNo=2070058&atchmnflSn=2",
+  "bytes": 574311,
+  "sha256": "b500027a14e3212ac322d5b62590adef35ffaaacfefe62021bd17bb4a15187c8",
+  "pages": 23,
+  "chars": 55113
+ },
+ "photos": {
+  "homepage": "https://xi.co.kr/ydp",
+  "candidates": [],
+  "pages": [],
+  "status": "받지 않음",
+  "why": "사이트가 robots.txt 로 자동 접근을 막아 둠"
+ }
+}

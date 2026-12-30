@@ -1,0 +1,61 @@
+{
+ "pblancNo": "2026910322",
+ "collectedAt": "2026-12-31 08:38 KST",
+ "api": {
+  "status": "성공",
+  "kind": "remndr",
+  "models": 1
+ },
+ "name": "청계 노르웨이숲(15차)",
+ "notice": {
+  "status": "성공",
+  "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4",
+  "bytes": 1199252,
+  "sha256": "d4b6367cbdac4ba3059a4e8c860347d8b04c53dfc836617350bcadd55079a814",
+  "pages": 16,
+  "chars": 26095
+ },
+ "photos": {
+  "homepage": "https://청계노르웨이숲.com",
+  "candidates": [
+   {
+    "file": "01.jpg",
+    "src": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/place.jpg",
+    "page": "https://xn--989a62gh9h1mjj1f9xaj1y.com/pages/place.html",
+    "label": null,
+    "near": null,
+    "score": 0,
+    "w": 1200,
+    "h": 826,
+    "sha256": "eef1fcfd8e359c97fd04933140b285af00a93ed3e63a4cc081f5bfd788a238f0"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://청계노르웨이숲.com",
+    "status": 200,
+    "title": "청계 노르웨이숲",
+    "images": 48
+   },
+   {
+    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/pages/overview.html",
+    "status": 200,
+    "title": "청계 노르웨이숲 사업개요",
+    "images": 9
+   },
+   {
+    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/pages/premium.html",
+    "status": 200,
+    "title": "청계 노르웨이숲 프리미엄",
+    "images": 9
+   },
+   {
+    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/pages/place.html",
+    "status": 200,
+    "title": "청계 노르웨이숲 단지배치도",
+    "images": 9
+   }
+  ],
+  "status": "골라야 함"
+ }
+}
