@@ -41,12 +41,19 @@ const total = num(row.TOT_SUPLY_HSHLDCO);
 const sum = types.reduce((a, t) => a + t.units, 0);
 if (sum !== total) look.push(`주택형 세대수 합 ${sum} ≠ 총 공급 ${total}`);
 
-/* ── 공고문 가격표 대조 ── 「세대수 대지비 건축비 부가세 공급금액 계약금…」 꼴의 행.
- *   대지비+건축비+부가세 = 공급금액 인 줄만 가격 행으로 친다(남의 숫자가 섞이지 않는다). */
+/* ── 공고문 가격표 대조 ── 「세대수 대지비 건축비 [부가세|재분양비] 공급금액 계약금…」 꼴의 행.
+ *   셋째 항목 칸은 단지마다 있기도 없기도 하다. 어느 쪽이든 **더해서 공급금액이 되는 줄만**
+ *   가격 행으로 친다 — 옵션표·감리비 같은 남의 숫자가 섞이지 않는다. */
 const priceRows = [];
-for (const m of txt.matchAll(/(\d{1,4})\s+([\d,]{9,})\s+([\d,]{9,})\s+(-|[\d,]{5,})\s+([\d,]{9,})(?=\s)/g)) {
-  const [u, a, b, c, w] = [num(m[1]), num(m[2]), num(m[3]), m[4] === "-" ? 0 : num(m[4]), num(m[5])];
-  if (u && a + b + c === w) priceRows.push({ units: u, won: w });
+for (const line of txt.split("\n")) {
+  const t = line.trim().split(/\s+/);
+  for (let i = 0; i + 3 < t.length; i++) {
+    if (!/^\d{1,4}$/.test(t[i])) continue;
+    const v = t.slice(i + 1, i + 5).map((x) => (x === "-" ? 0 : /^\d{1,3}(,\d{3})+$/.test(x) ? num(x) : null));
+    if (!(v[0] >= 1e7 && v[1] >= 1e7)) continue;
+    const w = v[0] + v[1] === v[2] ? v[2] : v[2] != null && v[3] != null && v[0] + v[1] + v[2] === v[3] ? v[3] : null;
+    if (w) { priceRows.push({ units: num(t[i]), won: w }); break; }
+  }
 }
 let checked = false;
 if (types.length && types.every((t) => t.won) && priceRows.length) {
