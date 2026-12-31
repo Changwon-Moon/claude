@@ -2160,20 +2160,6 @@
       "at": "2026-12-31"
     },
     {
-      "id": "ah-remndr-2026930054",
-      "cat": "hot",
-      "topic": "부동산",
-      "feed": "auto",
-      "title": "[줍줍] 동작 보라매역 프리센트",
-      "why": "서울 · 2세대 · 접수 ~2026-12-30 · 59점(서울·무순위)",
-      "source": "한국부동산원 청약홈 API",
-      "state": "",
-      "status": "",
-      "deadline": "2026-12-30",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-      "at": "2026-12-31"
-    },
-    {
       "id": "ah-apt-2026000647",
       "cat": "todo",
       "topic": "부동산",
@@ -2213,6 +2199,20 @@
       "status": "",
       "deadline": "2027-01-06",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+      "at": "2026-12-31"
+    },
+    {
+      "id": "ah-remndr-2026930054",
+      "cat": "hot",
+      "topic": "부동산",
+      "feed": "auto",
+      "title": "[줍줍] 동작 보라매역 프리센트",
+      "why": "서울 · 2세대 · 접수 ~2026-12-30 · 59점(서울·무순위)",
+      "source": "한국부동산원 청약홈 API",
+      "state": "",
+      "status": "",
+      "deadline": "2026-12-30",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
       "at": "2026-12-31"
     }
   ]
