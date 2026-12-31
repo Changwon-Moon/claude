@@ -2,24 +2,11 @@
 
 - 대기열: 431줄
 - 결과: **성공**
+- ⚠️ 이번 실행은 **국토부에 붙지 않았습니다**(전부 이미 있음) — API 가 살아 있다는 증거로 쓰지 마세요
 
 ```
-
-── A14381415
-
-> @wirit/collectors@0.1.0 collect-apt-detail /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptDetailCli.ts -- --kapt A14381415
-
-/home/runner/work/claude/claude/data/datasets/apt-detail/A14381415.json
-A14381415 주차 지상 335 + 지하 177 = **512대** (오퍼레이션 AptBasisInfoServiceV5/getAphusDtlInfoV5)
-
-── A15792602
-
-> @wirit/collectors@0.1.0 collect-apt-detail /home/runner/work/claude/claude/packages/collectors
-> tsx src/aptDetailCli.ts -- --kapt A15792602
-
-/home/runner/work/claude/claude/data/datasets/apt-detail/A15792602.json
-A15792602 주차 지상 654 + 지하 3536 = **4190대** (오퍼레이션 AptBasisInfoServiceV5/getAphusDtlInfoV5)
+⏭ 이미 있음 — data/datasets/apt-detail/A14381415.json (다시 받으려면 force=1)
+⏭ 이미 있음 — data/datasets/apt-detail/A15792602.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A44517004.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A10027574.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A15805115.json (다시 받으려면 force=1)
@@ -450,6 +437,7 @@ A15792602 주차 지상 654 + 지하 3536 = **4190대** (오퍼레이션 AptBasi
 ⏭ 이미 있음 — data/datasets/apt-detail/A13613008.json (다시 받으려면 force=1)
 ⏭ 이미 있음 — data/datasets/apt-detail/A44072212.json (다시 받으려면 force=1)
 
-실제로 받아 본 단지 2곳 · 이미 있어 건너뛴 것 429곳
+실제로 받아 본 단지 0곳 · 이미 있어 건너뛴 것 431곳
+ⓘ 이번 실행은 **국토부에 한 번도 붙지 않았습니다** — 이 초록불은 API 가 살아 있다는 증거가 아닙니다.
 ✅ 대기열 전 줄 완료
 ```
