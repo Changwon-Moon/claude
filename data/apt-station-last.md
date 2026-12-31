@@ -271,4 +271,13 @@ Exit status 1
 > @wirit/collectors@0.1.0 collect-apt-station /home/runner/work/claude/claude/packages/collectors
 > tsx src/aptStationCli.ts -- --kapt A44173006
 
+Error: GET 실패(4회 시도): https://dapi.kakao.com/v2/local/search/address.json?query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%88%98%EC%9B%90%EA%B6%8C%EC%84%A0%EA%B5%AC%20%EA%B5%AC%EC%9A%B4%EB%8F%99%20462%20%EA%B5%AC%EC%9A%B4%EC%82%BC%ED%99%98&size=5
+fetch failed — 원인: ConnectTimeoutError: Connect Timeout Error (attempted address: dapi.kakao.com:443, timeout: 10000ms) (code=UND_ERR_CONNECT_TIMEOUT)
+    at fetchText (/home/runner/work/claude/claude/packages/collectors/src/http.ts:59:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async kakao (/home/runner/work/claude/claude/packages/collectors/src/aptStationCli.ts:37:16)
+    at async main (/home/runner/work/claude/claude/packages/collectors/src/aptStationCli.ts:73:13)
+/home/runner/work/claude/claude/packages/collectors:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @wirit/collectors@0.1.0 collect-apt-station: `tsx src/aptStationCli.ts -- --kapt A44173006`
+Exit status 1
 ```
