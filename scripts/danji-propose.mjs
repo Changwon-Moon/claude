@@ -64,7 +64,7 @@ const cand = doc.notices
   .filter((n) => { const l = days(n.receiptTo); return l === null || l >= 0; })
   .map((n) => ({
     no: n.pblancNo, nos: n.blockNos || [n.pblancNo], name: n.name, type: n.kind === "remndr" ? "줍줍" : "청약",
-    area: `${n.areaName} ${(n.address.match(/[가-힣]+[시군구](?=\s)/g) || []).filter((x) => !/특별시|광역시/.test(x)).slice(0, 2).join(" ")}`.trim(),
+    area: `${n.areaName} ${(n.address.match(/[가-힣]+[시군구](?=\s)/g) || []).filter((x) => !/특별시|광역시|지구$|역세권/.test(x)).slice(0, 2).join(" ")}`.trim(),
     supply: n.supply, notice: md(n.noticeDate), receipt: n.receiptFrom === n.receiptTo ? md(n.receiptFrom) : `${md(n.specialFrom && n.specialFrom < n.receiptFrom ? n.specialFrom : n.receiptFrom)}~${md(n.receiptTo)}`,
     dday: days(n.receiptTo), tags: n.reasons.filter((r) => !/^D-|오늘 마감|^서울$|수도권|무순위|가구/.test(r)),
     homepage: n.homepage || null, weight: weight(n), state: log.items[n.pblancNo]?.state || null,
