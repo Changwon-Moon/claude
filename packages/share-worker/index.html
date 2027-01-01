@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#141821">
+<title>카톡 공유</title>
+<style>
+:root{--ink:#141821;--paper:#fafaf8;--gray:#5b6b7f;--cobalt:#2e6bff;--line:#dfe3e6}
+*{box-sizing:border-box;min-width:0;margin:0}
+[hidden]{display:none!important}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere;padding-bottom:calc(150px + env(safe-area-inset-bottom))}
+header{background:var(--ink);color:#fff;padding:calc(22px + env(safe-area-inset-top)) 20px 22px}
+.in{max-width:960px;margin:0 auto}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.03em}
+header p{color:#b9c2cd;margin-top:6px}
+#old{background:#ffe9b8;color:#4b3500;padding:12px 20px}
+main{padding:20px;display:grid;gap:24px}main.in{max-width:1000px}
+h2{font-size:17px;margin-bottom:10px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+#cards a{display:block;border-radius:10px;overflow:hidden;background:#e7eaec;aspect-ratio:4/5}
+#cards img{display:block;width:100%;height:100%;object-fit:cover}
+pre{font:inherit;white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;user-select:all;-webkit-user-select:all}
+button{font:inherit;font-weight:700;min-height:52px;border-radius:14px;border:0;cursor:pointer;padding:0 18px}
+button:focus-visible,a:focus-visible{outline:3px solid #ffb800;outline-offset:2px}
+.sub{background:#e8eefc;color:#1746b8;width:100%;margin-top:10px}
+#bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:12px 20px calc(12px + env(safe-area-inset-bottom))}
+#go{display:flex;gap:8px}
+#go button{flex:1;background:var(--cobalt);color:#fff;font-size:18px;min-height:58px}
+#go button:disabled{background:#9db4e8;cursor:default}
+#go button.done{background:#4a5668}
+#say{min-height:24px;margin-bottom:8px;color:var(--gray);font-size:15px;text-align:center}
+#say.ok{color:#0b6b3a;font-weight:700}#say.bad{color:#b3261e;font-weight:700}
+@media(min-width:800px){main{grid-template-columns:minmax(0,1fr) 340px;align-items:start}main .txt{position:sticky;top:20px}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1 id="title">불러오는 중</h1><p id="count"></p></div></header>
+<div id="old" hidden></div>
+<main class="in">
+  <section><h2>사진</h2><div id="cards"></div></section>
+  <section class="txt"><h2>문구</h2><pre id="text"></pre><button class="sub" id="copy">문구만 복사</button></section>
+</main>
+<div id="bar"><div class="in"><p id="say" role="status">사진을 준비하고 있어요</p><div id="go"></div></div></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const say=(t,c='')=>{$('say').textContent=t;$('say').className=c};
+// 브라우저가 막으면(구형·앱 내 브라우저) 옛 방식으로 한 번 더 복사한다
+const copy=async t=>{
+  try{await navigator.clipboard.writeText(t);return true}catch{}
+  const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();
+  let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok;
+};
+(async()=>{
+  const d=await (await fetch('today.json',{cache:'no-store'})).json();
+  $('title').textContent=d.title;$('count').textContent=`카드 ${d.cards.length}장`;$('text').textContent=d.text;
+  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date());
+  if(d.date!==today){$('old').hidden=false;$('old').textContent=`오늘 것이 아니라 ${d.date.slice(5).replace('-','/')} 카드예요. 오늘 신고가가 없거나 아직 만드는 중이에요.`}
+  for(const c of d.cards){const a=document.createElement('a'),m=document.createElement('img');a.href=c.src;a.target='_blank';a.rel='noopener';m.src=c.src;m.alt=c.name;a.append(m);$('cards').append(a)}
+  $('copy').onclick=async()=>say(...(await copy(d.text)?['문구를 복사했어요','ok']:['복사가 막혔어요. 문구를 길게 눌러 복사해 주세요','bad']));
+
+  // 공유 창은 「누른 순간」에만 열 수 있다 — 사진은 미리 받아 둔다
+  const files=await Promise.all(d.cards.map(async(c,i)=>{
+    const r=await fetch(c.src);if(!r.ok)throw Error('사진을 받지 못했어요');
+    return new File([await r.blob()],`wirit-${d.date}-${String(i+1).padStart(2,'0')}.jpg`,{type:'image/jpeg'});
+  }));
+  const can=!!navigator.canShare?.({files:files.slice(0,1)})&&matchMedia('(pointer:coarse)').matches;
+  // 안드로이드 크롬은 한 번에 10장까지만 보낸다
+  const step=/Android/i.test(navigator.userAgent)?10:files.length;
+  const parts=[];for(let i=0;i<files.length;i+=step)parts.push([i,files.slice(i,i+step)]);
+  if(!can){
+    const b=document.createElement('button');b.textContent='사진 모두 내려받기';$('go').append(b);
+    b.onclick=async()=>{for(const f of files){const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();await new Promise(r=>setTimeout(r,300))}say('내려받기를 시작했어요','ok')};
+    say(matchMedia('(pointer:coarse)').matches?'이 브라우저는 공유가 안 돼요. 크롬이나 사파리로 열어 주세요':'휴대폰에서 열면 카톡으로 바로 보낼 수 있어요');
+    return;
+  }
+  for(const [i,fs] of parts){
+    const b=document.createElement('button');
+    b.textContent=parts.length>1?`사진 ${i+1}~${i+fs.length}`:'카톡으로 보내기';$('go').append(b);
+    b.onclick=async()=>{
+      const copied=copy(d.text);           // 기다리지 않는다: 기다리면 공유 창을 못 연다
+      try{
+        await navigator.share({files:fs});
+        b.classList.add('done');
+        say(await copied?'이제 단톡방에 문구를 붙여넣으세요':'사진은 보냈어요. 아래 「문구만 복사」를 눌러 주세요','ok');
+      }catch(e){say(e.name==='AbortError'?'보내기를 취소했어요':'공유 창을 열지 못했어요. 다시 눌러 주세요',e.name==='AbortError'?'':'bad')}
+    };
+  }
+  say('누르면 문구도 함께 복사돼요');
+})().catch(e=>{say('불러오지 못했어요. 새로고침해 주세요','bad');console.error(e)});
+}
+</script>
+</body>
+</html>

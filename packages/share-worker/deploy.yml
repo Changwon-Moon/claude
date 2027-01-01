@@ -1,0 +1,42 @@
+name: 카톡 공유 페이지 배포
+# 이 파일은 scripts/publish-share.mjs 가 wirit-share 브랜치의 .github/workflows/ 로 복사한다.
+# 그 브랜치에는 그날의 확정 JPG 만 들어 있다(늘 커밋 하나 — 저장소가 커지지 않는다).
+on:
+  push:
+    branches: [wirit-share]
+concurrency: { group: wirit-share, cancel-in-progress: true }
+permissions: { contents: read }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      TOWER_PASSWORD: ${{ secrets.TOWER_PASSWORD }}
+      URL: https://wirit-share.engineerest0.workers.dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Cloudflare 게시
+        run: npx --yes wrangler@4 deploy
+      - name: 비밀번호 설정
+        run: printf '%s' "$TOWER_PASSWORD" | npx --yes wrangler@4 secret put TOWER_PASSWORD
+      # 올라간 주소를 실제로 연다: 문이 잠겼나 · 오늘 묶음인가 · 카드가 전부 받아지나
+      - name: 실제 주소 확인
+        run: |
+          set -euo pipefail
+          want=$(node -p "require('./_site/today.json').version")
+          for i in $(seq 1 18); do
+            curl -s -o /dev/null -c /tmp/c --data-urlencode "pw=$TOWER_PASSWORD" "$URL/__login" || true
+            got=$(curl -s -b /tmp/c "$URL/today.json" | node -p "try{JSON.parse(require('fs').readFileSync(0,'utf8')).version}catch{''}" || true)
+            [ "$got" = "$want" ] && break
+            sleep 10
+          done
+          [ "$got" = "$want" ]
+          curl -s "$URL/today.json" | grep -q "<form"
+          for f in $(node -p "require('./_site/today.json').cards.map(c=>c.src).join(' ')"); do
+            [ "$(curl -s -b /tmp/c -o /tmp/x.jpg -w '%{http_code} %{content_type}' "$URL/$f")" = "200 image/jpeg" ]
+            cmp /tmp/x.jpg "_site/$f"
+          done
