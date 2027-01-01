@@ -22444,7 +22444,7 @@
       "label": "danji-the-h-banpo124",
       "cmd": "scripts/build-danji.mjs",
       "args": [
-        "2026-12-31",
+        "2027-01-01",
         "--only",
         "the-h-banpo124",
         "--publish"

@@ -693,7 +693,18 @@ function presale(d) {
 
   /* 밴드를 한 번만 만든다 — 표에서 빠진 희소 면적대(펜트하우스 등)를 아래 한 줄이 받아야 하므로
      결과를 들고 있어야 한다. 두 번 부르면 계산이 두 벌이 되고 언젠가 둘이 어긋난다. */
-  const band = plan.on ? plan.grid : priceTable(d, total);
+  /* ── 로또청약 판 (오너 지시 2027-01-01 디에이치 반포124 「로또청약 템플릿을 써봐, 분상제 지역이니까」) ──
+   * 줍줍의 안전마진 판(타입 · 분양가 · 시세 · 안전마진)을 일반 청약에도 쓴다. 켜는 것은 데이터의 `margin` 이다.
+   * 나머지 평형의 분양가는 캡션이 받는다. 분양가는 **꼭 내야 하는 돈**이라 `margin.parts` 로 확장비까지 더하고,
+   * 그 합과 공고문 대조값(byTypeAll)을 코드가 다시 맞춰 본다. */
+  const margin = marginBand(d);
+  if (margin && d.margin.parts) {
+    const { supply, balcony = 0 } = d.margin.parts;
+    const t = (d.price?.byTypeAll || []).find((x) => x.type === d.margin.type);
+    if (t?.won !== supply || supply + balcony !== d.margin.priceWon)
+      throw new Error(`${d.id}: margin 분양가 구성이 맞지 않는다 — 공고 ${t?.won} · 적은 값 ${supply} + 확장비 ${balcony} ≠ ${d.margin.priceWon}`);
+  }
+  const band = margin ? { ...margin, drop: [] } : plan.on ? plan.grid : priceTable(d, total);
   const rare = band.drop || [];
   /* 표에서 뺀 정보를 받아 주는 줄. flags 와 **섞지 않는다** — 섞으면 되찾을 때 문자열에 기대게 되고,
      그러면 문구 한 낱말만 바꿔도 줄이 조용히 사라진다(AS팀 2026-08-14). */
@@ -725,18 +736,32 @@ function presale(d) {
     /* 단지마다 제목을 오너가 직접 쓸 때가 있다 — 그때는 데이터셋이 문형을 이긴다.
        셋 중 위에서부터 이긴다: 줄까지 나눈 `titleLines`(좌우 판형은 세 줄이다) →
        한 줄 `titleHtml` → 코드가 만드는 문형. */
-    titleLines: d.titleLines?.length ? d.titleLines : d.titleHtml ? [d.titleHtml] : titleFor(d, { total, repWon }),
+    titleLines: d.titleLines?.length
+      ? d.titleLines
+      : d.titleHtml
+        ? [d.titleHtml]
+        : margin
+          ? [`<span class="hi">${d.hook}</span> 안전마진 <span class="up">${margin.fmt(margin.gap)}</span> 로또청약!`]
+          : titleFor(d, { total, repWon }),
     hero: heroOf(d),
     /* 카드에 적는 이름 — 공고상의 정식 명칭이 길면 `displayName` 이 이긴다(오너 지시 2026-09-03:
        "목동윤슬자이 오피스텔" → "목동윤슬자이"). 데이터의 `name` 은 공고와 대조하는 열쇠라
        그대로 두고, **보이는 이름만** 바꾼다 — 둘을 한 필드로 합치면 대조가 헐거워진다. */
     danji: { name: d.displayName || d.name, ...(d.logo ? { logo: d.logo } : {}), ...(d.company ? { company: d.company } : {}) },
     address: addressOf(d),
-    ...(plan.on ? { scale: true, specFour: plan.four } : {}),
-    spec: plan.on ? plan.cells : specCells(d, total),
+    ...(margin ? { specFour: true } : plan.on ? { scale: true, specFour: plan.four } : {}),
+    spec: margin
+      ? [
+          /* 「일반」이라 적으면 특별공급을 뺀 일반공급으로 읽힌다 */
+          { label: "일반분양", pre: "분양", value: n(total), unit: "세대" },
+          { label: "세대수", pre: "총", value: n(d.totalComplex ?? total), unit: "세대" },
+          { label: "동수", pre: "총", value: String(d.buildings), unit: "개동" },
+          { label: "최고 층수", pre: "최고", value: String(d.topFloor), unit: "층" },
+        ]
+      : plan.on ? plan.cells : specCells(d, total),
     /* `drop` 은 아래 한 줄이 이미 받아 갔다 — 카드 계약(priceTable)에 남기지 않는다.
        템플릿이 안 쓰는 필드를 실어 보내면 판형 회귀 기준(sample.json)과 어긋날 소지가 있다. */
-    priceTable: (({ drop: _drop, ...rest }) => rest)(band),
+    priceTable: (({ drop: _drop, gap: _gap, fmt: _fmt, ...rest }) => rest)(band),
     /* 일정 4칸(오너 지시 2026-08-03) — 특공·1순위·당첨자 발표·입주 예정.
        당첨자 발표일은 청약홈 PRZWNER_PRESNATN_DE 에서 수집기가 이미 읽어 둔다(announceDate). */
     /* 오피스텔은 앞의 두 칸이 다른 것을 말한다(오너 확정 2026-09-03).
@@ -831,12 +856,14 @@ function verifyMarket(d, m) {
   for (const f of readdirSync(dir).filter((x) => x.startsWith(`${v.lawd}-`) && x.endsWith(".json"))) {
     for (const t of JSON.parse(readFileSync(join(dir, f), "utf8")).trades || []) {
       /* `kindRaw` 를 주면 분양권·입주권 원값까지 맞춘다 — 같은 면적대라도 둘은 값의 성격이 다르다. */
-      if (t.aptNm === v.aptNm && t.area >= lo && t.area < hi && (v.kindRaw == null || t.kindRaw === v.kindRaw)) hits.push(t);
+      if (!t.canceled && t.aptNm === v.aptNm && t.area >= lo && t.area < hi && (v.kindRaw == null || t.kindRaw === v.kindRaw)) hits.push(t);
     }
   }
   if (!hits.length)
     throw new Error(`${d.id}: 실거래 원본에 ${v.aptNm} 전용 ${lo}~${hi}㎡ 거래가 하나도 없다 — 비교값의 근거가 없다`);
-  hits.sort((a, b) => (a.date < b.date ? -1 : 1));
+  /* 해제된 거래는 시세가 아니다. 같은 날 여러 건이면 **가장 낮은 값**을 쓴다 — 안전마진을 부풀리지
+     않는 쪽이다(원베일리 84㎡ 2026-11-24 에 53.5억·66.9억 두 건, 2027-01-01). */
+  hits.sort((a, b) => (a.date !== b.date ? (a.date < b.date ? -1 : 1) : b.priceWon - a.priceWon));
   const latest = hits[hits.length - 1];
   if (latest.priceWon !== m.market.won)
     throw new Error(

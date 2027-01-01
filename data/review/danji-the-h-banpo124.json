@@ -2,7 +2,86 @@
   "label": "danji-the-h-banpo124",
   "verdict": "pass",
   "summary": "PASS — error 0 · warn 0 · 카드 1장 · 코드 검수만",
-  "findings": [],
+  "findings": [
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 24.6억 허용 — 면적대별 최고가 59㎡ 24.6억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 32.1억 허용 — 면적대별 최고가 80㎡ 32.1억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 34.8억 허용 — 면적대별 최고가 84㎡ 34.8억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 40.1억 허용 — 면적대별 최고가 99㎡ 40.1억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 45.3억 허용 — 면적대별 최고가 114㎡ 45.3억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 48.1억 허용 — 면적대별 최고가 130㎡ 48.1억 — 카드는 84B 하나만 말하므로 캡션이 모든 평형을 적는다(청약홈 API·공고문 대조값)"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 34억 허용 — 84B 공급금액 34억 7,710만원의 앞자리"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 7,710억 허용 — 84B 공급금액의 뒷자리"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 2,774억 허용 — 84B 발코니 확장비 27,746,000원"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 53억 허용 — 원베일리 53억 5,000만원 앞자리 — 카드의 53.5억"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 5,000억 허용 — 53억 5,000만원 뒷자리"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 66억 허용 — 같은 날 9층 66억 9,000만원 — 낮은 쪽을 쓴 이유를 밝힌다"
+    },
+    {
+      "reviewer": "caption-number",
+      "level": "info",
+      "code": "crosscheck-allowed",
+      "msg": "캡션 교차검증값 9,000억 허용 — 66억 9,000만원 뒷자리"
+    }
+  ],
   "cards": [
     {
       "file": "danji-the-h-banpo124.json",
