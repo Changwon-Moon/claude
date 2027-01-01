@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2026-12-31",
+    "collectedFor": "2027-01-01",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 3001,
@@ -40,10 +40,11 @@
       "speculative": true,
       "homepage": "https://the-h-banpo124.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
-      "score": 82,
+      "score": 90,
       "reasons": [
         "서울",
         "1,801가구 대단지",
+        "D-6",
         "디에이치",
         "분양가상한제",
         "투기과열지구"
@@ -72,7 +73,7 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-5"
+        "D-4"
       ]
     },
     {
@@ -98,33 +99,8 @@
       "reasons": [
         "458가구",
         "무순위",
-        "D-4",
+        "D-3",
         "더샵"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026930054",
-      "name": "동작 보라매역 프리센트",
-      "areaName": "서울",
-      "address": "서울특별시 동작구 신대방동 377-1",
-      "supply": 2,
-      "noticeDate": "2026-12-24",
-      "receiptFrom": "2026-12-29",
-      "receiptTo": "2026-12-30",
-      "specialFrom": "2026-12-29",
-      "rank1From": null,
-      "moveInYm": "2027-01",
-      "announceDate": "2027-01-05",
-      "builder": "대신자산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://pricent.co.kr/",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
-      "score": 59,
-      "reasons": [
-        "서울",
-        "무순위"
       ]
     },
     {
@@ -150,7 +126,7 @@
       "reasons": [
         "217가구",
         "무순위",
-        "D-4"
+        "D-3"
       ]
     },
     {
@@ -175,7 +151,7 @@
       "score": 55,
       "reasons": [
         "서울",
-        "D-6",
+        "D-5",
         "자이",
         "투기과열지구"
       ]
@@ -229,7 +205,7 @@
       "score": 50,
       "reasons": [
         "수도권",
-        "D-5",
+        "D-4",
         "분양가상한제"
       ]
     },
@@ -281,6 +257,32 @@
       "score": 45,
       "reasons": [
         "서울",
+        "D-5",
+        "투기과열지구"
+      ]
+    },
+    {
+      "kind": "apt",
+      "pblancNo": "2026000652",
+      "name": "서대문포레스트힐 중앙하이츠",
+      "areaName": "서울",
+      "address": "서울특별시 서대문구 홍은동 322-1 일원",
+      "supply": 77,
+      "noticeDate": "2026-12-24",
+      "receiptFrom": "2027-01-05",
+      "receiptTo": "2027-01-07",
+      "specialFrom": "2027-01-04",
+      "rank1From": "2027-01-05",
+      "moveInYm": "2029-05",
+      "announceDate": "2027-01-13",
+      "builder": "씨에이이앤씨 주식회사",
+      "priceCap": false,
+      "speculative": true,
+      "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+      "score": 45,
+      "reasons": [
+        "서울",
         "D-6",
         "투기과열지구"
       ]
@@ -308,56 +310,6 @@
       "reasons": [
         "수도권",
         "분양가상한제"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000569",
-      "name": "에르노 클래식 청주",
-      "areaName": "충북",
-      "address": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
-      "supply": 612,
-      "noticeDate": "2026-12-18",
-      "receiptFrom": "2026-12-30",
-      "receiptTo": "2026-12-31",
-      "specialFrom": "2026-12-28",
-      "rank1From": "2026-12-30",
-      "moveInYm": "2031-03",
-      "announceDate": "2027-01-08",
-      "builder": "(주)대명건설",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://에르노클래식청주.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
-      "score": 37,
-      "reasons": [
-        "612가구",
-        "오늘 마감"
-      ]
-    },
-    {
-      "kind": "apt",
-      "pblancNo": "2026000652",
-      "name": "서대문포레스트힐 중앙하이츠",
-      "areaName": "서울",
-      "address": "서울특별시 서대문구 홍은동 322-1 일원",
-      "supply": 77,
-      "noticeDate": "2026-12-24",
-      "receiptFrom": "2027-01-05",
-      "receiptTo": "2027-01-07",
-      "specialFrom": "2027-01-04",
-      "rank1From": "2027-01-05",
-      "moveInYm": "2029-05",
-      "announceDate": "2027-01-13",
-      "builder": "씨에이이앤씨 주식회사",
-      "priceCap": false,
-      "speculative": true,
-      "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
-      "score": 37,
-      "reasons": [
-        "서울",
-        "투기과열지구"
       ]
     },
     {
