@@ -1,11 +1,11 @@
 {
   "from": "202001",
   "baselineLabel": "2020년 이후",
-  "to": "202611",
+  "to": "202612",
   "regions": 61,
-  "monthsPerRegion": 83,
+  "monthsPerRegion": 84,
   "regionsComplete": 61,
   "monthsRemaining": 0,
   "complete": true,
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2027-01-01"
 }
