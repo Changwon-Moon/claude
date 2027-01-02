@@ -10,7 +10,7 @@
     "verified": true,
     "source": "한국부동산원 청약홈 분양정보 조회 서비스 (공공데이터포털 15098547)",
     "sourceUrl": "https://www.data.go.kr/data/15098547/openapi.do",
-    "collectedFor": "2027-01-01",
+    "collectedFor": "2027-01-02",
     "withinDays": 7,
     "totals": {
       "APT 분양정보": 3001,
@@ -44,10 +44,37 @@
       "reasons": [
         "서울",
         "1,801가구 대단지",
-        "D-6",
+        "D-5",
         "디에이치",
         "분양가상한제",
         "투기과열지구"
+      ]
+    },
+    {
+      "kind": "remndr",
+      "pblancNo": "2026910333",
+      "name": "더샵 천안라크원",
+      "areaName": "충남",
+      "address": "충청남도 천안시 서북구 부대동 354번지 일원",
+      "supply": 458,
+      "noticeDate": "2026-12-30",
+      "receiptFrom": "2027-01-04",
+      "receiptTo": "2027-01-04",
+      "specialFrom": null,
+      "rank1From": null,
+      "moveInYm": "2030-02",
+      "announceDate": "2027-01-07",
+      "builder": "신한자산신탁 주식회사",
+      "priceCap": false,
+      "speculative": false,
+      "homepage": "https://www.더샵천안라크원.kr",
+      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
+      "score": 74,
+      "reasons": [
+        "458가구",
+        "무순위",
+        "D-2",
+        "더샵"
       ]
     },
     {
@@ -73,34 +100,7 @@
       "reasons": [
         "서울",
         "무순위",
-        "D-4"
-      ]
-    },
-    {
-      "kind": "remndr",
-      "pblancNo": "2026910333",
-      "name": "더샵 천안라크원",
-      "areaName": "충남",
-      "address": "충청남도 천안시 서북구 부대동 354번지 일원",
-      "supply": 458,
-      "noticeDate": "2026-12-30",
-      "receiptFrom": "2027-01-04",
-      "receiptTo": "2027-01-04",
-      "specialFrom": null,
-      "rank1From": null,
-      "moveInYm": "2030-02",
-      "announceDate": "2027-01-07",
-      "builder": "신한자산신탁 주식회사",
-      "priceCap": false,
-      "speculative": false,
-      "homepage": "https://www.더샵천안라크원.kr",
-      "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
-      "score": 67,
-      "reasons": [
-        "458가구",
-        "무순위",
-        "D-3",
-        "더샵"
+        "D-3"
       ]
     },
     {
@@ -122,11 +122,11 @@
       "speculative": false,
       "homepage": "https://구미파크원데시앙.com",
       "noticeUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
-      "score": 57,
+      "score": 64,
       "reasons": [
         "217가구",
         "무순위",
-        "D-3"
+        "D-2"
       ]
     },
     {
@@ -151,7 +151,7 @@
       "score": 55,
       "reasons": [
         "서울",
-        "D-5",
+        "D-4",
         "자이",
         "투기과열지구"
       ]
@@ -205,7 +205,7 @@
       "score": 50,
       "reasons": [
         "수도권",
-        "D-4",
+        "D-3",
         "분양가상한제"
       ]
     },
@@ -257,7 +257,7 @@
       "score": 45,
       "reasons": [
         "서울",
-        "D-5",
+        "D-4",
         "투기과열지구"
       ]
     },
@@ -283,7 +283,7 @@
       "score": 45,
       "reasons": [
         "서울",
-        "D-6",
+        "D-5",
         "투기과열지구"
       ]
     },
